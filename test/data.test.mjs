@@ -3805,3 +3805,11 @@ test('Q-, REQ- and INV- identifiers are each defined once', () => {
   );
   unique('INV- headings in docs/part-b-invariants.md', invHeadings);
 });
+
+test('Annex I 5 states the sidelight screens as a sector record naming both sidelights', () => {
+  const rec = geometry.sectors.horizontal.find((c) => c.cite === 'AnxI.5');
+  assert.ok(rec, 'geometry.json has no AnxI.5 sidelight-screen record');
+  assert.deepEqual([...rec.lights].sort(), ['light:sidelight_port', 'light:sidelight_starboard']);
+  assert.equal(rec.screen, 'inboard matt black');
+  assert.ok(rec.except, 'the combined-lantern exception is stated');
+});
