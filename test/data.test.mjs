@@ -3811,5 +3811,9 @@ test('Annex I 5 states the sidelight screens as a sector record naming both side
   assert.ok(rec, 'geometry.json has no AnxI.5 sidelight-screen record');
   assert.deepEqual([...rec.lights].sort(), ['light:sidelight_port', 'light:sidelight_starboard']);
   assert.equal(rec.screen, 'inboard matt black');
-  assert.ok(rec.except, 'the combined-lantern exception is stated');
+  assert.deepEqual(
+    rec.when,
+    { 'fact:length_m': { gte: 20 } },
+    'the screen is required from 20 m; under 20 m only paragraph 9 decides',
+  );
 });
