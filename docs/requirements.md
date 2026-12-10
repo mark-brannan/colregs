@@ -1123,11 +1123,9 @@ nothing is blocked while open.
   vessel's settled condition, so a turn in progress may complete — seamanlike,
   and needs a definition of "settled" the Rules lack. No default. Recommend
   **object-at-attachment**: the baseline is the manoeuvre visibly in progress
-  when the role attached, so long as it is reasonably apparent to the give-way
-  vessel; the departure tolerance stays an explicit monitor parameter. *Ever
-  Smart* [2021] UKSC 6 [62]–[64] quotes *The Taunton*: "the course you were
-  going to take for the object you had in view — not the course and speed you
-  had at any particular moment" (research: colregs#72, 2026-09-16 and 09-17).
+  when the role attached, if reasonably apparent to the give-way vessel; the
+  departure tolerance stays an explicit monitor parameter. *Ever Smart* [62]–[64],
+  quoting *The Taunton*; research in colregs#72.
 
 Two decisions in pencil, cheap until a TLA+ module cites an id: the invariants
 live in their own document (`REQ-INV-1`–`REQ-INV-7`, §4.2) and the id scheme is
