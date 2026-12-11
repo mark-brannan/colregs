@@ -186,6 +186,26 @@
     "min_m": 6
    },
    "text": "The forward anchor light prescribed in Rule 30(a)(i), when two are carried, shall not be less than 4.5 meters above the after one. On a vessel of 50 meters or more in length this forward anchor light shall be placed at a height of not less than 6 meters above the hull."
+  },
+  {
+   "cite": "AnxI.2(k)",
+   "jurisdiction": "us/inland",
+   "applies_to_entries": [
+    "rule:30a",
+    "rule:30a:mooring_buoy"
+   ],
+   "datum": "after anchor light",
+   "min_m": 4.5,
+   "also": {
+    "when": {
+     "fact:length_m": {
+      "gte": 50
+     }
+    },
+    "datum": "hull",
+    "min_m": 6
+   },
+   "text": "The forward anchor light prescribed in Rule 30(a)(i) (§ 83.30(a)(i)), when two are carried, shall not be less than 4.5 meters above the after one. On a vessel of 50 meters or more in length this forward anchor light shall be placed at a height or not less than 6 meters above the hull."
   }
  ],
  "horizontal_positioning": [

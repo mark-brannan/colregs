@@ -1995,6 +1995,22 @@ test('geometry: a per-record jurisdiction is registered, and no jurisdiction sta
   }
 });
 
+test('Annex I 2(k) reaches the Inland mooring-buoy anchor lights through its own us/inland record', () => {
+  const rec = geometry.vertical_positioning.find((c) => c.cite === 'AnxI.2(k)' && c.jurisdiction === 'us/inland');
+  assert.ok(rec, 'AnxI.2(k) has no us/inland record');
+  assert.ok(rec.applies_to_entries.includes('rule:30a:mooring_buoy'));
+  assert.equal(byId.get('rule:30a:mooring_buoy').jurisdiction, 'us/inland');
+  assert.ok(
+    !geometry.vertical_positioning.some(
+      (c) =>
+        c.cite === 'AnxI.2(k)' &&
+        c.jurisdiction === undefined &&
+        c.applies_to_entries.includes('rule:30a:mooring_buoy'),
+    ),
+    'the intl 2(k) record must not carry the Inland-only entry',
+  );
+});
+
 test('geometry sector entries name defined lights and entries', () => {
   for (const c of [...geometry.sectors.horizontal, ...geometry.sectors.vertical]) {
     for (const id of c.lights ?? []) assert.ok(lights.lights[id], `${c.cite} sector names undefined light ${id}`);
