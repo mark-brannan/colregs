@@ -384,6 +384,20 @@
   "cite": "AnxI.9",
   "horizontal": [
    {
+    "cite": "AnxI.5",
+    "lights": [
+     "light:sidelight_starboard",
+     "light:sidelight_port"
+    ],
+    "when": {
+     "fact:length_m": {
+      "gte": 20
+     }
+    },
+    "screen": "inboard matt black",
+    "text": "The sidelights of vessels of 20 meters or more in length shall be fitted with inboard matt black screens and meet the requirements of paragraph 9 of this Annex. On vessels of less than 20 meters in length the sidelights, if necessary to meet the requirements of paragraph 9 of this Annex, shall be fitted with inboard matt black screens. With a combined lantern, using a single vertical filament and a very narrow division between the green and red sections, external screens need not be fitted."
+   },
+   {
     "cite": "AnxI.9(a)(i)",
     "lights": [
      "light:sidelight_starboard",
