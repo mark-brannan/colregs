@@ -17,14 +17,11 @@ publications. Nothing here is authoritative: consult the published rules.
   are Rule 34(g) and 34(h).
 - **Rights:** a work of the US Government, not subject to copyright in the
   United States (17 U.S.C. 105).
-- **Rule 24(g)(i) from a second source:** the amalgamated page omits it. Its
-  text is from the USCG _Navigation Rules and Regulations Handbook_ (27 Oct
-  2022, 85 FR 58268), page 55 (the International text; page 56 is the Inland
-  version), <https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf>,
-  read 2026-12-12. Its (ii) and (iv) agree with the corpus's 24(g) text; its
-  (iii) spaces lights "between the lights prescribed in subparagraphs (i) and
-  (ii)" where the amalgamated page says "in Rule 24(g)(i)". The corpus keeps
-  the amalgamated page's wording there.
+- **Rule 24(g)(i) from a second source:** absent from the amalgamated page, it
+  is from page 55 (International) of the USCG _Navigation Rules and Regulations
+  Handbook_, <https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf>,
+  read 2026-12-12. There 24(g)(iii) says "subparagraphs (i) and (ii)" where the
+  corpus keeps the amalgamated page's "Rule 24(g)(i)".
 - **Withheld text is not a gap.** A `gaps` entry is a paragraph we could not
   obtain. A paragraph with `text_status: withheld` is one we hold but may not
   publish, under a licence bar recorded in `withheld_reason` — see ADR 0010.
