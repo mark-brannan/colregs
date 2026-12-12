@@ -36,3 +36,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261212t135127z
 - mirror criterion: vessel-class or small-craft carve-out differences still count as a mirror; different signal, number or condition is same-subject Undo: reclassify rows in the report tables ([#259](https://github.com/mark-brannan/colregs/pull/259))
+
+### 20261212t135134z
+- commit cevni-local-corpus.mjs so the CEVNI measurement reproduces and reruns on Rev.6; remainder includes same-subject rows; readers Opus and Haiku as in the straw man Undo: drop scripts/cevni-local-corpus.mjs ([#259](https://github.com/mark-brannan/colregs/pull/259))
