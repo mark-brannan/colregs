@@ -196,6 +196,11 @@
    "actuable": false,
    "note": "The vessel or object being towed is inconspicuous and partly submerged, or a combination of such vessels or objects. True selects 24(g) in place of 24(e); absent leaves her on 24(e)."
   },
+  "fact:dracone": {
+   "cite": "24(g)(i)",
+   "actuable": false,
+   "note": "The object being towed is a dracone, a flexible floating container towed on the surface, which need not exhibit the forward light of 24(g)(i). Read with fact:partly_submerged; absent reads as not a dracone, the full two-light display."
+  },
   "fact:tow_display_impracticable": {
    "cite": "24(h)",
    "actuable": false,

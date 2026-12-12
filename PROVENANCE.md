@@ -17,11 +17,13 @@ publications. Nothing here is authoritative: consult the published rules.
   are Rule 34(g) and 34(h).
 - **Rights:** a work of the US Government, not subject to copyright in the
   United States (17 U.S.C. 105).
-- **Known hole:** Rule 24(g)(i) is absent from the source page. Rather than
-  reconstruct it from memory, the corpus records it under `gaps` and carries
-  no text for it; the skeleton still has the path. 24(g) covers inconspicuous, partly submerged tows:
-  the applicability table carries 24(g)(ii)-(iv) and the 24(e) carve-out, and records 24(g)(i) under
-  `known_omissions` for this hole.
+- **Rule 24(g)(i) from a second source:** the amalgamated page omits it. Its
+  text is from the USCG _Navigation Rules and Regulations Handbook_ (27 Oct
+  2022, 85 FR 58268), page 55 (the International text; page 56 is the Inland
+  version), <https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf>,
+  retrieved 2026-12-11. Also a US Government work (17 U.S.C. 105). The
+  handbook's (ii)-(iv) match the corpus's 24(g) text, which cross-checks the
+  source.
 - **Withheld text is not a gap.** A `gaps` entry is a paragraph we could not
   obtain. A paragraph with `text_status: withheld` is one we hold but may not
   publish, under a licence bar recorded in `withheld_reason` — see ADR 0010.
