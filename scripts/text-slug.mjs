@@ -13,22 +13,39 @@
 //   node scripts/text-slug.mjs --stats        # collisions, near-duplicates, overlap
 //   node scripts/text-slug.mjs --blind        # shuffled slugs, no paths (navigation test)
 //   node scripts/text-slug.mjs --corpus data/text/intl/2016/en-US.uscg.json  # another corpus file
+//   node scripts/text-slug.mjs --jurisdiction cevni --corpus /abs/local.json --rules 1-10  # an article-grammar root
+//   node scripts/text-slug.mjs ... --paths /abs/list.txt  # only the paths listed, one per line
+//
+// Under an article grammar `--rules` is a chapter range. A withheld
+// jurisdiction's corpus is a local file outside the repository, shaped
+// `{ paragraphs: { <path>: { text } } }`, never committed.
 //
 // Not a dependency of the package and not shipped: package.json `files` does
 // not include scripts/.
 
 import { readFileSync } from 'node:fs';
+import { isAbsolute } from 'node:path';
 
-const load = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url)));
+const load = (p) => JSON.parse(readFileSync(isAbsolute(p) ? p : new URL(`../${p}`, import.meta.url)));
 const args = process.argv.slice(2);
+const opt = (name, dflt) => (args.includes(name) ? args[args.indexOf(name) + 1] : dflt);
 // The words live in a corpus file (ADR 0013); the skeleton only says which
 // rule a path belongs to.
-const corpusFile = args.includes('--corpus')
-  ? args[args.indexOf('--corpus') + 1]
-  : 'data/text/intl/2016/en-US.uscg.json';
+const corpusFile = opt('--corpus', 'data/text/intl/2016/en-US.uscg.json');
 const rules = load('data/rules.json');
-// The intl rows of the skeleton forest: this straw man reads the Convention only.
-const intl = rules.skeletons.intl.paragraphs;
+// One root of the skeleton forest: intl by default. `rule` is the rule under the
+// convention grammar and the article under the article grammar, which is the
+// unit siblings are compared within; `range` filters on the rule or chapter.
+const jur = opt('--jurisdiction', 'intl');
+const intl = Object.fromEntries(
+  Object.entries(rules.skeletons[jur].paragraphs).map(([p, r]) => [
+    p,
+    { rule: r.rule ?? r.article, range: r.rule ?? r.chapter },
+  ]),
+);
+const only = args.includes('--paths')
+  ? new Set(readFileSync(opt('--paths'), 'utf8').split('\n').filter(Boolean))
+  : null;
 const corpus = load(corpusFile);
 const appl = load('data/applicability.json');
 const facts = load('data/facts.json');
@@ -101,6 +118,36 @@ const PHRASES = [
   ['picking up', 'pick-up'],
   ['out of the way', 'keep-out-of-way'],
 ];
+
+// The English-counterpart step for CEVNI's official English text: its terms of
+// art collapsed like the ones above, and its words for a concept the
+// applicability vocabulary already names mapped onto that name (`under way` to
+// `underway`, `reduced visibility` to `restricted-visibility`). Applied only
+// under `--jurisdiction cevni`, so the intl slugs do not move.
+const CEVNI_PHRASES = [
+  ['motorized small craft', 'power-driven small-craft'],
+  ['motorized vessels?', 'power-driven'],
+  ['small sailing craft', 'small-craft sailing-vessel'],
+  ['small craft', 'small-craft'],
+  ['high-speed vessels?', 'high-speed-vessel'],
+  ['passenger vessels?', 'passenger-vessel'],
+  ['pushed convoys?', 'pushed-convoy'],
+  ['towed convoys?', 'towed-convoy'],
+  ['side-by-side formations?', 'side-by-side-formation'],
+  ['floating equipment', 'floating-equipment'],
+  ['floating establishments?', 'floating-establishment'],
+  ['assembl(?:y|ies) of floating material', 'floating-material'],
+  ['ferry-boats?', 'ferry-boat'],
+  ['competent authorit(?:y|ies)', 'competent-authority'],
+  ['boatmasters?', 'boatmaster'],
+  ['vessels? under sail', 'sailing-vessel'],
+  ['under way', 'underway'],
+  ['reduced visibility', 'restricted-visibility'],
+  ['grounded', 'aground'],
+  ['made fast', 'moor'],
+  ['restricted in (?:its|their) ability to maneuver', 'restricted-ability-maneuver'],
+];
+if (jur === 'cevni') PHRASES.unshift(...CEVNI_PHRASES);
 
 // Lemmas the rules below would get wrong, and the gerunds kept as nouns because
 // they name an activity in facts.json (`activity:fishing`, `activity:towing`,
@@ -258,6 +305,7 @@ function tokens(text) {
     .toLowerCase()
     .replace(/[“”]/g, '"')
     .replace(/’/g, "'")
+    .replace(/manoeuv/g, 'maneuv') // British spelling, as in CEVNI's English text
     .replace(/and\/or/g, ' ');
   const out = [];
   t = t.replace(/\brules?\s+(\d+)\s*-\s*(\d+)/g, (_, a, b) => {
@@ -287,11 +335,13 @@ function tokens(text) {
 export const slugOf = (paragraph) => tokens(paragraph.text);
 
 // --- CLI ---------------------------------------------------------------------
-const range = (args.includes('--rules') ? args[args.indexOf('--rules') + 1] : '1-19').split('-').map(Number);
-const inRange = (p) => Number(p.rule) >= range[0] && Number(p.rule) <= (range[1] ?? range[0]);
+const range = opt('--rules', jur === 'intl' ? '1-19' : '1-99')
+  .split('-')
+  .map(Number);
+const inRange = (p) => Number(p.range) >= range[0] && Number(p.range) <= (range[1] ?? range[0]);
 const paragraphs = Object.entries(corpus.paragraphs)
-  .map(([path, p]) => ({ path, rule: intl[path].rule, ...p }))
-  .filter((p) => p.text !== undefined && inRange(p));
+  .map(([path, p]) => ({ path, ...intl[path], ...p }))
+  .filter((p) => p.text !== undefined && inRange(p) && (!only || only.has(p.path)));
 const slugs = new Map(paragraphs.map((p) => [p.path, slugOf(p)]));
 
 if (args.includes('--json')) {
