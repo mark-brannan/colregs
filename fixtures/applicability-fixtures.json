@@ -2290,6 +2290,22 @@
    ]
   },
   {
+   "name": "24(g)(i) dracone: 25.0 m, no dracone exception",
+   "facts": {
+    "fact:activity": "activity:being_towed",
+    "fact:position": "position:underway",
+    "fact:partly_submerged": true,
+    "fact:length_m": 50,
+    "fact:beam_m": 25,
+    "fact:dracone": true
+   },
+   "expect": [
+    "rule:24e",
+    "rule:24g",
+    "rule:24g_ii"
+   ]
+  },
+  {
    "name": "24(g)(ii) breadth boundary: 25.0 m",
    "facts": {
     "fact:activity": "activity:being_towed",
