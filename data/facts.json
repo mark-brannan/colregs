@@ -199,7 +199,7 @@
   "fact:dracone": {
    "cite": "24(g)(i)",
    "actuable": false,
-   "note": "The object being towed is a dracone, a flexible floating container towed on the surface, which need not exhibit the forward light of 24(g)(i). Read with fact:partly_submerged; absent reads as not a dracone, the full two-light display."
+   "note": "The object being towed is a dracone, a flexible floating container towed partly submerged, which need not exhibit the forward light of 24(g)(i). Read with fact:partly_submerged; absent reads as not a dracone, the full two-light display."
   },
   "fact:tow_display_impracticable": {
    "cite": "24(h)",
