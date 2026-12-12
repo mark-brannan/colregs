@@ -21,9 +21,10 @@ publications. Nothing here is authoritative: consult the published rules.
   text is from the USCG _Navigation Rules and Regulations Handbook_ (27 Oct
   2022, 85 FR 58268), page 55 (the International text; page 56 is the Inland
   version), <https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf>,
-  retrieved 2026-12-11. Also a US Government work (17 U.S.C. 105). The
-  handbook's (ii)-(iv) match the corpus's 24(g) text, which cross-checks the
-  source.
+  read 2026-12-12. Its (ii) and (iv) agree with the corpus's 24(g) text; its
+  (iii) spaces lights "between the lights prescribed in subparagraphs (i) and
+  (ii)" where the amalgamated page says "in Rule 24(g)(i)". The corpus keeps
+  the amalgamated page's wording there.
 - **Withheld text is not a gap.** A `gaps` entry is a paragraph we could not
   obtain. A paragraph with `text_status: withheld` is one we hold but may not
   publish, under a licence bar recorded in `withheld_reason` — see ADR 0010.

@@ -47,6 +47,11 @@
  },
  "known_omissions": [
   {
+   "cite": "24(g)(ii)",
+   "what": "The end lights of a partly submerged tow 25 metres or more in breadth: the lights 24(g)(ii)'s two breadth lights are 'additional' to.",
+   "why": "24(g)(i)'s text is gated on less than 25 metres in breadth, so a wider tow is prescribed only the 24(g)(ii)-(iv) lights and shapes, rule:24g having exempted her from 24(e)."
+  },
+  {
    "cite": "25(e)",
    "what": "Under us/inland a vessel of less than 12 m proceeding under sail and power is not required to exhibit the 25(e) cone (33 CFR 83.25(e)).",
    "why": "rule:25e is inherited from intl unchanged; the Inland relief is a us/inland entry not yet written, so under us/inland the cone is asserted for every length."
@@ -3696,7 +3701,7 @@
   {
    "id": "rule:24g_i",
    "jurisdiction": "intl",
-   "cite": "24(g)",
+   "cite": "24(g)(i)",
    "when": {
     "fact:activity": "activity:being_towed",
     "fact:partly_submerged": true,
@@ -3724,7 +3729,7 @@
   {
    "id": "rule:24g_i:dracone",
    "jurisdiction": "intl",
-   "cite": "24(g)",
+   "cite": "24(g)(i)",
    "when": {
     "fact:activity": "activity:being_towed",
     "fact:partly_submerged": true,
@@ -3767,7 +3772,7 @@
     }
    ],
    "modality": "modality:shall",
-   "notes": "24(g)(ii): 25 metres or more in breadth, two lights additional to rule:24g_i's."
+   "notes": "24(g)(ii): 25 metres or more in breadth, two lights 'additional' to end lights that rule:24g_i gates below 25 metres; known_omissions records the gap."
   },
   {
    "id": "rule:24g_iii",
