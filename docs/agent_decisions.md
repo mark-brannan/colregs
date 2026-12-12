@@ -33,3 +33,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261105t050702z
 - kept lineage.md chronology rows the review offered to cut; cutting them does not move the prose delta Undo: restore the rows from git ([#245](https://github.com/mark-brannan/colregs/pull/245#discussion_r4476800493)) ([#245](https://github.com/mark-brannan/colregs/pull/245))
+
+### 20261212t135127z
+- mirror criterion: vessel-class or small-craft carve-out differences still count as a mirror; different signal, number or condition is same-subject Undo: reclassify rows in the report tables ([#259](https://github.com/mark-brannan/colregs/pull/259))
