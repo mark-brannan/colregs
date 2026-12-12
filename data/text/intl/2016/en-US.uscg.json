@@ -17,7 +17,7 @@
   "redistribution_basis": "17 U.S.C. 105; no attribution required, USCG credited by custom",
   "package_licence": "Apache-2.0"
  },
- "note": "Verbatim International text of COLREGS 72 Parts A and B (Rules 1-19), Part C (Lights and Shapes, Rules 20-31) and Part D (Sound and Light Signals, Rules 32-37), plus the Rule 3 definitions those paragraphs depend on. Paragraph path is the citation unit. Inland-only text is not included in this ruleset. Rule 24(g)(i) is absent from the amalgamated page and is transcribed from page 55 (International) of the USCG Navigation Rules and Regulations Handbook, 27 Oct 2022 (85 FR 58268), retrieved 2026-12-11; see PROVENANCE.md.",
+ "note": "Verbatim International text of COLREGS 72 Parts A and B (Rules 1-19), Part C (Lights and Shapes, Rules 20-31) and Part D (Sound and Light Signals, Rules 32-37), plus the Rule 3 definitions those paragraphs depend on. Paragraph path is the citation unit. Inland-only text is not included in this ruleset.",
  "gaps": [
   {
    "path": "30(d)(i)",
