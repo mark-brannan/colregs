@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.12](https://github.com/mark-brannan/colregs/compare/v0.3.11...v0.3.12) (2026-12-13)
+
+
+### Added
+
+* **data:** Annex I 2(k) reaches Inland mooring buoy ([#256](https://github.com/mark-brannan/colregs/issues/256)) ([759dc6f](https://github.com/mark-brannan/colregs/commit/759dc6f40293cc36e08bb3f80b8f4b9b3f45b27c))
+* **geometry:** Annex I 5 sidelight screens as a sector record ([#254](https://github.com/mark-brannan/colregs/issues/254)) ([a4c474d](https://github.com/mark-brannan/colregs/commit/a4c474dc9b06f0b3c71562af3c7160c4fc14e0b2))
+
+
+### Fixed
+
+* **data:** gate Rule 24(c) on a power-driven vessel ([#262](https://github.com/mark-brannan/colregs/issues/262)) ([221e06d](https://github.com/mark-brannan/colregs/commit/221e06d92ce2145dc9a1689a92c428cfd51ae059))
+
 ## [0.3.11](https://github.com/mark-brannan/colregs/compare/v0.3.10...v0.3.11) (2026-11-05)
 
 
