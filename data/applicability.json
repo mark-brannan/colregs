@@ -507,6 +507,7 @@
    "jurisdiction": "intl",
    "cite": "24(c)",
    "when": {
+    "fact:propulsion": "propulsion:power",
     "fact:activity": "activity:pushing",
     "fact:composite_unit": false
    },
@@ -2303,6 +2304,7 @@
    "jurisdiction": "us/inland",
    "cite": "24(c)",
    "when": {
+    "fact:propulsion": "propulsion:power",
     "fact:activity": "activity:pushing",
     "fact:composite_unit": false
    },
@@ -2325,6 +2327,7 @@
    "jurisdiction": "us/inland",
    "cite": "24(c)",
    "when": {
+    "fact:propulsion": "propulsion:power",
     "fact:activity": "activity:pushing",
     "fact:composite_unit": false,
     "fact:position": "position:underway"
