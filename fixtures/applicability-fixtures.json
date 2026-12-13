@@ -503,7 +503,7 @@
    },
    "expect": [
     "rule:27f",
-    "rule:27f:running_lights"
+    "rule:27f:rule_23a_or_30"
    ]
   },
   {
@@ -516,7 +516,7 @@
    },
    "expect": [
     "rule:27f",
-    "rule:27f:running_lights",
+    "rule:27f:rule_23a_or_30",
     "rule:27g"
    ]
   },
@@ -530,7 +530,7 @@
    },
    "expect": [
     "rule:27f",
-    "rule:27f:running_lights",
+    "rule:27f:rule_23a_or_30",
     "rule:30a",
     "rule:30c"
    ]
@@ -1524,7 +1524,7 @@
    },
    "expect": [
     "rule:27f",
-    "rule:27f:running_lights",
+    "rule:27f:rule_23a_or_30",
     "rule:27f:three_balls"
    ]
   },
@@ -1539,7 +1539,7 @@
    },
    "expect": [
     "rule:27f",
-    "rule:27f:running_lights",
+    "rule:27f:rule_23a_or_30",
     "rule:27f:three_balls",
     "rule:27g"
    ]
@@ -1555,7 +1555,7 @@
    },
    "expect": [
     "rule:27f",
-    "rule:27f:running_lights",
+    "rule:27f:rule_23a_or_30",
     "rule:30a",
     "rule:30c",
     "rule:27f:three_balls",

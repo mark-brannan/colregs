@@ -1076,7 +1076,7 @@
    "images": [
     "NRHB_27_f.png"
    ],
-   "notes": "The three green lights alone: the Rule 23(a) or Rule 30 lights they are added to are rule:27f:running_lights, a separate entry because 27(g) lifts only what is 'prescribed in this Rule'."
+   "notes": "The three green lights alone: the Rule 23(a) or Rule 30 lights they are added to are rule:27f:rule_23a_or_30, a separate entry because 27(g) lifts only what is 'prescribed in this Rule'."
   },
   {
    "id": "rule:28",
@@ -2630,7 +2630,7 @@
   },
   {
    "jurisdiction": "intl",
-   "id": "rule:27f:running_lights",
+   "id": "rule:27f:rule_23a_or_30",
    "cite": "27(f)",
    "when": {
     "fact:activity": "activity:mine"
