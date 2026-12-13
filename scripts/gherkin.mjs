@@ -37,6 +37,15 @@ export function bindings() {
 
 const oneLine = (s) => s.replace(/\s+/g, ' ').trim();
 
+// Free description text: Gherkin would read a line opening with a step keyword,
+// tag, comment, table bar or section keyword as syntax, so refuse it.
+function description(s) {
+  const t = oneLine(s);
+  if (/^(Given|When|Then|And|But|\*|@|#|\|)(\s|$)/.test(t) || /^(Feature|Rule|Background|Scenario|Example|Examples|Scenario Outline):/.test(t))
+    throw new Error(`description would parse as Gherkin syntax: ${t.slice(0, 40)}`);
+  return t;
+}
+
 function table(rows) {
   const widths = rows[0].map((_, i) => Math.max(...rows.map((r) => r[i].length)));
   return rows.map((r) => `| ${r.map((c, i) => c.padEnd(widths[i])).join(' | ')} |`);
@@ -54,7 +63,7 @@ export function render({ verb, file, input }) {
   const lines = [
     `# Generated from ${file} by scripts/gherkin.mjs; edit the JSON, not this file.`,
     `Feature: ${verb}`,
-    `  ${oneLine(fixtures.note)}`,
+    `  ${description(fixtures.note)}`,
   ];
   for (const c of fixtures.cases) {
     if (names.has(c.name)) throw new Error(`${file}: two cases named ${c.name}`);
@@ -66,7 +75,7 @@ export function render({ verb, file, input }) {
     lines.push('');
     if (c.status && c.status !== 'binding') lines.push(`  @${c.status}`);
     lines.push(`  Scenario: ${oneLine(c.name)}`);
-    if (c.narrative) lines.push(`    ${oneLine(c.narrative)}`, '');
+    if (c.narrative) lines.push(`    ${description(c.narrative)}`, '');
     lines.push(
       `    Given the ${input} under "${c.jurisdiction ?? fixtures.jurisdiction}":`,
       ...docString(c[input]).map((l) => `      ${l}`),
