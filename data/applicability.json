@@ -193,8 +193,15 @@
    "jurisdiction": "intl",
    "cite": "23(a)(i)",
    "when": {
-    "fact:propulsion": "propulsion:power",
-    "fact:activity": "activity:none",
+    "any_of": [
+     {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none"
+     },
+     {
+      "fact:activity": "activity:mine"
+     }
+    ],
     "fact:position": "position:underway"
    },
    "lights": [
@@ -214,8 +221,15 @@
    "jurisdiction": "intl",
    "cite": "23(a)(ii)",
    "when": {
-    "fact:propulsion": "propulsion:power",
-    "fact:activity": "activity:none",
+    "any_of": [
+     {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none"
+     },
+     {
+      "fact:activity": "activity:mine"
+     }
+    ],
     "fact:position": "position:underway"
    },
    "lights": [
@@ -254,8 +268,15 @@
    "jurisdiction": "intl",
    "cite": "23(a)(iii)-(iv)",
    "when": {
-    "fact:propulsion": "propulsion:power",
-    "fact:activity": "activity:none",
+    "any_of": [
+     {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none"
+     },
+     {
+      "fact:activity": "activity:mine"
+     }
+    ],
     "fact:position": "position:underway"
    },
    "lights": [
@@ -1074,17 +1095,6 @@
     }
    ],
    "rel:conditional_includes": [
-    {
-     "when": {
-      "fact:position": "position:underway"
-     },
-     "rel:includes": [
-      "rule:23a_i",
-      "rule:23a_ii",
-      "rule:23a_iii_iv"
-     ],
-     "cite": "27(f)"
-    },
     {
      "when": {
       "fact:position": "position:anchored"

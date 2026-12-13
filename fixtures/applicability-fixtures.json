@@ -524,6 +524,9 @@
     "fact:length_m": 60
    },
    "expect": [
+    "rule:23a_i",
+    "rule:23a_ii",
+    "rule:23a_iii_iv",
     "rule:27f"
    ]
   },
@@ -1529,6 +1532,9 @@
     "fact:time": "time:day"
    },
    "expect": [
+    "rule:23a_i",
+    "rule:23a_ii",
+    "rule:23a_iii_iv",
     "rule:27f",
     "rule:27f:three_balls"
    ]
