@@ -39,3 +39,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261212t135134z
 - commit cevni-local-corpus.mjs so the CEVNI measurement reproduces and reruns on Rev.6; remainder includes same-subject rows; readers Opus and Haiku as in the straw man Undo: drop scripts/cevni-local-corpus.mjs ([#259](https://github.com/mark-brannan/colregs/pull/259))
+
+### 20261213t231036z
+- Gherkin spec: input as a JSON doc string; given step names the input per operations.json; entry|modality table always; @illustrative tag for non-binding cases; roles not rendered (brief names three steps); files beside their JSON in fixtures/ Undo: change the renderer and regenerate ([#265](https://github.com/mark-brannan/colregs/pull/265))
