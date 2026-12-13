@@ -41,7 +41,10 @@ const oneLine = (s) => s.replace(/\s+/g, ' ').trim();
 // tag, comment, table bar or section keyword as syntax, so refuse it.
 function description(s) {
   const t = oneLine(s);
-  if (/^(Given|When|Then|And|But|\*|@|#|\|)(\s|$)/.test(t) || /^(Feature|Rule|Background|Scenario|Example|Examples|Scenario Outline):/.test(t))
+  if (
+    /^(Given|When|Then|And|But|\*|@|#|\|)(\s|$)/.test(t) ||
+    /^(Feature|Rule|Background|Scenario|Example|Examples|Scenario Outline):/.test(t)
+  )
     throw new Error(`description would parse as Gherkin syntax: ${t.slice(0, 40)}`);
   return t;
 }
