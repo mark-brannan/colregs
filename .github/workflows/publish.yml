@@ -23,11 +23,14 @@ on:
 
 permissions:
   contents: read # release-please.yml creates the tag and the GitHub Release
-  id-token: write # required: this is what mints the OIDC token
+  # id-token: write is granted per job, only to the jobs that publish.
 
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # required: this is what mints the OIDC token
     # workflow_dispatch can target a branch, not just a tag. A branch named
     # to match package.json's version (e.g. "v0.1.1") would pass the tag
     # check below despite not being an actual release tag -- npm trusted
@@ -98,17 +101,18 @@ jobs:
             npm publish
           fi
 
-  # PyPI, by trusted publishing. Prerequisite, done once on pypi.org: a pending
-  # publisher for project `colregs`, owner mark-brannan, repository colregs,
-  # workflow `publish.yml`, environment `pypi`. Until that exists this job
-  # fails authentication, which is the correct failure mode. It waits on the
+  # PyPI, by trusted publishing, in two jobs so the build, install and test
+  # steps never run with the OIDC token in reach: this one builds and tests
+  # with contents: read only, and the `pypi` job below holds id-token: write
+  # and does nothing but download the dist and upload it. It waits on the
   # npm job so a tag that fails `npm test` never reaches PyPI, where a version
   # can be yanked but never replaced.
-  pypi:
+  pypi-build:
     needs: publish
     runs-on: ubuntu-latest
     if: github.ref_type == 'tag'
-    environment: pypi
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v7
         with:
@@ -136,6 +140,29 @@ jobs:
           "$RUNNER_TEMP/venv/bin/pip" install pytest dist/*.whl
           cd "$RUNNER_TEMP"
           "$RUNNER_TEMP/venv/bin/python" -I -m pytest -q "$GITHUB_WORKSPACE/python/tests"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-dist
+          path: dist/
+          if-no-files-found: error
+
+  # Prerequisite, done once on pypi.org: a pending publisher for project
+  # `colregs`, owner mark-brannan, repository colregs, workflow `publish.yml`,
+  # environment `pypi`. Until that exists this job fails authentication, which
+  # is the correct failure mode.
+  pypi:
+    needs: pypi-build
+    runs-on: ubuntu-latest
+    if: github.ref_type == 'tag'
+    environment: pypi
+    permissions:
+      id-token: write # required: this is what mints the OIDC token
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: python-dist
+          path: dist/
 
       - uses: pypa/gh-action-pypi-publish@release/v1
         with:
