@@ -158,7 +158,7 @@ meet them. Companion: [formal-methods-reading-list.md](formal-methods-reading-li
   strongest AI-assisted proving today and its own compiler instead of
   extraction. Same ideas, different ecosystem.
 - **Isabelle/HOL** (Higher-Order Logic). The third; what the
-  Foster/Gleirscher maritime verification papers use.
+  maritime verification papers in the reading list use.
 - **Dafny.** Not a proof assistant but a programming language with built-in
   verification: you write pre/postconditions and the compiler proves them
   with Z3 underneath. Cheaper than Rocq, less expressive.

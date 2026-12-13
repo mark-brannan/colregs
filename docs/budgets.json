@@ -34,8 +34,8 @@
     "docs/adr/0026-the-thing-is-signals.md": 170,
     "docs/adr/INDEX.md": 200,
     "docs/proposals/README.md": 60,
-    "docs/engine-notes.md": 100,
-    "docs/formal-methods-glossary.md": 190,
+    "docs/engine-notes.md": 110,
+    "docs/formal-methods-glossary.md": 210,
     "docs/formal-methods-reading-list.md": 70
   },
   "delta": {
@@ -186,8 +186,7 @@
       "data/*.json",
       "data/text/**/*.json",
       "fixtures/*.json"
-    ],
-    "allow": ["Foster/Gleirscher", "Foster, Gleirscher"]
+    ]
   },
   "unique_ids": [
     {

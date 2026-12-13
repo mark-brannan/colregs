@@ -12,7 +12,7 @@ forensics live in colregs'
   <https://mediatum.ub.tum.de/doc/1613345/1es8mip5k7waoasv97t18tlvc.IV_final_submission.pdf> · <https://hanna.krasowski.io/publications/>
 - Woerner, Benjamin, Novitzky, Leonard — _Quantifying protocol evaluation for autonomous collision avoidance: toward establishing COLREGS compliance metrics_ (Autonomous Robots 43(4), 2019). Scoring algorithms for overtaking, head-on, crossing, give-way, stand-on, plus entry criteria. MIT Marine Autonomy Lab.
   <https://link.springer.com/article/10.1007/s10514-018-9765-y> · open access <https://dspace.mit.edu/bitstream/handle/1721.1/116295/springer_submit.pdf>
-- Foster, Gleirscher, Calinescu — _Towards Deductive Verification of Control Algorithms for Autonomous Marine Vehicles_ (ICECCS 2020). Isabelle/HOL side.
+- Calinescu et al. — _Towards Deductive Verification of Control Algorithms for Autonomous Marine Vehicles_ (ICECCS 2020). Isabelle/HOL side.
   <https://arxiv.org/pdf/2006.09233>
 - Shokri-Manninen, Vain, Walden — _Formal Verification of COLREG-Based Navigation of Maritime Autonomous Systems_ (SEFM 2020). UPPAAL STRATEGO, give-way/stand-on as a correct-by-construction refinement.
   <https://link.springer.com/chapter/10.1007/978-3-030-58768-0_3>
