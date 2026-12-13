@@ -92,7 +92,7 @@ jobs:
       - name: Publish, unless this version is already on npm
         run: |
           PKG=$(node -p "require('./package.json').version")
-          if npm view "colregs@$PKG" version >/dev/null 2>&1; then
+          if [ -n "$(npm view "colregs@$PKG" version 2>/dev/null)" ]; then
             echo "colregs@$PKG already on npm; skipping"
           else
             npm publish
