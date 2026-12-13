@@ -1995,6 +1995,22 @@ test('geometry: a per-record jurisdiction is registered, and no jurisdiction sta
   }
 });
 
+test('Annex I 2(k) reaches the Inland mooring-buoy anchor lights through its own us/inland record', () => {
+  const rec = geometry.vertical_positioning.find((c) => c.cite === 'AnxI.2(k)' && c.jurisdiction === 'us/inland');
+  assert.ok(rec, 'AnxI.2(k) has no us/inland record');
+  assert.ok(rec.applies_to_entries.includes('rule:30a:mooring_buoy'));
+  assert.equal(byId.get('rule:30a:mooring_buoy').jurisdiction, 'us/inland');
+  assert.ok(
+    !geometry.vertical_positioning.some(
+      (c) =>
+        c.cite === 'AnxI.2(k)' &&
+        c.jurisdiction === undefined &&
+        c.applies_to_entries.includes('rule:30a:mooring_buoy'),
+    ),
+    'the intl 2(k) record must not carry the Inland-only entry',
+  );
+});
+
 test('geometry sector entries name defined lights and entries', () => {
   for (const c of [...geometry.sectors.horizontal, ...geometry.sectors.vertical]) {
     for (const id of c.lights ?? []) assert.ok(lights.lights[id], `${c.cite} sector names undefined light ${id}`);
@@ -3804,4 +3820,16 @@ test('Q-, REQ- and INV- identifiers are each defined once', () => {
     [...requirementsText.matchAll(/^- \*\*(REQ-[A-Z]+-\d+)\*\*/gm)].map((m) => m[1]),
   );
   unique('INV- headings in docs/part-b-invariants.md', invHeadings);
+});
+
+test('Annex I 5 states the sidelight screens as a sector record naming both sidelights', () => {
+  const rec = geometry.sectors.horizontal.find((c) => c.cite === 'AnxI.5');
+  assert.ok(rec, 'geometry.json has no AnxI.5 sidelight-screen record');
+  assert.deepEqual([...rec.lights].sort(), ['light:sidelight_port', 'light:sidelight_starboard']);
+  assert.equal(rec.screen, 'inboard matt black');
+  assert.deepEqual(
+    rec.when,
+    { 'fact:length_m': { gte: 20 } },
+    'the screen is required from 20 m; under 20 m only paragraph 9 decides',
+  );
 });

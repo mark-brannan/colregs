@@ -102,6 +102,10 @@
         "except": {
           "type": "string"
         },
+        "screen": {
+          "type": "string",
+          "description": "The screening the paragraph requires of the lights it names."
+        },
         "except_entries": {
           "type": "array",
           "minItems": 1,
