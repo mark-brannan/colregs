@@ -10,3 +10,5 @@ def test_data_ships():
     assert (colregs.DATA / "rules.json").is_file()
     assert any(colregs.SCHEMA.glob("*.json"))
     assert (colregs.FIXTURES / "applicability-fixtures.json").is_file()
+    images = json.loads((colregs.DATA / "images.json").read_text())["images"]
+    assert all((colregs.IMAGES / name).is_file() for name in images)

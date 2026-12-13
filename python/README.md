@@ -11,7 +11,7 @@ rules = json.loads((colregs.DATA / "rules.json").read_text())
 fixtures = colregs.FIXTURES / "applicability-fixtures.json"
 ```
 
-`colregs.DATA`, `colregs.SCHEMA` and `colregs.FIXTURES` are `pathlib.Path`s to
-the `data/`, `schema/` and `fixtures/` directories of
+`colregs.DATA`, `colregs.SCHEMA`, `colregs.FIXTURES` and `colregs.IMAGES` are
+`pathlib.Path`s to the `data/`, `schema/`, `fixtures/` and `images/` directories of
 [mark-brannan/colregs](https://github.com/mark-brannan/colregs). What the files
 mean is described there.

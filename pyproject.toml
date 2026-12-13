@@ -29,6 +29,7 @@ packages = ["python/colregs"]
 "data" = "colregs/data"
 "schema" = "colregs/schema"
 "fixtures" = "colregs/fixtures"
+"images" = "colregs/images"
 "PROVENANCE.md" = "colregs/PROVENANCE.md"
 
 [tool.hatch.build.targets.sdist]
@@ -37,6 +38,7 @@ include = [
   "/data",
   "/schema",
   "/fixtures",
+  "/images",
   "/package.json",
   "/LICENSE",
   "/PROVENANCE.md",

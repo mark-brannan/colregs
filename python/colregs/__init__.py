@@ -13,5 +13,6 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 SCHEMA = ROOT / "schema"
 FIXTURES = ROOT / "fixtures"
+IMAGES = ROOT / "images"
 
-__all__ = ["__version__", "ROOT", "DATA", "SCHEMA", "FIXTURES"]
+__all__ = ["__version__", "ROOT", "DATA", "SCHEMA", "FIXTURES", "IMAGES"]

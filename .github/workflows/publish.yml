@@ -92,9 +92,11 @@ jobs:
   # PyPI, by trusted publishing. Prerequisite, done once on pypi.org: a pending
   # publisher for project `colregs`, owner mark-brannan, repository colregs,
   # workflow `publish.yml`, environment `pypi`. Until that exists this job
-  # fails authentication, which is the correct failure mode; the npm job above
-  # is independent of it.
+  # fails authentication, which is the correct failure mode. It waits on the
+  # npm job so a tag that fails `npm test` never reaches PyPI, where a version
+  # can be yanked but never replaced.
   pypi:
+    needs: publish
     runs-on: ubuntu-latest
     if: github.ref_type == 'tag'
     environment: pypi
