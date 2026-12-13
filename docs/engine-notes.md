@@ -5,11 +5,11 @@ a vessel. Turning those rules into complete, lawful light displays needed
 the judgment calls that the data does not make. This file records them
 so they can be reviewed as decisions, not archaeology.
 
-colregs defines predicate semantics and the five relations, and leaves
-final composition to the consumer (REQ-CONS-3). The evaluator in
-`src/evaluate.ts` implements the predicate layer exactly as the
+colregs defines predicate semantics and the six relations, and leaves
+final composition to the consumer (REQ-CONS-3). colregs-engine's evaluator,
+`src/evaluate.ts` there, implements the predicate layer exactly as the
 colregs README states it, replaying every fixture case verbatim in CI.
-Each composition decision below is tested in `test/displays.test.ts`.
+Each composition decision below is tested in colregs-engine's `test/displays.test.ts`.
 
 ## Applied-entry layer (from the data, no decisions)
 
@@ -22,7 +22,7 @@ Each composition decision below is tested in `test/displays.test.ts`.
 - `modality: conditional` resolves through `modality_by` against the
   fact record (first matching branch).
 
-## Composition decisions (this app's, documented as such)
+## Composition decisions (colregs-engine's, documented as such)
 
 1. **An exemption removes a light and shows it crossed out, never
    hidden.** An applied entry exempted by a `rel:exempts` entry (30(e))
@@ -69,7 +69,7 @@ each line below names the point that owns it.
 
 ## Encounter, conduct and Rule 2 decisions
 
-9. **Bare keys mean `own:`; `fact:rule18_class` is decoded per subject first.**
+9. **Bare keys mean `self:`; `fact:rule18_class` is decoded per subject first.**
 10. **Any obligation overrides, `shall-not-impede` included** (9(b) is
     written with it and overrides 18(a)(iv)); only a `may` overrider is inert.
 11. **A `none` effect confers no role.** 8(f)(iii) still appears in `applied`.
