@@ -440,6 +440,28 @@
    ]
   },
   {
+   "name": "a sailing vessel pushing ahead: 24(c) opens on a power-driven vessel",
+   "facts": {
+    "fact:propulsion": "propulsion:sail",
+    "fact:activity": "activity:pushing",
+    "fact:position": "position:underway",
+    "fact:length_m": 30,
+    "fact:composite_unit": false
+   },
+   "expect": []
+  },
+  {
+   "name": "a vessel under oars pushing ahead: 24(c) opens on a power-driven vessel",
+   "facts": {
+    "fact:propulsion": "propulsion:oars",
+    "fact:activity": "activity:pushing",
+    "fact:position": "position:underway",
+    "fact:length_m": 8,
+    "fact:composite_unit": false
+   },
+   "expect": []
+  },
+  {
    "name": "pushing ahead, not a composite unit, at anchor (issue #44: Rule 23 running lights not imported)",
    "facts": {
     "fact:propulsion": "propulsion:power",
