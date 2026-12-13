@@ -1072,34 +1072,11 @@
      "position": "one near the foremast head and one at each end of the fore yard"
     }
    ],
-   "rel:conditional_includes": [
-    {
-     "when": {
-      "fact:position": "position:underway"
-     },
-     "rel:includes": [
-      "rule:23a_i",
-      "rule:23a_ii",
-      "rule:23a_iii_iv"
-     ],
-     "cite": "27(f)"
-    },
-    {
-     "when": {
-      "fact:position": "position:anchored"
-     },
-     "one_of": [
-      "rule:30a",
-      "rule:30b"
-     ],
-     "cite": "27(f)"
-    }
-   ],
    "modality": "modality:shall",
    "images": [
     "NRHB_27_f.png"
    ],
-   "notes": "27(f) adds the three green lights 'to the lights prescribed for a power-driven vessel in Rule 23 or to the lights or shape prescribed for a vessel at anchor in Rule 30, as appropriate': which set is imported turns on fact:position, so both imports are gated (the 29(a) pattern). The anchored branch is genuine practice, added by A.464(XII) in 1981 — docs/verification/2026-09-05-rule27f-rule28-anchor-scenarios.md, Q1."
+   "notes": "The three green lights alone: the Rule 23(a) or Rule 30 lights they are added to are rule:27f:running_lights, a separate entry because 27(g) lifts only what is 'prescribed in this Rule'."
   },
   {
    "id": "rule:28",
@@ -2650,6 +2627,40 @@
     "NRHB_27_f.png"
    ],
    "notes": "The day half of rule:27f: by day the Rule 23(a) lights are not carried, and the Rule 30 anchor ball applies to her at anchor by its own predicate, so nothing is imported."
+  },
+  {
+   "jurisdiction": "intl",
+   "id": "rule:27f:running_lights",
+   "cite": "27(f)",
+   "when": {
+    "fact:activity": "activity:mine"
+   },
+   "lights": [],
+   "rel:conditional_includes": [
+    {
+     "when": {
+      "fact:position": "position:underway"
+     },
+     "rel:includes": [
+      "rule:23a_i",
+      "rule:23a_ii",
+      "rule:23a_iii_iv"
+     ],
+     "cite": "27(f)"
+    },
+    {
+     "when": {
+      "fact:position": "position:anchored"
+     },
+     "one_of": [
+      "rule:30a",
+      "rule:30b"
+     ],
+     "cite": "27(f)"
+    }
+   ],
+   "modality": "modality:shall",
+   "notes": "27(f) adds the three green lights 'to the lights prescribed for a power-driven vessel in Rule 23 or to the lights or shape prescribed for a vessel at anchor in Rule 30, as appropriate': which set is imported turns on fact:position, so both imports are gated (the 29(a) pattern). The anchored branch is genuine practice, added by A.464(XII) in 1981 — docs/verification/2026-09-05-rule27f-rule28-anchor-scenarios.md, Q1. Those lights are prescribed in Rules 23 and 30, not this Rule, so rule:27g does not exempt this entry."
   },
   {
    "jurisdiction": "intl",

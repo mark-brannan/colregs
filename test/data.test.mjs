@@ -1171,7 +1171,7 @@ test('every entry cites a paragraph that exists in rules.json, under its own jur
   for (const e of appl.entries) {
     check(e.id, e.cite, e.jurisdiction);
     // A conditional_includes branch may carry its own cite (rule:29a's (ii)/(iii),
-    // rule:27f's two branches); it is a citation like any other and must resolve.
+    // rule:27f:running_lights's two branches); it is a citation like any other and must resolve.
     for (const [i, c] of (e['rel:conditional_includes'] ?? []).entries()) {
       if (c.cite !== undefined) check(`${e.id} rel:conditional_includes[${i}]`, c.cite, e.jurisdiction);
     }
