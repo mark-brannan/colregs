@@ -87,7 +87,16 @@ jobs:
           PROSE_BUDGET: ${{ github.workspace }}/.prose-budget-engine/bin/prose-budget
 
       # No NODE_AUTH_TOKEN. Authentication is the OIDC identity above.
-      - run: npm publish
+      # A re-dispatched tag must still reach the pypi job, so a version npm
+      # already has is skipped rather than failing the job.
+      - name: Publish, unless this version is already on npm
+        run: |
+          PKG=$(node -p "require('./package.json').version")
+          if npm view "colregs@$PKG" version >/dev/null 2>&1; then
+            echo "colregs@$PKG already on npm; skipping"
+          else
+            npm publish
+          fi
 
   # PyPI, by trusted publishing. Prerequisite, done once on pypi.org: a pending
   # publisher for project `colregs`, owner mark-brannan, repository colregs,
