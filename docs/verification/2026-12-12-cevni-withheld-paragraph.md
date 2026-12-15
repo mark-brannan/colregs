@@ -1,17 +1,12 @@
 # What a withheld CEVNI paragraph would carry, measured
 
-ADR 0010 keeps in pencil what a withheld paragraph carries in place of its
-text. The slug straw man (`2026-09-09-text-slug-straw-man.md`) said that what
-would move the pencil is the `mirrors` coverage of CEVNI, because the slug's
-value lies in whatever `mirrors` leaves over. This note measures that
-coverage, runs the slug pipeline over what is left, and asks the straw man's
-two navigation questions of the result. The research issue is colregs#83.
-Nothing here decides the pencil item, and nothing was written into `data/`.
+Measures colregs#83 for ADR 0010's pencil item. It decides nothing and writes nothing into `data/`. No CEVNI text appears here or in the repository: every figure is an id or a count.
 
-**No CEVNI text appears here or anywhere in the repository.** Every figure
-below is an id or a count. The words were read from a lawfully held copy of
-the English edition, ECE/TRANS/SC.3/115/Rev.5, into a corpus file outside the
-repository.
+| item | value |
+|---|---|
+| source read | lawfully held copy, English edition ECE/TRANS/SC.3/115/Rev.5, in a corpus file outside the repository |
+| straw man it answers | `2026-09-09-text-slug-straw-man.md`: the pencil moves with `mirrors` coverage, since the slug's value is whatever `mirrors` leaves |
+| skeleton size | 469 rows, not the 443 colregs#83 named; those were Rev.4 keys, re-keyed from Rev.5 since |
 
 ## Answers
 
@@ -27,27 +22,18 @@ repository.
 | weak blind reader: right paragraph / right article / right chapter | **0** / 1 / 64 of 451 |
 | applicability terms (93) some remainder slug carries | 53 (`intl` Rules 1-19: 67) |
 
-The skeleton has 469 rows, not the 443 colregs#83 was written against: those
-were the Rev.4 keys, and the skeleton has since been re-keyed from Rev.5.
-
 ## 1. `mirrors` coverage: 18 of 469
 
-Method: every row was read against the Convention and placed in one of three
-classes by one reader, the agent writing this note.
+| class | rule, as one reader (the agent writing this) applied it |
+|---|---|
+| mirror | the `intl` paragraph states the same duty or definition in the same situation; a difference only in vessel class, or a small-craft exception stated elsewhere in CEVNI, still counts; a difference in numbers, signals or conditions does not |
+| same subject | same case, different content (lights, blasts, thresholds); showing the `intl` text as the equivalent would mislead |
+| none | no `intl` paragraph covers the case |
 
-- **mirror**: the `intl` paragraph states the same duty or definition in the
-  same situation, so showing it as the international equivalent tells the
-  reader what the CEVNI row requires. A difference only in the class of vessel
-  the duty names, or a small-craft exception stated elsewhere in CEVNI, still
-  counts as a mirror; a difference in numbers, signals or conditions does not.
-- **same subject**: the two cover the same case but differ in content
-  (different lights, different blasts, different thresholds), so the
-  international text shown as the equivalent would mislead.
-- **none**: no `intl` paragraph covers the case.
-
-Candidates were ranked first by slug similarity against all 243 `intl`
-paragraphs and then read; chapters 2, 5, 7, 8, 9 and 10 were also screened for
-any `intl` paragraph above 0.15 Jaccard similarity, and none was a counterpart.
+| screen | result |
+|---|---|
+| candidates | ranked by slug similarity against all 243 `intl` paragraphs, then read |
+| chapters 2, 5, 7, 8, 9, 10 | screened for any `intl` paragraph above 0.15 Jaccard; none was a counterpart |
 
 | chapter | rows | mirror | same subject | none |
 |---|---:|---:|---:|---:|
@@ -63,8 +49,7 @@ any `intl` paragraph above 0.15 Jaccard similarity, and none was a counterpart.
 | 10 waste | 22 | 0 | 0 | 22 |
 | **total** | **469** | **18** | **48** | **403** |
 
-The 18 mirrors point at 17 distinct `intl` paragraphs in Rules 2, 6, 12, 14,
-15, 18, 20, 25, 26, 27 and 29:
+The 18 mirrors point at 17 distinct `intl` paragraphs in Rules 2, 6, 12, 14, 15, 18, 20, 25, 26, 27 and 29.
 
 | CEVNI | `intl` | CEVNI | `intl` | CEVNI | `intl` |
 |---|---|---|---|---|---|
@@ -91,31 +76,21 @@ The 48 same-subject rows, with the `intl` paragraph each resembles:
                                       4.04(1) 37
 ```
 
-Even counting every same-subject row as a mirror, the ceiling is 66 of 469
-(14.1%). The mirrors cluster where CEVNI adopted the Convention's own
-signals: the trawler, fishing, restricted-ability, dredging, diving,
-minesweeping and pilot displays, and the crossing, head-on and sailing-vessel
-rules.
-
-**A mismatch, left standing.** ADR 0010 says CEVNI "is largely a
-restatement of the Rules for inland waters, so `mirrors` should cover most of
-it". By this measurement it covers about one row in twenty-six. The ADR's
-expectation reads wrong at row level: CEVNI shares the Convention's concepts
-far more often than its provisions, and most of its rows (berthing, waterway
-signs, documents, crew, locks, convoys, pollution) have no Convention
-counterpart at all. The ADR is not edited here.
+| finding | value |
+|---|---|
+| ceiling, counting every same-subject row as a mirror | 66 of 469 (14.1%) |
+| where mirrors cluster | signals CEVNI took from the Convention: trawler, fishing, restricted-ability, dredging, diving, minesweeping, pilot; crossing, head-on, sailing-vessel rules |
+| **mismatch, left standing** | ADR 0010 expects `mirrors` to "cover most of" CEVNI; measured, about 1 row in 26; the ADR is not edited here |
+| why | CEVNI shares the Convention's concepts far more often than its provisions; berthing, waterway signs, documents, crew, locks, convoys and pollution have no counterpart |
 
 ## 2. The slug pipeline over the remainder
 
-Method: `scripts/text-slug.mjs` with `--jurisdiction cevni` over the 451 rows
-with no mirror. The English-counterpart step turned out not to need a
-translation: Rev.5 has an official English text. What it needs is a term
-table: 21 entries that collapse CEVNI's terms of art (`small-craft`,
-`pushed-convoy`, `boatmaster`, `competent-authority`) and map its words for a
-concept the applicability vocabulary already names onto that name (`under
-way` to `underway`, `reduced visibility` to `restricted-visibility`,
-`motorized vessel` to `power-driven`). The table applies only under the
-`cevni` jurisdiction; the `intl` output is byte-identical with and without it.
+| item | value |
+|---|---|
+| method | `scripts/text-slug.mjs --jurisdiction cevni` over the 451 rows with no mirror |
+| translation | not needed: Rev.5 has an official English text |
+| term table | 21 entries: collapse terms of art (`small-craft`, `pushed-convoy`, `boatmaster`, `competent-authority`); map `under way` to `underway`, `reduced visibility` to `restricted-visibility`, `motorized vessel` to `power-driven` |
+| scope of table | only under `cevni`; `intl` output byte-identical with and without |
 
 | measure | CEVNI remainder | `intl` Rules 1-19 |
 |---|---:|---:|
@@ -128,71 +103,53 @@ way` to `underway`, `reduced visibility` to `restricted-visibility`,
 | distinct terms left unlemmatised (`-ed`, `-ing`) | 349 | 12 |
 | single-letter terms (item labels, units) | 18 | 0 |
 
-The four identical groups are cross-references and scope clauses, such as
-the one scope paragraph that closes 6.28, 6.28bis and 6.29 alike; no slug
-can separate them. The maximum is 1.01(IV), a group of definitions; the
-minimum is 9.08, which Rev.5 leaves void.
-
-The pipeline works on CEVNI without change to its design, but its tables do
-not yet: almost a quarter of the distinct terms are inflected forms the
-lemma table has never seen, which splits one concept across several terms.
-This is the "lexicon for forms the tables do not know" that the straw-man
-note called engineering, now with a size: 349 forms.
+| finding | value |
+|---|---|
+| identical groups | cross-references and scope clauses, such as the one scope paragraph closing 6.28, 6.28bis and 6.29; no slug separates them |
+| maximum / minimum | 1.01(IV), a group of definitions / 9.08, which Rev.5 leaves void |
+| verdict | design works on CEVNI unchanged; the tables do not: almost a quarter of distinct terms are inflected forms the lemma table never saw, splitting one concept across terms |
+| size of the straw man's "lexicon for forms the tables do not know" | 349 forms |
 
 ## 3. The two navigation questions on that remainder
 
-**Can a reader name the paragraph from the slug alone?** Method as in the
-straw man: the 451 slugs, shuffled by the script's fixed hash of the path
-(`--blind`), went to two readers with no files and no tools. The strong
-reader was Claude Opus and the weak reader Claude Haiku, standing in for a
-reader who knows CEVNI closely and one who knows it loosely.
+| item | value |
+|---|---|
+| method | as in the straw man: 451 slugs shuffled by the script's fixed hash of the path (`--blind`), given to two readers with no files and no tools |
+| strong reader | Claude Opus, standing in for a reader who knows CEVNI closely |
+| weak reader | Claude Haiku, standing in for one who knows it loosely |
 
 | reader | right paragraph | right article | right chapter | wrong while "sure" | answers that are real ids |
 |---|---:|---:|---:|---:|---:|
 | strong | 227 (50%) | 332 (74%) | 428 (95%) | 3 of 34 | 351 |
 | weak | 0 | 1 | 64 (14%) | 0 of 0 | 36 |
 
-The strong reader's paragraph hits split 25 of 48 on same-subject rows and 202
-of 403 on rows with no counterpart, so a mirror-like slug was not easier to
-place. Its rate is highest where articles have few, distinct paragraphs
-(chapters 2 and 5) and nearly zero in chapters 8, 9 and 10, whose articles
-are long lists of structurally alike paragraphs.
+| finding | value |
+|---|---|
+| strong reader's paragraph hits | 25 of 48 same-subject rows; 202 of 403 no-counterpart rows; a mirror-like slug was not easier to place |
+| strong reader's rate by chapter | highest in chapters 2 and 5 (few, distinct paragraphs); nearly zero in 8, 9, 10 (long lists of alike paragraphs) |
+| weak reader | answered with mostly invented ids, 415 of which name no CEVNI row; on the Rules 30 right in 122; on CEVNI, none |
+| against the Rules | strong reader 115 of 122 on the Rules, where the slug was near its ceiling |
+| **reading** | for CEVNI the slug is an index for an expert and nothing for anyone else |
 
-The weak reader did not navigate at all: it answered with a run of mostly
-invented ids, 415 of which name no CEVNI row. On the Rules
-it reached the right paragraph 30 times in 122; on CEVNI, never.
-
-Reading: **for CEVNI the slug is an index for an expert and nothing for
-anyone else.** The strong reader lands on the paragraph half the time, against
-115 of 122 on the Rules, where the slug was near its ceiling. A reader who
-does not already know CEVNI's numbering gets nothing from it.
-
-**Do the terms overlap the applicability vocabulary?** 53 of the 93 terms
-the applicability entries and facts axes use appear in some remainder slug,
-against 67 for Rules 1-19 measured the same way today (93 terms, not the
-straw man's 67, because the vocabulary has grown). The 19 the remainder lacks
-and Rules 1-19 carry are the ones its mirrored rows took with them or that
-CEVNI never names: the Rule 18 classes, `nuc`, `ram`, `cbd`, `wig`, `pilot`,
-`mine`, `in_sight`, `traffic_lane`, `tcpa_s`, `seaplane`,
-`non_displacement` and `doubt`. The remainder carries five that Rules 1-19 do not:
-`activity:diving`, `activity:pushing`, `position:moored`,
-`fact:on_mooring_buoy` and `tow_rigidity:alongside`. The per-entry half of
-the question has nothing to run on: no applicability entry is in force under
-`cevni`.
+| applicability vocabulary | value |
+|---|---|
+| terms (of 93) some remainder slug carries | 53, against 67 for Rules 1-19 measured today (93 terms, not the straw man's 67: the vocabulary has grown) |
+| 19 missing from the remainder | the Rule 18 classes, `nuc`, `ram`, `cbd`, `wig`, `pilot`, `mine`, `in_sight`, `traffic_lane`, `tcpa_s`, `seaplane`, `non_displacement`, `doubt` |
+| carried by the remainder, not Rules 1-19 | `activity:diving`, `activity:pushing`, `position:moored`, `fact:on_mooring_buoy`, `tow_rigidity:alongside` |
+| per-entry half of the question | nothing to run on: no applicability entry is in force under `cevni` |
 
 ## What this does and does not settle
 
-Settled by measurement: `mirrors` reaches 18 of 469 CEVNI rows, so a
-withheld CEVNI paragraph would, about 25 times in 26, carry no lawful text at
-all. Whatever stands in for the text stands in for nearly all of CEVNI. The
-slug, as built, places a paragraph for an expert half the time and for a
-non-expert never.
+| settled by measurement | |
+|---|---|
+| `mirrors` reaches 18 of 469 rows | a withheld CEVNI paragraph would, about 25 times in 26, carry no lawful text at all |
+| the slug as built | places a paragraph for an expert half the time, for a non-expert never |
 
-Not settled, and not this note's to settle: whether a slug ships for CEVNI,
-alone or beside `text_digest` and `mirrors`; whether a same-subject row
-should carry something weaker than `mirrors` that points at its
-international neighbour; and where the derivative-work line falls
-(colregs#82).
+| not this note's to settle |
+|---|
+| whether a slug ships for CEVNI, alone or beside `text_digest` and `mirrors` |
+| whether a same-subject row carries something weaker than `mirrors` that points at its international neighbour |
+| where the derivative-work line falls (colregs#82) |
 
 ## Reproducing
 
@@ -203,7 +160,8 @@ node scripts/text-slug.mjs --jurisdiction cevni --corpus /tmp/cevni/en.json --pa
 node scripts/text-slug.mjs --jurisdiction cevni --corpus /tmp/cevni/en.json --paths <remainder> --blind --key
 ```
 
-`cevni-local-corpus.mjs` matches all 469 skeleton rows and refuses to write
-inside the repository. The remainder is the 469 skeleton paths minus the 18
-in the mirror table above. The mirror classes are one reader's judgement and
-are not reproduced by any script; the readers' answers depend on the model.
+| note | value |
+|---|---|
+| `cevni-local-corpus.mjs` | matches all 469 skeleton rows; refuses to write inside the repository |
+| remainder | the 469 skeleton paths minus the 18 in the mirror table |
+| not reproducible by script | the mirror classes (one reader's judgement); the readers' answers depend on the model |
