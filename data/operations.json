@@ -84,7 +84,26 @@
     }
    ],
    "output": "schema/unified-evaluation.schema.json",
-   "fixtures": []
+   "fixtures": [
+    {
+     "file": "fixtures/applicability-fixtures.json",
+     "case_inputs": [
+      "facts"
+     ],
+     "lift": "factsAsSelf",
+     "reading": "signals",
+     "expect": "schema/evaluation.schema.json#/$defs/ruleIds"
+    },
+    {
+     "file": "fixtures/situation-fixtures.json",
+     "case_inputs": [
+      "situation"
+     ],
+     "lift": "circumstancesOf",
+     "reading": "appraisal.others[0].evaluation",
+     "expect": "schema/evaluation.schema.json#/$defs/ruleIds"
+    }
+   ]
   }
  }
 }

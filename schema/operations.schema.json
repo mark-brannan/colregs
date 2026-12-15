@@ -75,7 +75,7 @@
               }
             },
             "fixtures": {
-              "$comment": "Each binds a fixture file whose `cases[]` carry this operation's inputs, in order, under the `case_inputs` keys, and the expected answer under `expect` -- the companion's entry ids unless `expect` names another schema. A case's `status` and `jurisdiction` are the fixture file's own and are read there. Empty until a fixture file for the input exists.",
+              "$comment": "Each binds a fixture file whose `cases[]` carry this operation's inputs, in order, under the `case_inputs` keys, and the expected answer under `expect` -- the companion's entry ids unless `expect` names another schema. A binding with a `lift` reads the case's inputs through that lift into the verb's inputs, and its `expect` is exact over the entry ids of the result's `reading`, not over the whole result. A case's `status` and `jurisdiction` are the fixture file's own and are read there. Empty until a fixture file for the input exists.",
               "type": "array",
               "items": {
                 "type": "object",
@@ -96,7 +96,21 @@
                   },
                   "expect": {
                     "$ref": "#/$defs/schemaRef"
+                  },
+                  "lift": {
+                    "$comment": "The name of a function in scripts/lifts.mjs from the case's inputs to the verb's.",
+                    "type": "string",
+                    "pattern": "^[a-z][A-Za-z0-9]*$"
+                  },
+                  "reading": {
+                    "$comment": "A path into the verb's result, dotted with [n] for an array index, naming the value the case's `expect` is compared against.",
+                    "type": "string",
+                    "pattern": "^[a-z][A-Za-z0-9_]*(\\.[a-z][A-Za-z0-9_]*|\\[[0-9]+\\])*$"
                   }
+                },
+                "dependentRequired": {
+                  "lift": ["reading"],
+                  "reading": ["lift"]
                 }
               }
             }
