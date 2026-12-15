@@ -4,6 +4,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import Ajv2020 from 'ajv/dist/2020.js';
+import { lifts, verbInputs } from '../scripts/lifts.mjs';
 
 const load = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url)));
 // ADR 0010's invariant -- nothing in evaluation reads `text` -- is checked by
@@ -444,11 +445,15 @@ test("operations: every fixture file is bound to a verb, and every bound case fi
       const inputSchemas = op.inputs.map((input) => schemaRefResolves(input.schema, verb));
       const expectRef = fx.expect ?? op.companion?.output;
       const expectSchema = expectRef && schemaRefResolves(expectRef, verb);
+      if (fx.lift) assert.ok(lifts[fx.lift], `${verb}: no lift named ${fx.lift} in scripts/lifts.mjs`);
       for (const c of load(fx.file).cases) {
-        fx.case_inputs.forEach((key, i) => {
-          assert.ok(c[key] !== undefined, `${verb}: ${fx.file} case '${c.name}' has no ${key}`);
-          check(inputSchemas[i], c[key], `${verb}: ${fx.file} case '${c.name}' ${key}`);
-        });
+        fx.case_inputs.forEach((key) =>
+          assert.ok(c[key] !== undefined, `${verb}: ${fx.file} case '${c.name}' has no ${key}`),
+        );
+        // A lifted binding checks what the verb reads: the lift's output.
+        verbInputs(fx, c).forEach((input, i) =>
+          check(inputSchemas[i], input, `${verb}: ${fx.file} case '${c.name}' ${op.inputs[i].name}`),
+        );
         // A situation fixture may expect `{ entry, modality }`; the companion answers the ids.
         if (expectSchema) check(expectSchema, c.expect.map(entryId), `${verb}: ${fx.file} case '${c.name}' expect`);
       }
@@ -459,6 +464,31 @@ test("operations: every fixture file is bound to a verb, and every bound case fi
     [],
     'fixture files no operation binds',
   );
+});
+
+// A lifted binding's `reading` names a value inside the verb's result; walk
+// the output schema along it, through $refs, so a misspelt path fails here.
+const derefSchema = (file, node) => {
+  while (node?.$ref) {
+    const [target, pointer = ''] = node.$ref.split('#');
+    if (target) file = target;
+    node = resolvePointer(loadSchema(file), pointer);
+  }
+  return [file, node];
+};
+test("operations: every lifted binding's reading is a path in the verb's output schema", () => {
+  for (const [verb, op] of ops)
+    for (const fx of op.fixtures.filter((f) => f.reading)) {
+      let [file, node] = derefSchema(
+        op.output.replace(/^schema\//, ''),
+        loadSchema(op.output.replace(/^schema\//, '')),
+      );
+      for (const seg of fx.reading.match(/[^.[\]]+|\[[0-9]+\]/g)) {
+        node = seg.startsWith('[') ? node?.items : node?.properties?.[seg];
+        assert.ok(node, `${verb}: ${fx.file} reading ${fx.reading} has no ${seg}`);
+        [file, node] = derefSchema(file, node);
+      }
+    }
 });
 
 // A patternProperties key cannot $ref, so the two vocabularies that key
