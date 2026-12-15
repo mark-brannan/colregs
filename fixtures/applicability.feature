@@ -785,8 +785,30 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry    | modality |
-      | rule:27f |          |
+      | entry                   | modality |
+      | rule:27f                |          |
+      | rule:27f:rule_23a_or_30 |          |
+
+  Scenario: mine clearance, 10 m, underway: 27(g) lifts the greens, not Rule 23(a)
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:mine",
+            "fact:position": "position:underway",
+            "fact:length_m": 10
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                   | modality |
+      | rule:27f                |          |
+      | rule:27f:rule_23a_or_30 |          |
+      | rule:27g                |          |
 
   Scenario: mine clearance, at anchor (issue #14: Rule 30 lights imported, not Rule 23)
     Given the circumstances under "intl":
@@ -804,10 +826,11 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry    | modality |
-      | rule:27f |          |
-      | rule:30a |          |
-      | rule:30c |          |
+      | entry                   | modality |
+      | rule:27f                |          |
+      | rule:27f:rule_23a_or_30 |          |
+      | rule:30a                |          |
+      | rule:30c                |          |
 
   Scenario: diving operations from a small vessel
     Given the circumstances under "intl":
@@ -2260,9 +2283,33 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry                | modality |
-      | rule:27f             |          |
-      | rule:27f:three_balls |          |
+      | entry                   | modality |
+      | rule:27f                |          |
+      | rule:27f:rule_23a_or_30 |          |
+      | rule:27f:three_balls    |          |
+
+  Scenario: mine clearance, 10 m, underway, by day: 27(g) lifts the greens and balls
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:mine",
+            "fact:position": "position:underway",
+            "fact:length_m": 10,
+            "fact:time": "time:day"
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                   | modality |
+      | rule:27f                |          |
+      | rule:27f:rule_23a_or_30 |          |
+      | rule:27f:three_balls    |          |
+      | rule:27g                |          |
 
   Scenario: mine clearance, at anchor, by day
     Given the circumstances under "intl":
@@ -2281,12 +2328,13 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry                | modality |
-      | rule:27f             |          |
-      | rule:30a             |          |
-      | rule:30c             |          |
-      | rule:27f:three_balls |          |
-      | rule:30a:ball        |          |
+      | entry                   | modality |
+      | rule:27f                |          |
+      | rule:27f:rule_23a_or_30 |          |
+      | rule:30a                |          |
+      | rule:30c                |          |
+      | rule:27f:three_balls    |          |
+      | rule:30a:ball           |          |
 
   Scenario: constrained by draft, by day
     Given the circumstances under "intl":
