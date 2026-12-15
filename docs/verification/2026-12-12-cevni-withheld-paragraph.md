@@ -164,6 +164,6 @@ node scripts/text-slug.mjs --jurisdiction cevni --corpus /tmp/cevni/en.json --pa
 | note | value |
 |---|---|
 | `cevni-local-corpus.mjs` | matches all 469 skeleton rows; refuses to write inside the repository |
-| what the match guards | row keys only, not row content; it flags a numbered opener indented deeper than its article's paragraph 1 (an inner list read as a paragraph), and the 469 rows here were not rerun with that flag |
+| what the match guards | row keys only, not row content; it flags a numbered opener indented deeper than its article's paragraph 1 (an inner list read as a paragraph) and a line dropped as a page number or heading with text directly above it; the 469 rows here were not rerun with either flag |
 | remainder | the 469 skeleton paths minus the 18 in the mirror table |
 | not reproducible by script | the mirror classes (one reader's judgement); the readers' answers depend on the model |

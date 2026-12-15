@@ -14,7 +14,7 @@
 // to no row and is dropped. Reads Rev.5's layout; another edition may need the
 // heading patterns adjusted.
 
-import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { lstatSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 
@@ -39,6 +39,11 @@ if (!(rel === '..' || rel.startsWith(`..${sep}`) || isAbsolute(rel))) {
   console.error(`refusing to write CEVNI text inside the repository: ${outFile}`);
   process.exit(2);
 }
+// The write follows a link at the output path itself, wherever its directory is.
+if (lstatSync(outAbs, { throwIfNoEntry: false })?.isSymbolicLink()) {
+  console.error(`refusing to write CEVNI text through a symlink: ${outFile}`);
+  process.exit(2);
+}
 
 const lines = readFileSync(txtFile, 'utf8').split('\n');
 const keys = new Set(
@@ -51,15 +56,18 @@ const start = lines.findIndex((l, i) => i > 0 && /^\s+Chapter 1\s*$/.test(l) && 
 if (start < 0) throw new Error(`no "Chapter 1" heading after the table of contents in ${txtFile}`);
 let end = lines.findIndex((l, i) => i > start && /^\s*ANNEX 1\b/.test(l));
 if (end < 0) end = lines.length;
-const body = lines
-  .slice(start, end)
-  .filter(
-    (l) =>
-      !/^\s*\d+\s+CHAPTER \d+/.test(l) &&
-      !/CHAPTER \d+ [–-].*\d+\s*$/.test(l) &&
-      !/^\s*\d+\s*$/.test(l) &&
-      !/^\s*Chapter \d+\s*$/.test(l),
-  );
+// A page number or heading stands clear of the text; a dropped line with text
+// directly above it may be a paragraph's own wrapped words, so its input line
+// number is flagged for a look.
+const touching = [];
+const span = lines.slice(start, end);
+const body = [];
+span.forEach((l, i) => {
+  if (/^\s*\d+\s*$/.test(l)) {
+    if (/\S/.test(span[i - 1] ?? '')) touching.push(start + i + 1);
+  } else if (!/^\s*\d+\s+CHAPTER \d+/.test(l) && !/CHAPTER \d+ [–-].*\d+\s*$/.test(l) && !/^\s*Chapter \d+\s*$/.test(l))
+    body.push([start + i + 1, l, span[i - 1] ?? '']);
+});
 
 // Split each article into its rows: Roman groups in 1.01, numbered paragraphs
 // elsewhere, lettered items where an article has no numbered paragraphs. A
@@ -71,7 +79,7 @@ const text = {};
 let art = null;
 let inTitle = false;
 const suspect = [];
-for (const raw of body) {
+for (const [lineNo, raw, above] of body) {
   const l = raw.replace(/\f/g, '');
   // A heading is the article number alone or followed by its title; a wrapped
   // cross-reference ("Article 6.04, paragraph 2, applies") is not one.
@@ -90,8 +98,10 @@ for (const raw of body) {
     inTitle = false;
   }
   // chapter and section headings: "I. GENERAL", "A. MARKING WHEN UNDER WAY"
-  if (art !== '1.01' && !/[a-z]/.test(l) && (/^\s*[IVX]+\.\s+[A-Z]/.test(l) || /[A-Z]{3,}\W+[A-Z]{2,}/.test(l)))
+  if (art !== '1.01' && !/[a-z]/.test(l) && (/^\s*[IVX]+\.\s+[A-Z]/.test(l) || /[A-Z]{3,}\W+[A-Z]{2,}/.test(l))) {
+    if (/\S/.test(above)) touching.push(lineNo);
     continue;
+  }
   const A = text[art];
   let m;
   if (art === '1.01' && (m = /^(I|II|III|IV)\.\s+/.exec(l)) && m[1] === ROMAN[A.nextR]) {
@@ -126,6 +136,10 @@ if (extra.length) console.log(`not in the skeleton: ${extra.join(' ')}`);
 // Matching keys prove the split found every row, not that each row holds its
 // own words; an opener deeper than its article's first is the known way that fails.
 if (suspect.length) console.log(`openers indented deeper than paragraph 1, check by eye: ${suspect.join(' ')}`);
+if (touching.length)
+  console.log(
+    `dropped as a page number or heading with text directly above, check by eye: input lines ${touching.join(' ')}`,
+  );
 const paragraphs = Object.fromEntries([...keys].filter((k) => k in rows).map((k) => [k, { text: rows[k] }]));
 writeFileSync(outFile, JSON.stringify({ paragraphs }, null, 1));
 if (missing.length || extra.length) process.exit(1);
