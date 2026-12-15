@@ -524,7 +524,22 @@
     "fact:length_m": 60
    },
    "expect": [
-    "rule:27f"
+    "rule:27f",
+    "rule:27f:rule_23a_or_30"
+   ]
+  },
+  {
+   "name": "mine clearance, 10 m, underway: 27(g) lifts the greens, not Rule 23(a)",
+   "facts": {
+    "fact:propulsion": "propulsion:power",
+    "fact:activity": "activity:mine",
+    "fact:position": "position:underway",
+    "fact:length_m": 10
+   },
+   "expect": [
+    "rule:27f",
+    "rule:27f:rule_23a_or_30",
+    "rule:27g"
    ]
   },
   {
@@ -537,6 +552,7 @@
    },
    "expect": [
     "rule:27f",
+    "rule:27f:rule_23a_or_30",
     "rule:30a",
     "rule:30c"
    ]
@@ -1530,7 +1546,24 @@
    },
    "expect": [
     "rule:27f",
+    "rule:27f:rule_23a_or_30",
     "rule:27f:three_balls"
+   ]
+  },
+  {
+   "name": "mine clearance, 10 m, underway, by day: 27(g) lifts the greens and balls",
+   "facts": {
+    "fact:propulsion": "propulsion:power",
+    "fact:activity": "activity:mine",
+    "fact:position": "position:underway",
+    "fact:length_m": 10,
+    "fact:time": "time:day"
+   },
+   "expect": [
+    "rule:27f",
+    "rule:27f:rule_23a_or_30",
+    "rule:27f:three_balls",
+    "rule:27g"
    ]
   },
   {
@@ -1544,6 +1577,7 @@
    },
    "expect": [
     "rule:27f",
+    "rule:27f:rule_23a_or_30",
     "rule:30a",
     "rule:30c",
     "rule:27f:three_balls",

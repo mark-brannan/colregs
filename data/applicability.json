@@ -120,6 +120,11 @@
    "cite": "24(i)",
    "what": "A vessel not normally engaged in towing operations is not required to exhibit the 24(a) or 24(c) lights when towing a vessel in distress or otherwise in need of assistance, where it is impracticable; all possible measures shall be taken to indicate the relationship, in particular by illuminating the towline.",
    "why": "The paragraph's subject is the towing vessel ('such vessel shall not be required to exhibit those lights') while 24(f)-(h) are written on the towed or pushed vessel's record, and which record carries 24(i) is open."
+  },
+  {
+   "cite": "26(d)",
+   "what": "The Annex II additional signals for a vessel engaged in fishing in close proximity to other vessels engaged in fishing: shooting and hauling nets, the purse seiner hampered by her gear.",
+   "why": "No fact says a vessel is fishing in close proximity to others or which Annex II operation she is in, and Annex II is not in the skeleton, so no entry can select or cite those signals; the SignalK decode table's `annex_ii_signal` hint is read by nothing."
   }
  ],
  "represented_paragraphs": [
@@ -412,8 +417,7 @@
     }
    ],
    "rel:in_lieu_of": [
-    "rule:23a_i",
-    "rule:23a_ii"
+    "rule:23a_i"
    ],
    "modality": "modality:shall",
    "images": [
@@ -438,8 +442,7 @@
     }
    ],
    "rel:in_lieu_of": [
-    "rule:23a_i",
-    "rule:23a_ii"
+    "rule:23a_i"
    ],
    "modality": "modality:shall",
    "images": [
@@ -529,8 +532,7 @@
     }
    ],
    "rel:in_lieu_of": [
-    "rule:23a_i",
-    "rule:23a_ii"
+    "rule:23a_i"
    ],
    "modality": "modality:shall",
    "notes": "Also covers towing alongside (towed_alongside=true)."
@@ -1014,12 +1016,16 @@
    "rel:includes": [
     "rule:27b_i"
    ],
+   "rel:overrides": [
+    "rule:30a",
+    "rule:30b"
+   ],
    "modality": "modality:shall",
    "images": [
     "NRHB_27_d.png",
     "NRHB_27_diii.png"
    ],
-   "notes": "27(d)(iii): when at anchor these lights are shown instead of Rule 30's."
+   "notes": "27(d)(iii): when at anchor these lights are shown instead of Rule 30's, the same superiority Rule 26 carries over Rule 30 (ADR 0007)."
   },
   {
    "id": "rule:27e_i",
@@ -1073,34 +1079,11 @@
      "position": "one near the foremast head and one at each end of the fore yard"
     }
    ],
-   "rel:conditional_includes": [
-    {
-     "when": {
-      "fact:position": "position:underway"
-     },
-     "rel:includes": [
-      "rule:23a_i",
-      "rule:23a_ii",
-      "rule:23a_iii_iv"
-     ],
-     "cite": "27(f)"
-    },
-    {
-     "when": {
-      "fact:position": "position:anchored"
-     },
-     "one_of": [
-      "rule:30a",
-      "rule:30b"
-     ],
-     "cite": "27(f)"
-    }
-   ],
    "modality": "modality:shall",
    "images": [
     "NRHB_27_f.png"
    ],
-   "notes": "27(f) adds the three green lights 'to the lights prescribed for a power-driven vessel in Rule 23 or to the lights or shape prescribed for a vessel at anchor in Rule 30, as appropriate': which set is imported turns on fact:position, so both imports are gated (the 29(a) pattern). The anchored branch is genuine practice, added by A.464(XII) in 1981 — docs/verification/2026-09-05-rule27f-rule28-anchor-scenarios.md, Q1."
+   "notes": "The three green lights alone: the Rule 23(a) or Rule 30 lights they are added to are rule:27f:rule_23a_or_30, a separate entry because 27(g) lifts only what is 'prescribed in this Rule'."
   },
   {
    "id": "rule:28",
@@ -2316,8 +2299,7 @@
     }
    ],
    "rel:in_lieu_of": [
-    "rule:23a_i",
-    "rule:23a_ii"
+    "rule:23a_i"
    ],
    "modality": "modality:shall",
    "note": "33 CFR 83.24(c)(iii) replaces the international sternlight with two towing lights for a vessel pushing ahead or towing alongside; masthead is unconditional like rule:24c, sidelights and towing lights join only once underway as the sibling entry rule:24c:underway_lights (own predicate, no import, so nothing double-counts), and rule:24c is suppressed and replaced here rather than edited (REQ-SCOPE-4, Q-11, ADR 0018 point 3)."
@@ -2597,12 +2579,15 @@
    "rel:includes": [
     "rule:27b_ii"
    ],
+   "rel:overrides": [
+    "rule:30a:ball"
+   ],
    "modality": "modality:shall",
    "images": [
     "NRHB_27_d.png",
     "NRHB_27_diii.png"
    ],
-   "notes": "27(d)(iii): when at anchor these shapes are shown instead of Rule 30's."
+   "notes": "27(d)(iii): when at anchor these shapes are shown instead of Rule 30's, as rule:27d's lights are (ADR 0007)."
   },
   {
    "jurisdiction": "intl",
@@ -2653,6 +2638,40 @@
     "NRHB_27_f.png"
    ],
    "notes": "The day half of rule:27f: by day the Rule 23(a) lights are not carried, and the Rule 30 anchor ball applies to her at anchor by its own predicate, so nothing is imported."
+  },
+  {
+   "jurisdiction": "intl",
+   "id": "rule:27f:rule_23a_or_30",
+   "cite": "27(f)",
+   "when": {
+    "fact:activity": "activity:mine"
+   },
+   "lights": [],
+   "rel:conditional_includes": [
+    {
+     "when": {
+      "fact:position": "position:underway"
+     },
+     "rel:includes": [
+      "rule:23a_i",
+      "rule:23a_ii",
+      "rule:23a_iii_iv"
+     ],
+     "cite": "27(f)"
+    },
+    {
+     "when": {
+      "fact:position": "position:anchored"
+     },
+     "one_of": [
+      "rule:30a",
+      "rule:30b"
+     ],
+     "cite": "27(f)"
+    }
+   ],
+   "modality": "modality:shall",
+   "notes": "27(f) adds the three green lights 'to the lights prescribed for a power-driven vessel in Rule 23 or to the lights or shape prescribed for a vessel at anchor in Rule 30, as appropriate': which set is imported turns on fact:position, so both imports are gated (the 29(a) pattern). The anchored branch is genuine practice, added by A.464(XII) in 1981 — docs/verification/2026-09-05-rule27f-rule28-anchor-scenarios.md, Q1."
   },
   {
    "jurisdiction": "intl",
@@ -2900,8 +2919,11 @@
    "rel:in_lieu_of": [
     "rule:35g"
    ],
+   "rel:overrides": [
+    "rule:35g:gong"
+   ],
    "modality": "modality:shall",
-   "note": "The 35(c) signal at anchor, in lieu of the anchor bell. 35(d)'s 'carrying out her work' qualifies the restricted vessel only and no fact carries it, so it is unread."
+   "note": "The 35(c) signal at anchor, in lieu of the anchor bell and prevailing over the 100 m bell and gong, which also replaces rule:35g and so would otherwise be its alternative (ADR 0007, ADR 0019). 35(d)'s 'carrying out her work' qualifies the restricted vessel only and no fact carries it, so it is unread."
   },
   {
    "id": "rule:35e",
@@ -3531,7 +3553,7 @@
    "images": [
     "NRHB_24_d.png"
    ],
-   "note": "The two disjuncts are the predicates 24(a) and 24(c) select on, and the import keeps 23(a)(ii)'s own modality: the second masthead light binds at 50 m and over and is permitted below (ADR 0019)."
+   "note": "The two disjuncts are the predicates 24(a) and 24(c) select on, and the import keeps 23(a)(ii)'s own modality: the second masthead light binds at 50 m and over and is permitted below, so 24(a)(i) and 24(c) name only rule:23a_i in lieu, since an in_lieu_of on rule:23a_ii would remove this import (ADR 0019)."
   },
   {
    "id": "rule:27c",
