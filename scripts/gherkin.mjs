@@ -5,34 +5,46 @@
 //
 //   node scripts/gherkin.mjs   rewrite every .feature file
 //
-// Every scenario has the same three steps, so an implementation in any
-// language binds three step definitions:
+// A file bound to evaluate is rendered through that binding: its lift turns
+// each case into circumstances, and its reading names the part of the result
+// the case's entries are exact over. Every scenario has the same three steps,
+// so an implementation in any language binds three step definitions:
 //
 //   Given the <input> under "<jurisdiction>":   the verb's input as a JSON doc
 //                                               string; <input> is its name in
-//                                               operations.json (facts, situation)
+//                                               operations.json (circumstances)
 //   When the verb "<verb>" is evaluated
-//   Then exactly these entries apply:           | entry | modality |, a blank
+//   Then <reading> exactly:                     | entry | modality |, a blank
 //                                               modality asserting none
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { verbInputs } from './lifts.mjs';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 const read = (f) => JSON.parse(readFileSync(join(root, f), 'utf8'));
 
 export const featurePath = (fixtureFile) => fixtureFile.replace(/-fixtures\.json$/, '.feature');
 
-// [{verb, file, input}] for every fixture file an operation names.
+// The words a Then step uses for each reading a binding may name.
+const READINGS = {
+  signals: "self's signals are",
+  'appraisal.others[0].evaluation': 'the appraisal against the other is',
+};
+
+// One binding per fixture file an operation names: the evaluate binding where
+// the file has one, else the file's only binding.
 export function bindings() {
-  const out = [];
+  const byFile = new Map();
   for (const [verb, op] of Object.entries(read('data/operations.json').operations))
     for (const f of op.fixtures) {
-      if (f.case_inputs.length !== 1) throw new Error(`${verb}: ${f.file} has ${f.case_inputs.length} inputs`);
-      out.push({ verb, file: f.file, input: f.case_inputs[0] });
+      if (op.inputs.length !== 1) throw new Error(`${verb}: ${f.file} binds ${op.inputs.length} inputs`);
+      if (byFile.has(f.file) && verb !== 'evaluate' && byFile.get(f.file).verb !== 'evaluate')
+        throw new Error(`${f.file} is bound to ${byFile.get(f.file).verb} and ${verb}, neither evaluate`);
+      if (!byFile.has(f.file) || verb === 'evaluate') byFile.set(f.file, { verb, input: op.inputs[0].name, ...f });
     }
-  return out;
+  return [...byFile.values()];
 }
 
 const oneLine = (s) => s.replace(/\s+/g, ' ').trim();
@@ -60,7 +72,10 @@ function docString(value) {
   return ['"""json', ...json.split('\n'), '"""'];
 }
 
-export function render({ verb, file, input }) {
+export function render(binding) {
+  const { verb, file, input, reading } = binding;
+  const then = reading ? READINGS[reading] : 'exactly these entries apply';
+  if (!then) throw new Error(`${file}: no Then step for reading ${reading}`);
   const fixtures = read(file);
   const names = new Set();
   const lines = [
@@ -81,9 +96,9 @@ export function render({ verb, file, input }) {
     if (c.narrative) lines.push(`    ${description(c.narrative)}`, '');
     lines.push(
       `    Given the ${input} under "${c.jurisdiction ?? fixtures.jurisdiction}":`,
-      ...docString(c[input]).map((l) => `      ${l}`),
+      ...docString(verbInputs(binding, c)[0]).map((l) => `      ${l}`),
       `    When the verb "${verb}" is evaluated`,
-      '    Then exactly these entries apply:',
+      reading ? `    Then ${then} exactly:` : `    Then ${then}:`,
       ...table(rows).map((l) => `      ${l}`),
     );
   }
