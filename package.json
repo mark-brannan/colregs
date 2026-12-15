@@ -1,6 +1,6 @@
 {
   "name": "colregs",
-  "version": "0.3.11",
+  "version": "0.3.13",
   "description": "COLREGS 72 and its national amalgamations as language-neutral JSON — rule text, light definitions, and applicability predicates — with cross-implementation fixtures",
   "license": "Apache-2.0",
   "colregs": {
@@ -37,7 +37,7 @@
   ],
   "devDependencies": {
     "ajv": "^8.20.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "yaml": "^2.9.1"
   }
 }
