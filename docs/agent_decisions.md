@@ -42,3 +42,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261213t231036z
 - Gherkin spec: input as a JSON doc string; given step names the input per operations.json; entry|modality table always; @illustrative tag for non-binding cases; roles not rendered (brief names three steps); files beside their JSON in fixtures/ Undo: change the renderer and regenerate ([#265](https://github.com/mark-brannan/colregs/pull/265))
+
+### 20261215t032859z
+- rel:overrides not in_lieu_of for 27(d)(iii) and 35(d), after ADR 0007; us/inland 24c:towing_lights fixed alongside; 30(c) deck lights and 35(g) warning left as readings; 26(d) as known_omission Undo: revert ([#267](https://github.com/mark-brannan/colregs/pull/267))
