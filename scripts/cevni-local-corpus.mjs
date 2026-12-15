@@ -70,6 +70,7 @@ const LETTERED = new Set(['6.11', '6.14', '6.21bis']);
 const text = {};
 let art = null;
 let inTitle = false;
+const suspect = [];
 for (const raw of body) {
   const l = raw.replace(/\f/g, '');
   // A heading is the article number alone or followed by its title; a wrapped
@@ -96,8 +97,14 @@ for (const raw of body) {
   if (art === '1.01' && (m = /^(I|II|III|IV)\.\s+/.exec(l)) && m[1] === ROMAN[A.nextR]) {
     A.units.push([`(${m[1]})`, [l]]);
     A.nextR++;
-  } else if (art !== '1.01' && (m = /^\s{0,6}(\d+)\.\s+\S/.exec(l)) && Number(m[1]) === A.next) {
-    A.units.push([`(${m[1]})`, [l.replace(/^\s*\d+\.\s+/, '')]]);
+  } else if (art !== '1.01' && (m = /^(\s{0,6})(\d+)\.\s+\S/.exec(l)) && Number(m[2]) === A.next) {
+    // An indented sub-list ("1.", "2." inside a paragraph) would also pass the
+    // sequence test and shift every later paragraph into the wrong row while
+    // the keys still match. Openers within one article share an indent, so a
+    // deeper one is flagged for a look before any number is trusted.
+    if (A.indent === undefined) A.indent = m[1].length;
+    else if (m[1].length > A.indent) suspect.push(`${art}(${m[2]})`);
+    A.units.push([`(${m[2]})`, [l.replace(/^\s*\d+\.\s+/, '')]]);
     A.next++;
   } else if (LETTERED.has(art) && (m = /^\s{0,8}\(?([a-z])\)\s+\S/.exec(l)) && m[1] === A.nextL) {
     A.units.push([`(${m[1]})`, [l]]);
@@ -116,6 +123,9 @@ const extra = Object.keys(rows).filter((k) => !keys.has(k));
 console.log(`matched ${keys.size - missing.length} of ${keys.size} skeleton rows`);
 if (missing.length) console.log(`missing: ${missing.join(' ')}`);
 if (extra.length) console.log(`not in the skeleton: ${extra.join(' ')}`);
+// Matching keys prove the split found every row, not that each row holds its
+// own words; an opener deeper than its article's first is the known way that fails.
+if (suspect.length) console.log(`openers indented deeper than paragraph 1, check by eye: ${suspect.join(' ')}`);
 const paragraphs = Object.fromEntries([...keys].filter((k) => k in rows).map((k) => [k, { text: rows[k] }]));
 writeFileSync(outFile, JSON.stringify({ paragraphs }, null, 1));
 if (missing.length || extra.length) process.exit(1);

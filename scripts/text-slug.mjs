@@ -348,6 +348,13 @@ const range = opt('--rules', jur === 'intl' ? '1-19' : '1-99')
   .split('-')
   .map(Number);
 const inRange = (p) => Number(p.range) >= range[0] && Number(p.range) <= (range[1] ?? range[0]);
+// A corpus path the skeleton does not know has no range, so `inRange` would drop
+// it silently and every count would shrink with no warning: refuse instead.
+const unknown = Object.keys(corpus.paragraphs).filter((p) => !(p in intl));
+if (unknown.length) {
+  console.error(`${unknown.length} corpus paths not in the ${jur} skeleton: ${unknown.join(' ')}`);
+  process.exit(1);
+}
 const paragraphs = Object.entries(corpus.paragraphs)
   .map(([path, p]) => ({ path, ...intl[path], ...p }))
   .filter((p) => p.text !== undefined && inRange(p) && (!only || only.has(p.path)));
