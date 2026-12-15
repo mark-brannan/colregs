@@ -1121,12 +1121,12 @@ nothing is blocked while open.
   no instant. *Attachment:* course and speed when the role attached; any later
   change is a departure — checkable, occasionally absurd. *Steady state:* the
   vessel's settled condition, so a turn in progress may complete — seamanlike,
-  and needs a definition of "settled" the Rules lack. *Object-at-attachment:*
-  the manoeuvre visibly in progress when the role attached, if reasonably
-  apparent to the give-way vessel — needs both terms as facts; where it is not
-  apparent is open. No default. Recommend **object-at-attachment**, its
-  tolerance a monitor parameter: *Ever Smart* [62]–[64],
-  quoting *The Taunton*; research in colregs#72.
+  and needs a definition of "settled" the Rules lack. *Visible manoeuvre:* the
+  manoeuvre she was visibly making when the role attached, if reasonably
+  apparent to the give-way vessel — "visibly" and "apparent" are not facts yet,
+  and what she keeps otherwise is unanswered. No default. Recommend **visible
+  manoeuvre**, following *Ever Smart* paras 62–64 quoting *The Taunton*
+  (colregs#72); the departure tolerance stays a monitor parameter.
 
 Two decisions in pencil, cheap until a TLA+ module cites an id: the invariants
 live in their own document (`REQ-INV-1`–`REQ-INV-7`, §4.2) and the id scheme is
