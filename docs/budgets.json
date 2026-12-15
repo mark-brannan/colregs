@@ -33,7 +33,10 @@
     "docs/adr/0021-rule-20c-is-a-modality-shift.md": 135,
     "docs/adr/0026-the-thing-is-signals.md": 170,
     "docs/adr/INDEX.md": 200,
-    "docs/proposals/README.md": 60
+    "docs/proposals/README.md": 60,
+    "docs/engine-notes.md": 110,
+    "docs/formal-methods-glossary.md": 210,
+    "docs/formal-methods-reading-list.md": 70
   },
   "delta": {
     "targets": [
@@ -44,7 +47,10 @@
       "docs/**/*.md",
       "runbooks/*.md",
       "!docs/proposals/**",
-      "!docs/lineage.md"
+      "!docs/lineage.md",
+      "!docs/engine-notes.md",
+      "!docs/formal-methods-glossary.md",
+      "!docs/formal-methods-reading-list.md"
     ]
   },
   "json_prose": {
