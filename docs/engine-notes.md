@@ -29,7 +29,7 @@ Each composition decision below is tested in colregs-engine's `test/displays.tes
    is removed from every display and reported as exempted. Exempts
    relieve; they don't forbid.
 
-Items 2–5 are colregs' readings now, ruled in
+Items 2–5 are colregs' readings now, stated in
 [ADR 0019](https://github.com/mark-brannan/colregs/blob/main/docs/adr/0019-relation-reach-and-import-reads.md);
 each line below names the point that owns it.
 
@@ -64,7 +64,7 @@ each line below names the point that owns it.
    lights, no option taken, rank first (25(d)(ii): the torch). Every other
    modality keeps enumeration order: `shall-if-practicable` (25(d)(i)) is
    a floor with a fallback, not a concession. Read from `entries`, never
-   `chosen`. Ruled by Solace on
+   `chosen`. Argued on
    [searoom #152](https://github.com/mark-brannan/searoom/issues/152).
 
 ## Encounter, conduct and Rule 2 decisions
@@ -84,6 +84,6 @@ each line below names the point that owns it.
 16. **A Rule 2 grid is a first-match list of predicate regions.** None, or
     no match, is `inconclusive-in-model`, named in `assumptions_violated`.
 
-If any of these turn out to disagree with the data's intent, that is a
-colregs conversation (an issue with the failing fact record), not a
-quiet app-side patch.
+If any of these turn out to disagree with the data's intent, file an
+issue here with the failing fact record, not a quiet patch in
+colregs-engine.
