@@ -49,7 +49,7 @@ Measures colregs#83 for ADR 0010's pencil item. It decides nothing and writes no
 | 10 waste | 22 | 0 | 0 | 22 |
 | **total** | **469** | **18** | **48** | **403** |
 
-The 18 mirrors point at 17 distinct `intl` paragraphs in Rules 2, 6, 12, 14, 15, 18, 20, 25, 26, 27 and 29.
+### The 18 mirrors: 17 distinct `intl` paragraphs, in Rules 2, 6, 12, 14, 15, 18, 20, 25, 26, 27 and 29
 
 | CEVNI | `intl` | CEVNI | `intl` | CEVNI | `intl` |
 |---|---|---|---|---|---|
@@ -60,7 +60,7 @@ The 18 mirrors point at 17 distinct `intl` paragraphs in Rules 2, 6, 12, 14, 15,
 | 3.12(2) | 25(c) | 3.36(1) | 27(e)(ii) | 6.04(8) | 14(a) |
 | 3.13(7) | 25(e) | 3.37 | 27(f) | 6.34(2) | 18(c)(ii) |
 
-The 48 same-subject rows, with the `intl` paragraph each resembles:
+### The 48 same-subject rows, each with the `intl` paragraph it resembles
 
 ```
 1.01(I) 3(a)       3.08(2) 23(a)(ii)  3.13(6) 25(d)(ii)  6.01(1) 13(b)      6.10(2) 34(c)(i)
