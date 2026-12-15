@@ -15,7 +15,7 @@
 //                                               operations.json (circumstances)
 //   When the verb "<verb>" is evaluated
 //   Then <reading> exactly:                     | entry | modality |, a blank
-//                                               modality asserting none
+//                                               modality asserting nothing
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
