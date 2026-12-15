@@ -8,18 +8,18 @@ const NM_IN_M = 1852;
 // A fact record is self's, and nothing else is in view.
 const factsAsSelf = (facts) => ({ self: { fact: facts } });
 
-// A two-vessel situation as circumstances: the pair's in-sight becomes a
-// detection on her, self's bearing of her and the pair's range ride on her,
+// A two-vessel situation as circumstances: the pair's in-sight, where given,
+// becomes a detection on her, self's bearing of her and the pair's range ride on her,
 // the rest of the pair's geometry joins hers, and the pair's environment is
 // the conditions.
 function circumstancesOf(s) {
   const { 'geo:in_sight': inSight, 'geo:range_m': rangeM, ...pairGeo } = s.pair?.geo ?? {};
   const { 'geo:rel_bearing_deg': bearing, ...selfGeo } = s.self.geo ?? {};
-  const other = {
-    detected: inSight === false ? { radar: true } : { visual: true },
-    fact: s.other.fact,
-    geo: { ...s.other.geo, ...pairGeo },
-  };
+  const other = {};
+  // Absent in-sight stays absent: no detection, as evaluateCircumstances reads it.
+  if (inSight !== undefined) other.detected = inSight ? { visual: true } : { radar: true };
+  other.fact = s.other.fact;
+  other.geo = { ...s.other.geo, ...pairGeo };
   if (bearing !== undefined) other.bearing_deg = bearing;
   if (rangeM !== undefined) other.range_nm = rangeM / NM_IN_M;
   if (s.other.kin) other.kin = s.other.kin;
