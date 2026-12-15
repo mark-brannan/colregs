@@ -44,7 +44,12 @@ const intl = Object.fromEntries(
   ]),
 );
 const only = args.includes('--paths')
-  ? new Set(readFileSync(opt('--paths'), 'utf8').split('\n').filter(Boolean))
+  ? new Set(
+      readFileSync(opt('--paths'), 'utf8')
+        .split('\n')
+        .map((l) => l.trim())
+        .filter(Boolean),
+    )
   : null;
 const corpus = load(corpusFile);
 const appl = load('data/applicability.json');
@@ -346,6 +351,13 @@ const inRange = (p) => Number(p.range) >= range[0] && Number(p.range) <= (range[
 const paragraphs = Object.entries(corpus.paragraphs)
   .map(([path, p]) => ({ path, ...intl[path], ...p }))
   .filter((p) => p.text !== undefined && inRange(p) && (!only || only.has(p.path)));
+if (only) {
+  const unmatched = [...only].filter((p) => corpus.paragraphs[p]?.text === undefined);
+  if (unmatched.length) {
+    console.error(`--paths: ${unmatched.length} not in the corpus: ${unmatched.join(' ')}`);
+    process.exit(1);
+  }
+}
 const slugs = new Map(paragraphs.map((p) => [p.path, slugOf(p)]));
 
 if (args.includes('--json')) {

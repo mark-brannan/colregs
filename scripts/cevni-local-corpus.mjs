@@ -14,18 +14,28 @@
 // to no row and is dropped. Reads Rev.5's layout; another edition may need the
 // heading patterns adjusted.
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { relative, resolve, isAbsolute } from 'node:path';
+import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 
 const [txtFile, outFile] = process.argv.slice(2);
 if (!txtFile || !outFile) {
   console.error('usage: cevni-local-corpus.mjs <rev5e.txt> <out.json outside the repository>');
   process.exit(2);
 }
-const repo = fileURLToPath(new URL('..', import.meta.url));
-const rel = relative(repo, resolve(outFile));
-if (!rel.startsWith('..') && !isAbsolute(rel)) {
+// Real paths on both sides, so a symlink into the repository counts as inside;
+// `..cache/` is a name inside it, not a step out of it.
+const real = (p) => {
+  try {
+    return realpathSync(p);
+  } catch {
+    return p;
+  }
+};
+const repo = real(fileURLToPath(new URL('..', import.meta.url)));
+const outAbs = resolve(outFile);
+const rel = relative(repo, join(real(dirname(outAbs)), basename(outAbs)));
+if (!(rel === '..' || rel.startsWith(`..${sep}`) || isAbsolute(rel))) {
   console.error(`refusing to write CEVNI text inside the repository: ${outFile}`);
   process.exit(2);
 }
@@ -38,6 +48,7 @@ const keys = new Set(
 // The body runs from the first "Chapter 1" heading after the table of contents
 // to the first annex; running page headers and page numbers are dropped.
 const start = lines.findIndex((l, i) => i > 0 && /^\s+Chapter 1\s*$/.test(l) && !/\.{5}/.test(lines[i - 1] ?? ''));
+if (start < 0) throw new Error(`no "Chapter 1" heading after the table of contents in ${txtFile}`);
 let end = lines.findIndex((l, i) => i > start && /^\s*ANNEX 1\b/.test(l));
 if (end < 0) end = lines.length;
 const body = lines
@@ -61,9 +72,12 @@ let art = null;
 let inTitle = false;
 for (const raw of body) {
   const l = raw.replace(/\f/g, '');
-  const h = /^\s*Article (\d+\.\d{2})(?:\s?(bis|ter|quater))?\b/.exec(l);
+  // A heading is the article number alone or followed by its title; a wrapped
+  // cross-reference ("Article 6.04, paragraph 2, applies") is not one.
+  const h = /^\s*Article (\d+\.\d{2})(?:\s?(bis|ter|quater))?(?=\s*$|\s+[A-Z]|\s*[–-]\s)/.exec(l);
   if (h) {
     art = h[1] + (h[2] ?? '');
+    if (art in text) throw new Error(`Article ${art} seen twice; a cross-reference was read as a heading: ${l.trim()}`);
     text[art] = { units: [], pre: [], next: 1, nextL: 'a', nextR: 0 };
     inTitle = true;
     continue;
