@@ -1,6 +1,6 @@
 # Gherkin steps for implementers
 
-Bind these three steps in any language and replay `fixtures/*.feature` to show conformance ([ADR 0014](adr/0014-engine-interface-owned-by-colregs.md)).
+Bind these three steps in any language and replay `fixtures/*.feature` to show conformance ([ADR 0014](adr/0014-engine-interface-owned-by-colregs.md)). `scripts/gherkin.mjs` generates them; never edit.
 
 | Step                                               | Binds to in `data/operations.json`                                         |
 | -------------------------------------------------- | -------------------------------------------------------------------------- |
