@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.13](https://github.com/mark-brannan/colregs/compare/v0.3.12...v0.3.13) (2026-12-15)
+
+
+### Added
+
+* **python:** publish colregs data to PyPI ([#264](https://github.com/mark-brannan/colregs/issues/264)) ([875aa45](https://github.com/mark-brannan/colregs/commit/875aa45f3526881795d9ff8f9b809fa3f9353448))
+
+
+### Fixed
+
+* **data:** 27(g) no longer darkens a mine-clearance vessel under 12 m ([#261](https://github.com/mark-brannan/colregs/issues/261)) ([07e9bc8](https://github.com/mark-brannan/colregs/commit/07e9bc8ecbeab49fe372ab26dd32e1739585432e))
+
 ## [0.3.12](https://github.com/mark-brannan/colregs/compare/v0.3.11...v0.3.12) (2026-12-13)
 
 
