@@ -305,7 +305,11 @@ function tokens(text) {
     .toLowerCase()
     .replace(/[“”]/g, '"')
     .replace(/’/g, "'")
-    .replace(/manoeuv/g, jur === 'cevni' ? 'maneuv' : 'manoeuv') // British spelling, as in CEVNI's English text; intl slugs untouched
+    // British spelling, as in CEVNI's English text, mapped whole-word so the
+    // `maneuver` phrases and lemmas match; intl slugs untouched.
+    .replace(/\bmanoeuvr(e|es|ed|ing|able|ability)\b/g, (w, s) =>
+      jur === 'cevni' ? `maneuver${s === 'e' ? '' : s === 'es' ? 's' : s}` : w,
+    )
     .replace(/and\/or/g, ' ');
   const out = [];
   t = t.replace(/\brules?\s+(\d+)\s*-\s*(\d+)/g, (_, a, b) => {

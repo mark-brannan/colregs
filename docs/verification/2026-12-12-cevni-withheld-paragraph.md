@@ -95,11 +95,11 @@ Measures colregs#83 for ADR 0010's pencil item. It decides nothing and writes no
 | measure | CEVNI remainder | `intl` Rules 1-19 |
 |---|---:|---:|
 | paragraphs | 451 | 122 |
-| terms per slug, min / median / max | 2 / 13 / 139 | 0 / 6 / 34 |
+| terms per slug, min / median / max | 2 / 13 / 138 | 0 / 6 / 34 |
 | empty slugs | 0 | 1 |
 | identical-slug groups (rows) | 4 (9) | 3 (8) |
 | near-duplicate pairs, Jaccard 0.6 or more | 43 | 1 |
-| distinct terms | 1,524 | 355 |
+| distinct terms | 1,523 | 355 |
 | distinct terms left unlemmatised (`-ed`, `-ing`) | 349 | 12 |
 | single-letter terms (item labels, units) | 18 | 0 |
 
@@ -115,6 +115,7 @@ Measures colregs#83 for ADR 0010's pencil item. It decides nothing and writes no
 | item | value |
 |---|---|
 | method | as in the straw man: 451 slugs shuffled by the script's fixed hash of the path (`--blind`), given to two readers with no files and no tools |
+| slugs read | taken before `manoeuvre` was mapped whole-word to `maneuver`; 12 of the 451 slugs differ now, by that spelling only, so the answers were not re-asked |
 | strong reader | Claude Opus, standing in for a reader who knows CEVNI closely |
 | weak reader | Claude Haiku, standing in for one who knows it loosely |
 
