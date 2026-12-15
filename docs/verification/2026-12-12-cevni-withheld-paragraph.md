@@ -135,7 +135,7 @@ Measures colregs#83 for ADR 0010's pencil item. It decides nothing and writes no
 | applicability vocabulary | value |
 |---|---|
 | terms (of 93) some remainder slug carries | 53, against 67 for Rules 1-19 measured today (93 terms, not the straw man's 67: the vocabulary has grown) |
-| 19 missing from the remainder | the Rule 18 classes, `nuc`, `ram`, `cbd`, `wig`, `pilot`, `mine`, `in_sight`, `traffic_lane`, `tcpa_s`, `seaplane`, `non_displacement`, `doubt` |
+| carried by Rules 1-19, not the remainder: 19 (67 less the 48 both carry) | the Rule 18 classes (several terms, one entry here), `nuc`, `ram`, `cbd`, `wig`, `pilot`, `mine`, `in_sight`, `traffic_lane`, `tcpa_s`, `seaplane`, `non_displacement`, `doubt` |
 | carried by the remainder, not Rules 1-19 | `activity:diving`, `activity:pushing`, `position:moored`, `fact:on_mooring_buoy`, `tow_rigidity:alongside` |
 | per-entry half of the question | nothing to run on: no applicability entry is in force under `cevni` |
 
