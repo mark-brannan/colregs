@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.14](https://github.com/mark-brannan/colregs/compare/v0.3.13...v0.3.14) (2026-12-17)
+
+
+### Added
+
+* **fixtures:** render the fixtures as a Gherkin spec ([#265](https://github.com/mark-brannan/colregs/issues/265)) ([973e765](https://github.com/mark-brannan/colregs/commit/973e76576b6e835112b4d2742765ed1c2c81b663))
+
+
+### Fixed
+
+* **data:** four displays the pointer sweep found wrong against the Rule text ([#267](https://github.com/mark-brannan/colregs/issues/267)) ([d8dbc81](https://github.com/mark-brannan/colregs/commit/d8dbc8157880fc6368c21d6128afdf7ec719d8da))
+
 ## [0.3.13](https://github.com/mark-brannan/colregs/compare/v0.3.12...v0.3.13) (2026-12-15)
 
 
