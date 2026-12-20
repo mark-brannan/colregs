@@ -32,6 +32,16 @@
       "type": "string",
       "enum": ["asserted", "indicated", "nothing"]
     },
+    "decides": {
+      "$comment": "Paths into the circumstances to the facts or the notes that would settle which candidate she is.",
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "means": {
+      "$comment": "How a note was made: the detections other than `assumed`.",
+      "type": "string",
+      "enum": ["visual", "sound", "radar", "ais", "vhf"]
+    },
     "appraisalOfOther": {
       "type": "object",
       "additionalProperties": false,
@@ -39,18 +49,33 @@
       "properties": {
         "restedOn": { "$ref": "#/$defs/restedOn" },
         "evaluation": {
-          "$comment": "Today's two-vessel envelope over self and this other; absent when the appraisal rested on nothing.",
+          "$comment": "Today's two-vessel envelope over self and this other; absent when the appraisal rested on nothing or the candidates part.",
           "$ref": "circumstances-evaluation.schema.json"
         },
+        "candidates": {
+          "$comment": "Where what she could be parts the answer: one envelope per candidate.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["fact", "evaluation"],
+            "properties": {
+              "fact": { "$ref": "fact-record.schema.json" },
+              "evaluation": { "$ref": "circumstances-evaluation.schema.json" }
+            }
+          }
+        },
+        "decides": { "$ref": "#/$defs/decides" },
         "because": { "type": "string" }
       }
     },
     "indication": {
-      "$comment": "Parts C and D read backwards: the fact records her observed signals say she could be, each by the entries that say so; `consistent` compares that with her asserted fact when both are given.",
+      "$comment": "Parts C and D read backwards: the fact records her observed signals say she could be, each by the entries that say so and the means that bear it out. `inSight` is Rule 3(k) for the pair; `decides` is there where the candidates differ; `consistent` compares that with her asserted fact when both are given.",
       "type": "object",
       "additionalProperties": false,
       "required": ["couldBe"],
       "properties": {
+        "inSight": { "type": "boolean" },
         "couldBe": {
           "type": "array",
           "items": {
@@ -59,10 +84,12 @@
             "required": ["fact", "by"],
             "properties": {
               "fact": { "$ref": "fact-record.schema.json" },
-              "by": { "$ref": "evaluation.schema.json#/$defs/ruleIds" }
+              "by": { "$ref": "evaluation.schema.json#/$defs/ruleIds" },
+              "means": { "type": "array", "items": { "$ref": "#/$defs/means" } }
             }
           }
         },
+        "decides": { "$ref": "#/$defs/decides" },
         "consistent": { "type": "boolean" }
       }
     }
