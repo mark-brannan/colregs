@@ -45,3 +45,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261215t032859z
 - rel:overrides not in_lieu_of for 27(d)(iii) and 35(d), after ADR 0007; us/inland 24c:towing_lights fixed alongside; 30(c) deck lights and 35(g) warning left as readings; 26(d) as known_omission Undo: revert ([#267](https://github.com/mark-brannan/colregs/pull/267))
+
+### 20261220t004313z
+- The unified result schema lists observing's new keys as optional, because the engine's main does not return them yet Undo: add them to required once colregs-engine#189 lands ([#275](https://github.com/mark-brannan/colregs/pull/275))
