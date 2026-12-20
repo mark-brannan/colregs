@@ -33,12 +33,12 @@
       "enum": ["asserted", "indicated", "nothing"]
     },
     "decides": {
-      "$comment": "Paths into the circumstances to the facts or the notes that would settle which candidate she is.",
+      "$comment": "Paths into the circumstances to the facts or the notes that would settle which candidate she is, as `others[0].fact.fact:propulsion`.",
       "type": "array",
       "items": { "type": "string" }
     },
     "means": {
-      "$comment": "How a note was made: the detections other than `assumed`.",
+      "$comment": "How a note was made: the keys of circumstances.schema.json's `detected`, less `assumed`.",
       "type": "string",
       "enum": ["visual", "sound", "radar", "ais", "vhf"]
     },
