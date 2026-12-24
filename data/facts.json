@@ -155,7 +155,8 @@
   },
   "fact:towing_alongside": {
    "cite": "24(c)",
-   "actuable": false
+   "actuable": false,
+   "note": "The vessel is towing another alongside; the vessel being towed alongside is read with `activity:being_towed` and `tow_rigidity:alongside` (24(f)(ii))."
   },
   "fact:obstruction_exists": {
    "cite": "27(d)",

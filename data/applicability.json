@@ -535,7 +535,7 @@
     "rule:23a_i"
    ],
    "modality": "modality:shall",
-   "notes": "Also covers towing alongside (towing_alongside=true)."
+   "notes": "Towing alongside (fact:towing_alongside) is declared but not yet read by any predicate, so this entry does not yet cover it."
   },
   {
    "id": "rule:24e",
