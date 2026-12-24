@@ -535,7 +535,7 @@
     "rule:23a_i"
    ],
    "modality": "modality:shall",
-   "notes": "Also covers towing alongside (towed_alongside=true)."
+   "notes": "Also covers towing alongside (towing_alongside=true)."
   },
   {
    "id": "rule:24e",
