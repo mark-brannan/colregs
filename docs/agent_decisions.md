@@ -48,3 +48,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261220t004313z
 - The unified result schema lists observing's new keys as optional, because the engine's main does not return them yet Undo: add them to required once colregs-engine#189 lands ([#275](https://github.com/mark-brannan/colregs/pull/275))
+
+### 20261224t024608z
+- Bow fixture titles use the degree sign (40° on the starboard bow), the first in this data Test comment calling 15 degrees 'fine on the starboard bow' in test/data.test.mjs left as it is Undo: revert (no PR, branch main)
