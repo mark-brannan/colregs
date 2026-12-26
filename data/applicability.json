@@ -4104,7 +4104,7 @@
    "jurisdiction": "us/inland",
    "suppresses": "rule:34b:port",
    "cite": "34(b)",
-   "why": "33 CFR 83.34(b) supplements 83.34(a)'s whistle signals, where two flashes means 'I intend to leave you on my starboard side', so rule:34b:port does not hold as stated under us/inland (ADR 0018)."
+   "why": "33 CFR 83.34(b) supplements 83.34(a)'s whistle signals, where two flashes mean 'I intend to leave you on my starboard side', so rule:34b:port does not hold as stated under us/inland (ADR 0018)."
   },
   {
    "jurisdiction": "us/inland",

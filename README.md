@@ -80,8 +80,9 @@ deliberately lack, Rule 28, 18(d)(i) and 23(d)(ii), are tombstoned there
 spells differently, 23(d), replaces the international entry, and one it
 states differently, the towing lights that replace 24(c)'s sternlight, is
 tombstoned and replaced under its own id. Rule 34's manoeuvring signals say
-other things there: the international ones are tombstoned, 34(c)(i)'s are
-replaced, and `known_omissions` names the rest. Its skeleton is a delta of
+other things there: 34(a) to (c)'s international entries are tombstoned,
+34(c)(i)'s are replaced, and `known_omissions` names the rest. Its skeleton
+is a delta of
 the same kind: the paths whose text differs, the paths only it has, the
 five it lacks
 ([ADR 0020](docs/adr/0020-skeleton-is-a-delta.md)). That is the whole of
