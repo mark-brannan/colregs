@@ -66,3 +66,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t183557z
 - The us/inland skeleton delta carries 20(f), which has no intl counterpart (ADR 0020) Undo: drop the path from data/rules.json ([#280](https://github.com/mark-brannan/colregs/pull/280))
+
+### 20261226t185940z
+- Inland 34(c)(i) entries are rule:34c_i:power_driven_starboard and rule:34c_i:power_driven_port; a situation fixture may name its own jurisdiction; the inland skeleton states 18(d), 34(a) to (c), 34(g) and 34(h) per ADR 0020; inland 34(a) and (b) are suppressed before inland entries can be written Undo: revert the PR ([#281](https://github.com/mark-brannan/colregs/pull/281))
