@@ -5219,3 +5219,832 @@ Feature: evaluate
       | rule:8f_iii                  |          |
       | rule:15a:crossing            |          |
       | rule:15a:keep_out_of_the_way |          |
+
+  Scenario: 18(d): self power-driven, other constrained by her draught, US Inland
+    33 CFR 83.18(d) is [Reserved], so self owes the other vessel no duty not to impede her.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 40
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:cbd",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 220
+            },
+            "geo": {}
+          }
+        ]
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry   | modality |
+      | rule:11 |          |
+      | rule:4  |          |
+
+  Scenario: 34(a) and (b): the give-way vessel alters to starboard, US Inland
+    One short blast under 33 CFR 83.34(a) means 'I intend to leave you on my port side', which her helm does not say, so neither the whistle nor the light speaks for the turn.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 15
+          },
+          "kin": {
+            "kin:position": {
+              "latitude": 50,
+              "longitude": -1.4
+            },
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 12,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:yacht"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:alter_course": "alter_course:starboard"
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 40
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 280,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 1,
+              "geo:tcpa_s": 1023,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 40,
+            "range_nm": 3,
+            "kin": {
+              "kin:position": {
+                "latitude": 50.0383,
+                "longitude": -1.35
+              },
+              "kin:heading_deg": 300,
+              "kin:sog_kn": 7.83,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ]
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry                        | modality |
+      | rule:4                       |          |
+      | rule:11                      |          |
+      | rule:7d_i                    |          |
+      | rule:8f_iii                  |          |
+      | rule:15a:crossing            |          |
+      | rule:15a:keep_out_of_the_way |          |
+
+  Scenario: 34(a) and (b): the give-way vessel alters to port, US Inland
+    The same crossing with the helm the other way: two short blasts mean 'I intend to leave you on my starboard side' under 33 CFR 83.34(a), not a turn to port.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 15
+          },
+          "kin": {
+            "kin:position": {
+              "latitude": 50,
+              "longitude": -1.4
+            },
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 12,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:yacht"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:alter_course": "alter_course:port"
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 40
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 280,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 1,
+              "geo:tcpa_s": 1023,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 40,
+            "range_nm": 3,
+            "kin": {
+              "kin:position": {
+                "latitude": 50.0383,
+                "longitude": -1.35
+              },
+              "kin:heading_deg": 300,
+              "kin:sog_kn": 7.83,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ]
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry                        | modality |
+      | rule:4                       |          |
+      | rule:11                      |          |
+      | rule:7d_i                    |          |
+      | rule:8f_iii                  |          |
+      | rule:15a:crossing            |          |
+      | rule:15a:keep_out_of_the_way |          |
+
+  Scenario: 34(a) and (b): astern propulsion three miles off, US Inland
+    33 CFR 83.34(a) reaches power-driven vessels 'meeting or crossing at a distance within half a mile of each other', and these two are three miles apart.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 15
+          },
+          "kin": {
+            "kin:position": {
+              "latitude": 50,
+              "longitude": -1.4
+            },
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 12,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:yacht"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:astern_propulsion": true
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 40
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 280,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 1,
+              "geo:tcpa_s": 1023,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 40,
+            "range_nm": 3,
+            "kin": {
+              "kin:position": {
+                "latitude": 50.0383,
+                "longitude": -1.35
+              },
+              "kin:heading_deg": 300,
+              "kin:sog_kn": 7.83,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ]
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry                        | modality |
+      | rule:4                       |          |
+      | rule:11                      |          |
+      | rule:7d_i                    |          |
+      | rule:8f_iii                  |          |
+      | rule:15a:crossing            |          |
+      | rule:15a:keep_out_of_the_way |          |
+
+  Scenario: 34(d): self is in doubt, US Inland
+    33 CFR 83.34(d) prescribes the same five short and rapid blasts, so the international entries are inherited.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 15
+          },
+          "kin": {
+            "kin:position": {
+              "latitude": 50,
+              "longitude": -1.4
+            },
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 12,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:yacht"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:doubt": true
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 40
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 280,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 1,
+              "geo:tcpa_s": 1023,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 40,
+            "range_nm": 3,
+            "kin": {
+              "kin:position": {
+                "latitude": 50.0383,
+                "longitude": -1.35
+              },
+              "kin:heading_deg": 300,
+              "kin:sog_kn": 7.83,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ]
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry                        | modality |
+      | rule:4                       |          |
+      | rule:11                      |          |
+      | rule:7d_i                    |          |
+      | rule:8f_iii                  |          |
+      | rule:15a:crossing            |          |
+      | rule:15a:keep_out_of_the_way |          |
+      | rule:34d                     |          |
+      | rule:34d:flashes             |          |
+
+  Scenario: 34(c)(i): one short blast to overtake on the starboard side in a narrow channel, US Inland
+    Self comes up from dead astern in a narrow channel, where the international signal would be two prolonged blasts and one short; 33 CFR 83.34(c)(i)(1) prescribes one short blast.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 30
+          },
+          "kin": {
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 6,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:cargo"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:overtake_intent": "overtake_intent:starboard"
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 24
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 180,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 0,
+              "geo:tcpa_s": 324,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 0,
+            "range_nm": 0.26997840172786175,
+            "kin": {
+              "kin:heading_deg": 0,
+              "kin:sog_kn": 3,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ],
+        "conditions": {
+          "env:narrow_channel": true,
+          "env:traffic_lane": false
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry                             | modality |
+      | rule:4                            |          |
+      | rule:11                           |          |
+      | rule:7d_i                         |          |
+      | rule:8f_iii                       |          |
+      | rule:13a                          |          |
+      | rule:13b                          |          |
+      | rule:34c_i:power_driven_starboard |          |
+
+  Scenario: 34(c)(i): two short blasts to overtake on the port side in a narrow channel, US Inland
+    The same channel, the other side: 33 CFR 83.34(c)(i)(2).
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 30
+          },
+          "kin": {
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 6,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:cargo"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:overtake_intent": "overtake_intent:port"
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 24
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 180,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 0,
+              "geo:tcpa_s": 324,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 0,
+            "range_nm": 0.26997840172786175,
+            "kin": {
+              "kin:heading_deg": 0,
+              "kin:sog_kn": 3,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ],
+        "conditions": {
+          "env:narrow_channel": true,
+          "env:traffic_lane": false
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry                        | modality |
+      | rule:4                       |          |
+      | rule:11                      |          |
+      | rule:7d_i                    |          |
+      | rule:8f_iii                  |          |
+      | rule:13a                     |          |
+      | rule:13b                     |          |
+      | rule:34c_i:power_driven_port |          |
+
+  Scenario: 34(c)(i): one short blast to overtake in open water, US Inland
+    33 CFR 83.34(c) opens 'When in sight of one another' and names no narrow channel, so the signal is due in open water too, where the international Rules prescribe none.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 30
+          },
+          "kin": {
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 6,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:cargo"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:overtake_intent": "overtake_intent:starboard"
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 24
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 180,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 0,
+              "geo:tcpa_s": 324,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 0,
+            "range_nm": 0.26997840172786175,
+            "kin": {
+              "kin:heading_deg": 0,
+              "kin:sog_kn": 3,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ],
+        "conditions": {
+          "env:narrow_channel": false,
+          "env:traffic_lane": false
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry                             | modality |
+      | rule:4                            |          |
+      | rule:11                           |          |
+      | rule:7d_i                         |          |
+      | rule:8f_iii                       |          |
+      | rule:13a                          |          |
+      | rule:13b                          |          |
+      | rule:34c_i:power_driven_starboard |          |
+
+  Scenario: 34(c)(i): a sailing vessel overtaking sounds nothing, US Inland
+    33 CFR 83.34(c)(i) is addressed to 'A power-driven vessel intending to overtake another power-driven vessel', and self is under sail.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 30
+          },
+          "kin": {
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 6,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:yacht"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:overtake_intent": "overtake_intent:starboard"
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 24
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 180,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 0,
+              "geo:tcpa_s": 324,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 0,
+            "range_nm": 0.26997840172786175,
+            "kin": {
+              "kin:heading_deg": 0,
+              "kin:sog_kn": 3,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ],
+        "conditions": {
+          "env:narrow_channel": true,
+          "env:traffic_lane": false
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry       | modality |
+      | rule:4      |          |
+      | rule:11     |          |
+      | rule:7d_i   |          |
+      | rule:8f_iii |          |
+      | rule:13a    |          |
+      | rule:13b    |          |
+
+  Scenario: 34(c)(i): a sailing vessel being overtaken is sounded nothing, US Inland
+    The other gate of the same sentence: self is power-driven and the vessel ahead is under sail.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 30
+          },
+          "kin": {
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 6,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:cargo"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:overtake_intent": "overtake_intent:port"
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:sail",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 24
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 180,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 0,
+              "geo:tcpa_s": 324,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 0,
+            "range_nm": 0.26997840172786175,
+            "kin": {
+              "kin:heading_deg": 0,
+              "kin:sog_kn": 3,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:yacht"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ],
+        "conditions": {
+          "env:narrow_channel": true,
+          "env:traffic_lane": false
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry       | modality |
+      | rule:4      |          |
+      | rule:11     |          |
+      | rule:7d_i   |          |
+      | rule:8f_iii |          |
+      | rule:13a    |          |
+      | rule:13b    |          |
+      | rule:18a_iv |          |
+
+  Scenario: 34(c)(ii): the vessel about to be overtaken agrees, US Inland
+    Self is the vessel ahead and agrees; 33 CFR 83.34(c)(ii) has her sound 'a similar sound signal' to the one heard, never prolonged, short, prolonged, short.
+
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:making_way": true,
+            "fact:length_m": 24
+          },
+          "kin": {
+            "kin:heading_deg": 0,
+            "kin:sog_kn": 3,
+            "kin:rot_deg_min": 0,
+            "kin:dynamics": "dynamics:cargo"
+          },
+          "hist": {
+            "hist:was_overtaking": false,
+            "hist:latched_at_s": null
+          },
+          "act": {
+            "act:overtaking_agreement": true
+          }
+        },
+        "others": [
+          {
+            "detected": {
+              "visual": true
+            },
+            "fact": {
+              "fact:propulsion": "propulsion:power",
+              "fact:activity": "activity:none",
+              "fact:position": "position:underway",
+              "fact:making_way": true,
+              "fact:length_m": 30
+            },
+            "geo": {
+              "geo:rel_bearing_deg": 0,
+              "geo:bearing_change_deg_min": 0,
+              "geo:cpa_m": 0,
+              "geo:tcpa_s": 324,
+              "geo:risk_of_collision": true
+            },
+            "bearing_deg": 180,
+            "range_nm": 0.26997840172786175,
+            "kin": {
+              "kin:heading_deg": 0,
+              "kin:sog_kn": 6,
+              "kin:rot_deg_min": 0,
+              "kin:dynamics": "dynamics:cargo"
+            },
+            "hist": {
+              "hist:was_overtaking": false,
+              "hist:latched_at_s": null
+            }
+          }
+        ],
+        "conditions": {
+          "env:narrow_channel": true,
+          "env:traffic_lane": false
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then the appraisal against the other is exactly:
+      | entry       | modality |
+      | rule:4      |          |
+      | rule:11     |          |
+      | rule:7d_i   |          |
+      | rule:8f_iii |          |
+      | rule:13b    |          |

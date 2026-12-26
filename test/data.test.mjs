@@ -1430,21 +1430,21 @@ test("ADR 0020: each delta's skeleton is an RFC 7396 merge patch over the resolv
 test('suppressions: every tombstone is exercised by a fixture that would otherwise select the entry (REQ-VERIFY-3)', () => {
   for (const s of appl.suppressions ?? []) {
     const target = byId.get(s.suppresses);
-    const hit = fixtures.cases.some(
+    // A two-subject entry reads a situation, which no fact record states.
+    const [file, selects] =
+      (target.subjects ?? 1) > 1
+        ? [situationFixtures, (c) => c.status === 'binding' && matchesSituation(target.when, withDerived(c.situation))]
+        : [fixtures, (c) => matches(target.when, c.facts)];
+    const hit = file.cases.some(
       (c) =>
-        (c.jurisdiction ?? fixtures.jurisdiction) === s.jurisdiction &&
-        matches(target.when, c.facts) &&
-        !expectIds(c).includes(s.suppresses),
+        (c.jurisdiction ?? file.jurisdiction) === s.jurisdiction && selects(c) && !expectIds(c).includes(s.suppresses),
     );
     assert.ok(
       hit,
       `${s.jurisdiction} suppresses ${s.suppresses} but no ${s.jurisdiction} fixture matches its predicate and omits it`,
     );
-    const inherits = fixtures.cases.some(
-      (c) =>
-        (c.jurisdiction ?? fixtures.jurisdiction) === 'intl' &&
-        matches(target.when, c.facts) &&
-        expectIds(c).includes(s.suppresses),
+    const inherits = file.cases.some(
+      (c) => (c.jurisdiction ?? file.jurisdiction) === 'intl' && selects(c) && expectIds(c).includes(s.suppresses),
     );
     assert.ok(
       inherits,
@@ -2728,19 +2728,20 @@ test('rel:excludes is reciprocated and never carries a forceful modality (ADR 00
 // what `evaluateSignals` answers and what applicability-fixtures.json asserts.
 // This asserts applicability, not resolution: an entry a rel:overrides
 // displaces is still expected, and the precedence properties below resolve it.
-const applyingSituation = (s0) => {
+const applyingSituation = (s0, j = 'intl') => {
   const s = withDerived(s0);
   return appl.entries
-    .filter((e) => (!isDisplay(e) || (e.subjects ?? 1) > 1) && matchesSituation(e.when, s))
+    .filter((e) => (!isDisplay(e) || (e.subjects ?? 1) > 1) && inJurisdiction(e, j) && matchesSituation(e.when, s))
     .map((e) => e.id);
 };
+const situationJurisdiction = (c) => c.jurisdiction ?? situationFixtures.jurisdiction;
 const bindingCases = situationFixtures.cases.filter((c) => c.status === 'binding');
 
 test('situation fixtures: every situation selects exactly the expected entries', () => {
   assert.ok(bindingCases.length > 0, 'no binding situation fixture; the replay would assert nothing');
   for (const c of bindingCases) {
     const want = expectIds(c).sort();
-    assert.deepEqual(applyingSituation(c.situation).sort(), want, c.name);
+    assert.deepEqual(applyingSituation(c.situation, situationJurisdiction(c)).sort(), want, c.name);
   }
 });
 
@@ -2754,8 +2755,12 @@ test('situation fixtures: an expected modality is the modality the entry carries
 });
 
 test('REQ-VERIFY-3: every two-subject entry is exercised by a fixture and excluded by another', () => {
-  const selected = bindingCases.map((c) => new Set(applyingSituation(c.situation)));
+  const replayed = bindingCases.map((c) => {
+    const j = situationJurisdiction(c);
+    return { j, ids: new Set(applyingSituation(c.situation, j)) };
+  });
   for (const e of twoSubject) {
+    const selected = replayed.filter(({ j }) => inJurisdiction(e, j)).map(({ ids }) => ids);
     assert.ok(
       selected.some((s) => s.has(e.id)),
       `${e.id} is never selected by a situation fixture`,
@@ -2786,7 +2791,7 @@ const FORCEFUL = new Set([
 
 // Roles the applying entries assign, keyed by the subject of the *original*
 // situation: 'A' is self as the fixture wrote it, 'B' is the other vessel.
-function pooledRoles(situation0) {
+function pooledRoles(situation0, j = 'intl') {
   const situation = withDerived(situation0);
   const out = [];
   for (const [s, mine, theirs] of [
@@ -2794,7 +2799,7 @@ function pooledRoles(situation0) {
     [swap(situation), 'B', 'A'],
   ]) {
     for (const e of precedence) {
-      if (!matchesSituation(e.when, s)) continue;
+      if (!inJurisdiction(e, j) || !matchesSituation(e.when, s)) continue;
       out.push({ entry: e, [mine]: e.effect.self, [theirs]: e.effect.other });
     }
   }
@@ -2815,7 +2820,9 @@ function resolve_(pool) {
 const HELM_ROLES = new Set(['role:give-way', 'role:stand-on', 'role:keep-clear']);
 
 function rolesFor(c, subject) {
-  const pool = resolve_(pooledRoles(c.situation)).filter((r) => FORCEFUL.has(r.entry.modality));
+  const pool = resolve_(pooledRoles(c.situation, situationJurisdiction(c))).filter((r) =>
+    FORCEFUL.has(r.entry.modality),
+  );
   const roles = new Map();
   for (const r of pool) {
     if (!r[subject] || r[subject] === 'role:none') continue;
@@ -2829,7 +2836,9 @@ test('ADR 0016: a case that states roles states the pooled, resolved roles of bo
   assert.ok(stated.length > 0, 'no situation fixture states roles; ADR 0016 would bind nothing');
   const key = (x) => `${x.role} ${x.by}`;
   for (const c of stated) {
-    const pool = resolve_(pooledRoles(c.situation)).filter((r) => FORCEFUL.has(r.entry.modality));
+    const pool = resolve_(pooledRoles(c.situation, situationJurisdiction(c))).filter((r) =>
+      FORCEFUL.has(r.entry.modality),
+    );
     for (const [subject, side] of [
       ['A', 'self'],
       ['B', 'other'],
@@ -2878,7 +2887,9 @@ test('precedence: 18(d) lays shall-not-impede on a vessel Rule 18 also makes sta
 
 test('precedence: never both give-way, never both stand-on', () => {
   for (const c of bindingCases) {
-    const pool = resolve_(pooledRoles(c.situation)).filter((r) => FORCEFUL.has(r.entry.modality));
+    const pool = resolve_(pooledRoles(c.situation, situationJurisdiction(c))).filter((r) =>
+      FORCEFUL.has(r.entry.modality),
+    );
     for (const role of ['role:give-way', 'role:stand-on']) {
       const a = pool.some((r) => r.A === role);
       const b = pool.some((r) => r.B === role);

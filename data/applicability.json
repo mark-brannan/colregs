@@ -150,6 +150,26 @@
    "cite": "13(a), 9(b), 9(c), 10(i), 10(j)",
    "what": "Whether 13(a)'s 'Notwithstanding anything contained in the Rules 4-18' displaces 'shall not impede the passage' in 9(b), 9(c) and 10(i) and 'shall not impede the safe passage' in 10(j).",
    "why": "rule:13a overrides none of the four, so an overtaking vessel can hold `role:give-way` and `role:shall-not-impede` at once, and a vessel being overtaken keeps `role:shall-not-impede`. Two readings: Rules 9 and 10 are among Rules 4-18, so 13(a) displaces their duties; or both duties stand, as 8(f)(ii) keeps the duty not to impede alive when risk of collision arises. Q-36 is the same shape."
+  },
+  {
+   "cite": "34(a), 34(b)",
+   "what": "Under us/inland, 'When power-driven vessels are in sight of one another and meeting or crossing at a distance within half a mile of each other', one short blast 'to mean “I intend to leave you on my port side”', two for 'my starboard side' and three for 'I am operating astern propulsion', the same signal from the other vessel 'if in agreement' (33 CFR 83.34(a)), and one, two or three flashes to supplement them (33 CFR 83.34(b)).",
+   "why": "No fact says two vessels are meeting or crossing, which the classification entries produce and no predicate reads, and no act says on which side a vessel intends to leave the other or that she agrees to it: `act:alter_course` is which way she turns."
+  },
+  {
+   "cite": "34(c)(ii)",
+   "what": "Under us/inland, 'The power-driven vessel about to be overtaken shall, if in agreement, sound a similar sound signal.' (33 CFR 83.34(c)(ii))",
+   "why": "`act:overtaking_agreement` says she agrees and not to which side; the side is in the overtaking vessel's `act:overtake_intent`, which no entry reads as the other's, so the answer is unwritten, not inexpressible."
+  },
+  {
+   "cite": "34(g)",
+   "what": "Under us/inland, 'When a power-driven vessel is leaving a dock or berth, she shall sound one prolonged blast.' (33 CFR 83.34(g))",
+   "why": "No fact says a vessel is leaving a dock or berth."
+  },
+  {
+   "cite": "34(h)",
+   "what": "Under us/inland, a vessel that 'reaches agreement with another vessel in a head-on, crossing, or overtaking situation, as for example, by using the radiotelephone' is 'not obliged to sound the whistle signals prescribed by this Rule, but may do so' (33 CFR 83.34(h)).",
+   "why": "No fact says the vessels have reached agreement by radiotelephone or otherwise, so rule:34c_i:power_driven_starboard and rule:34c_i:power_driven_port stay `modality:shall` where 34(h) makes them optional."
   }
  ],
  "represented_paragraphs": [
@@ -3967,6 +3987,56 @@
    ],
    "modality": "modality:exempt",
    "notes": "Relieves the 24(e) and 24(g) displays and emits no set of its own: 'all possible measures shall be taken to light the vessel or object towed or at least to indicate the presence of such vessel or object', and what is possible is the vessel's judgement, as for rule:31."
+  },
+  {
+   "id": "rule:34c_i:power_driven_starboard",
+   "jurisdiction": "us/inland",
+   "cite": "34(c)(i)",
+   "category": "category:display",
+   "subjects": 2,
+   "when": {
+    "pair:geo:in_sight": true,
+    "self:fact:propulsion": "propulsion:power",
+    "other:fact:propulsion": "propulsion:power",
+    "self:act:overtake_intent": "overtake_intent:starboard"
+   },
+   "signal": [
+    {
+     "sequence": [
+      {
+       "element": "sound:short_blast",
+       "count": 1
+      }
+     ]
+    }
+   ],
+   "modality": "modality:shall",
+   "note": "33 CFR 83.34(c)(i)(1), 'I intend to overtake you on your starboard side': between two power-driven vessels and in any waters, where rule:34c_i:starboard reads a narrow channel and no propulsion."
+  },
+  {
+   "id": "rule:34c_i:power_driven_port",
+   "jurisdiction": "us/inland",
+   "cite": "34(c)(i)",
+   "category": "category:display",
+   "subjects": 2,
+   "when": {
+    "pair:geo:in_sight": true,
+    "self:fact:propulsion": "propulsion:power",
+    "other:fact:propulsion": "propulsion:power",
+    "self:act:overtake_intent": "overtake_intent:port"
+   },
+   "signal": [
+    {
+     "sequence": [
+      {
+       "element": "sound:short_blast",
+       "count": 2
+      }
+     ]
+    }
+   ],
+   "modality": "modality:shall",
+   "note": "33 CFR 83.34(c)(i)(2), 'I intend to overtake you on your port side', on the same terms as rule:34c_i:power_driven_starboard."
   }
  ],
  "suppressions": [
@@ -3999,6 +4069,66 @@
    "suppresses": "rule:24c",
    "cite": "24(c)",
    "why": "33 CFR 83.24(c)(iii) replaces the international sternlight with two towing lights in a vertical line, so rule:24c does not hold as stated under us/inland; rule:24c:towing_lights is the replacement (Q-11, ADR 0018 point 3)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:18d_i",
+   "cite": "18(d)(i)",
+   "why": "33 CFR 83.18(d) is [Reserved]: 'constrained by her draft' is not an Inland Rules status, so no vessel owes the 18(d)(i) duty under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34a:starboard",
+   "cite": "34(a)",
+   "why": "33 CFR 83.34(a) gives one short blast the meaning 'I intend to leave you on my port side', and only between power-driven vessels meeting or crossing within half a mile, so rule:34a:starboard does not hold as stated under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34a:port",
+   "cite": "34(a)",
+   "why": "33 CFR 83.34(a) gives two short blasts the meaning 'I intend to leave you on my starboard side', and only between power-driven vessels meeting or crossing within half a mile, so rule:34a:port does not hold as stated under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34a:astern",
+   "cite": "34(a)",
+   "why": "33 CFR 83.34(a) keeps three short blasts for 'I am operating astern propulsion' but only between power-driven vessels meeting or crossing within half a mile, so rule:34a:astern does not hold as stated under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34b:starboard",
+   "cite": "34(b)",
+   "why": "33 CFR 83.34(b) supplements 83.34(a)'s whistle signals, where one flash means 'I intend to leave you on my port side', so rule:34b:starboard does not hold as stated under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34b:port",
+   "cite": "34(b)",
+   "why": "33 CFR 83.34(b) supplements 83.34(a)'s whistle signals, where two flashes means 'I intend to leave you on my starboard side', so rule:34b:port does not hold as stated under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34b:astern",
+   "cite": "34(b)",
+   "why": "33 CFR 83.34(b) supplements 83.34(a)'s whistle signals, which only power-driven vessels meeting or crossing within half a mile sound, so rule:34b:astern does not hold as stated under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34c_i:starboard",
+   "cite": "34(c)(i)",
+   "why": "33 CFR 83.34(c)(i) signals this intention with one short blast, between power-driven vessels in any waters; rule:34c_i:power_driven_starboard is the replacement (ADR 0018 point 3)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34c_i:port",
+   "cite": "34(c)(i)",
+   "why": "33 CFR 83.34(c)(i) signals this intention with two short blasts, between power-driven vessels in any waters; rule:34c_i:power_driven_port is the replacement (ADR 0018 point 3)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:34c_ii",
+   "cite": "34(c)(ii)",
+   "why": "33 CFR 83.34(c)(ii) answers with 'a similar sound signal' to the one heard, so the prolonged, short, prolonged, short of rule:34c_ii is deliberately absent under us/inland (ADR 0018)."
   }
  ],
  "modality_shifts": [
