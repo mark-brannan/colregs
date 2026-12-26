@@ -54,3 +54,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t180432z
 - Rule 25 holds for a sail or oars pusher only with fact:composite_unit false, as rule:24d reads it, since 24(b) regards a composite unit as power-driven. Undo: add activity:pushing to the activity list and drop the second branch. ([#278](https://github.com/mark-brannan/colregs/pull/278))
+
+### 20261226t180438z
+- The 24(a) entries are gated on propulsion:power in the same PR as the Rule 25 change. Undo: revert the four gates. ([#278](https://github.com/mark-brannan/colregs/pull/278))
