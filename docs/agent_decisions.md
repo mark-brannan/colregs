@@ -63,3 +63,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t181951z
 - 20(b)'s ban on other lights is recorded in rule:20b's note, not known_omissions, and the stale length exemption for 13(c), 14(c) is dropped Undo: restore the note and the exemption line ([#280](https://github.com/mark-brannan/colregs/pull/280))
+
+### 20261226t183557z
+- The us/inland skeleton delta carries 20(f), which has no intl counterpart (ADR 0020) Undo: drop the path from data/rules.json ([#280](https://github.com/mark-brannan/colregs/pull/280))
