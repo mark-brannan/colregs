@@ -88,8 +88,8 @@
   },
   {
    "cite": "13(c), 14(c)",
-   "what": "When a vessel is in any doubt as to whether she is overtaking, or whether a head-on situation exists, she shall assume that it is the case and act accordingly.",
-   "why": "Doubt is a state of the observer, not a fact of the situation, and the one thing the predicate language will not do is fire on an absent fact -- which is the nearest thing to doubt it has. Modelling these would mean either a `doubt` boolean, which asks a consumer to report a mental state, or reading absence as assertion, which reverses the rule the whole language is built on. 12(a)(iii) is the same shape and is modelled, only because 12(b) makes the uncertainty a value of a fact that is present. Q-41."
+   "what": "13(c): 'When a vessel is in any doubt as to whether she is overtaking another, she shall assume that this is the case and act accordingly.' 14(c): 'When a vessel is in any doubt as to whether such a situation exists she shall assume that it does exist and act accordingly.'",
+   "why": "Doubt nobody reported is an absent fact, and an absent fact satisfies nothing (Q-33). A reported doubt is a present fact, as `act:doubt` is for 34(d) and `wind_side:unknown` is for 12(a)(iii), so that ground does not reach it. Two readings: doubt is a state of the observer and no fact of the situation, or a reported doubt is a fact these paragraphs read. Q-41."
   },
   {
    "cite": "14(a)",
@@ -125,6 +125,31 @@
    "cite": "26(d)",
    "what": "The Annex II additional signals for a vessel engaged in fishing in close proximity to other vessels engaged in fishing: shooting and hauling nets, the purse seiner hampered by her gear.",
    "why": "No fact says a vessel is fishing in close proximity to others or which Annex II operation she is in, and Annex II is not in the skeleton, so no entry can select or cite those signals; the SignalK decode table's `annex_ii_signal` hint is read by nothing."
+  },
+  {
+   "cite": "20(f)",
+   "what": "Under us/inland, 'A vessel's navigation lights and shapes may be lowered if necessary to pass under a bridge.' (33 CFR 83.20(f))",
+   "why": "No fact says a vessel is passing under a bridge, and the us/inland skeleton carries no 20(f) for an entry to cite."
+  },
+  {
+   "cite": "23(d)(iii)",
+   "what": "'the masthead light or all-round white light on a power-driven vessel of less than 12 meters in length may be displaced from the fore and aft center line of the vessel if center line fitting is not practicable, provided that the sidelights are combined in one lantern which shall be carried on the fore and aft center line of the vessel or located as nearly as practicable in the same fore and aft line as the masthead light or the all-round white light.'",
+   "why": "No fact says center line fitting is not practicable, and no entry states where across the vessel a light sits. Under us/inland the paragraph has no counterpart; 33 CFR 83.21(a) and (b) place these lights instead."
+  },
+  {
+   "cite": "18(a), 18(b), 18(c), 18(d)(i), 18(f)(i)",
+   "what": "The other vessel when she is not underway. 18(a): 'A power-driven vessel underway shall keep out of the way of'. 18(b): 'A sailing vessel underway shall keep out of the way of'. 18(c): 'A vessel engaged in fishing when underway shall, so far as possible, keep out of the way of'. 18(d)(i): 'avoid impeding the safe passage of a vessel constrained by her draft'. 18(f)(i): 'keep well clear of all other vessels'.",
+   "why": "Every one of these entries reads `position:underway` on the other vessel, which none of the paragraphs says, so none assigns a role toward a vessel anchored, moored or aground. Two readings: the other vessel may be in any position, as 26(a)'s vessel 'engaged in fishing, whether underway or at anchor' can be; or Rule 18 ranks vessels that are both underway."
+  },
+  {
+   "cite": "13(a)",
+   "what": "'any vessel overtaking any other shall keep out of the way of the vessel being overtaken', where the other is not underway.",
+   "why": "rule:13a reads `position:underway` on the other vessel, which the paragraph does not say. Two readings: 'any other' includes a vessel at anchor; or only a vessel underway is overtaken, since 13(b) tests for a position from which 'she would be able to see only the sternlight of that vessel but neither of her sidelights', and a vessel at anchor exhibits no such lights."
+  },
+  {
+   "cite": "13(a), 9(b), 9(c), 10(i), 10(j)",
+   "what": "Whether 13(a)'s 'Notwithstanding anything contained in the Rules 4-18' displaces 'shall not impede the passage' in 9(b), 9(c) and 10(i) and 'shall not impede the safe passage' in 10(j).",
+   "why": "rule:13a overrides none of the four, so an overtaking vessel can hold `role:give-way` and `role:shall-not-impede` at once, and a vessel being overtaken keeps `role:shall-not-impede`. Two readings: Rules 9 and 10 are among Rules 4-18, so 13(a) displaces their duties; or both duties stand, as 8(f)(ii) keeps the duty not to impede alive when risk of collision arises."
   }
  ],
  "represented_paragraphs": [
@@ -147,7 +172,7 @@
    "jurisdiction": "intl",
    "cite": "20(b)",
    "category": "category:scope",
-   "note": "The lights are complied with from sunset to sunrise. Represented by the shape of the table rather than by a predicate: a light entry reads no time fact, so it is in force for every record. A `time:night` gate would be the wrong reading twice over -- it would silence every light for every record that omits time (Q-33), and 20(c) keeps the lights in force by day (ADR 0021)."
+   "note": "No light entry reads time: a `time:night` gate would silence every record that omits it (Q-33) and 20(c) keeps the lights in force by day (ADR 0021). No entry states the paragraph's ban: 'no other lights shall be exhibited, except such lights which cannot be mistaken for the lights specified in these Rules or do not impair their visibility or distinctive character, or interfere with the keeping of a proper look-out'."
   },
   {
    "id": "rule:20c",
@@ -1805,7 +1830,7 @@
     "rule:12a_iii"
    ],
    "note": "Categorised `category:precedence`, not `category:classification` as ADR 0005 sec. 1 and the proposal's first-cut table have it. 13(a) is the one paragraph of Rule 13 that assigns a role, and a `category:classification` entry has no field to put a role in; 13(b)'s sector test is the classification and is what starts the overtaking history. Q-14 settles membership paragraph by paragraph and this is one of them. The predicate now carries both halves of 'any vessel overtaking any other': the 13(b) sector, which rule:13b classifies, and 13(d)'s overtaking history, which rule:13d classifies. They are a disjunction, which is what the entry could not write before the predicate language grew `any_of` (Q-33). Now also overrides the three Rule 12 entries: 'notwithstanding anything contained in' the Rules of Part B Sections I and II includes Rule 12, and two sailing vessels in an overtaking would otherwise hold 13(a)'s and 12(a)'s roles at once (Q-40). The sector branch now also reads `other:hist:was_overtaking: false`, so it cannot newly name a second give-way vessel while the other side already holds 13(d)'s overtaking history -- once overtaking, always overtaking, on whichever vessel history says holds the role (Q-47).",
-   "gap": "Only self's side, directional by design -- but not, as once claimed here, recoverable by reading this entry with the vessels swapped: Q-47's `other:hist:was_overtaking: false` guard blocks that swapped read once the overtaking history is set, so nothing today names the overtaken vessel stand-on from this entry. Also cannot say 13(c) (doubt is not a fact) and inherits rule:13b's speed-comparison gap. Q-41, Q-46."
+   "gap": "Only self's side, directional by design -- but not, as once claimed here, recoverable by reading this entry with the vessels swapped: Q-47's `other:hist:was_overtaking: false` guard blocks that swapped read once the overtaking history is set, so nothing today names the overtaken vessel stand-on from this entry. Also cannot say 13(c) (whether a reported doubt is a fact is open) and inherits rule:13b's speed-comparison gap. Q-41, Q-46."
   },
   {
    "id": "rule:9b",
