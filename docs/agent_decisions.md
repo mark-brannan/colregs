@@ -57,3 +57,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t180438z
 - The 24(a) entries are gated on propulsion:power in the same PR as the Rule 25 change. Undo: revert the four gates. ([#278](https://github.com/mark-brannan/colregs/pull/278))
+
+### 20261226t181942z
+- rule:13a's gap no longer says doubt is not a fact; it says the question is open, as REQ-INV-5 asks Undo: restore the phrase in rule:13a's gap ([#280](https://github.com/mark-brannan/colregs/pull/280))
