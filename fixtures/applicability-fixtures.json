@@ -816,7 +816,8 @@
     "fact:composite_unit": false
    },
    "expect": [
-    "rule:25d_ii"
+    "rule:25d_ii",
+    "rule:25d_ii:all_round_white_light"
    ]
   },
   {
@@ -830,7 +831,8 @@
     "fact:tow_length_m": 50
    },
    "expect": [
-    "rule:25d_ii"
+    "rule:25d_ii",
+    "rule:25d_ii:all_round_white_light"
    ]
   },
   {
@@ -2828,6 +2830,221 @@
    "expect": [
     "rule:24e",
     "rule:24h"
+   ]
+  },
+  {
+   "name": "Inland 24(g)(i): partly submerged object, 24.9 m breadth, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:activity": "activity:being_towed",
+    "fact:position": "position:underway",
+    "fact:partly_submerged": true,
+    "fact:length_m": 50,
+    "fact:beam_m": 24.9
+   },
+   "expect": [
+    "rule:24e",
+    "rule:24g",
+    "rule:24g_i"
+   ]
+  },
+  {
+   "name": "Inland 24(g)(i): dracone, 24.9 m breadth, shows both end lights, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:activity": "activity:being_towed",
+    "fact:position": "position:underway",
+    "fact:partly_submerged": true,
+    "fact:length_m": 50,
+    "fact:beam_m": 24.9,
+    "fact:dracone": true
+   },
+   "expect": [
+    "rule:24e",
+    "rule:24g",
+    "rule:24g_i"
+   ]
+  },
+  {
+   "name": "Inland 24(g)(ii): partly submerged object, 25.0 m breadth, shows four lights, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:activity": "activity:being_towed",
+    "fact:position": "position:underway",
+    "fact:partly_submerged": true,
+    "fact:length_m": 50,
+    "fact:beam_m": 25
+   },
+   "expect": [
+    "rule:24e",
+    "rule:24g",
+    "rule:24g_ii:length_and_breadth"
+   ]
+  },
+  {
+   "name": "24(h): partly submerged object, 25.0 m breadth, for which the 24(g) display is impracticable",
+   "facts": {
+    "fact:activity": "activity:being_towed",
+    "fact:position": "position:underway",
+    "fact:partly_submerged": true,
+    "fact:length_m": 50,
+    "fact:beam_m": 25,
+    "fact:tow_display_impracticable": true
+   },
+   "expect": [
+    "rule:24e",
+    "rule:24g",
+    "rule:24g_ii",
+    "rule:24h"
+   ]
+  },
+  {
+   "name": "Inland 24(h): partly submerged object, 25.0 m breadth, for which the 24(g) display is impracticable, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:activity": "activity:being_towed",
+    "fact:position": "position:underway",
+    "fact:partly_submerged": true,
+    "fact:length_m": 50,
+    "fact:beam_m": 25,
+    "fact:tow_display_impracticable": true
+   },
+   "expect": [
+    "rule:24e",
+    "rule:24g",
+    "rule:24g_ii:length_and_breadth",
+    "rule:24h",
+    "rule:24h:length_and_breadth"
+   ]
+  },
+  {
+   "name": "Inland 25(d)(i): 6.9 m sailing vessel may show an all-round white light in place of the torch, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:propulsion": "propulsion:sail",
+    "fact:activity": "activity:none",
+    "fact:position": "position:underway",
+    "fact:length_m": 6.9
+   },
+   "expect": [
+    "rule:25a",
+    "rule:25b",
+    "rule:25c",
+    "rule:25d_i",
+    "rule:25d_i:all_round_white_light"
+   ]
+  },
+  {
+   "name": "Inland 25(d)(i): 7.0 m sailing vessel, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:propulsion": "propulsion:sail",
+    "fact:activity": "activity:none",
+    "fact:position": "position:underway",
+    "fact:length_m": 7
+   },
+   "expect": [
+    "rule:25a",
+    "rule:25b",
+    "rule:25c"
+   ]
+  },
+  {
+   "name": "Inland 25(d)(ii): 10 m vessel under oars may show an all-round white light in place of the torch, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:propulsion": "propulsion:oars",
+    "fact:activity": "activity:none",
+    "fact:position": "position:underway",
+    "fact:length_m": 10
+   },
+   "expect": [
+    "rule:25d_ii",
+    "rule:25d_ii:all_round_white_light"
+   ]
+  },
+  {
+   "name": "25(e): motorsailing yacht 11.9 m by day, the cone is required",
+   "facts": {
+    "fact:propulsion": "propulsion:power",
+    "fact:activity": "activity:none",
+    "fact:position": "position:underway",
+    "fact:length_m": 11.9,
+    "fact:motorsailing": true,
+    "fact:time": "time:day"
+   },
+   "expect": [
+    "rule:23a_i",
+    "rule:23a_ii",
+    "rule:23a_iii_iv",
+    "rule:23d_i",
+    {
+     "entry": "rule:25e",
+     "modality": "modality:shall"
+    }
+   ]
+  },
+  {
+   "name": "Inland 25(e): motorsailing yacht 11.9 m by day, the cone is optional, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:propulsion": "propulsion:power",
+    "fact:activity": "activity:none",
+    "fact:position": "position:underway",
+    "fact:length_m": 11.9,
+    "fact:motorsailing": true,
+    "fact:time": "time:day"
+   },
+   "expect": [
+    "rule:23a_i",
+    "rule:23a_ii",
+    "rule:23a_iii_iv",
+    "rule:23d",
+    {
+     "entry": "rule:25e:less_than_12m",
+     "modality": "modality:may"
+    }
+   ]
+  },
+  {
+   "name": "25(e): motorsailing yacht 12.0 m by day, the cone is required",
+   "facts": {
+    "fact:propulsion": "propulsion:power",
+    "fact:activity": "activity:none",
+    "fact:position": "position:underway",
+    "fact:length_m": 12,
+    "fact:motorsailing": true,
+    "fact:time": "time:day"
+   },
+   "expect": [
+    "rule:23a_i",
+    "rule:23a_ii",
+    "rule:23a_iii_iv",
+    {
+     "entry": "rule:25e",
+     "modality": "modality:shall"
+    }
+   ]
+  },
+  {
+   "name": "Inland 25(e): motorsailing yacht 12.0 m by day, the cone is required, US Inland",
+   "jurisdiction": "us/inland",
+   "facts": {
+    "fact:propulsion": "propulsion:power",
+    "fact:activity": "activity:none",
+    "fact:position": "position:underway",
+    "fact:length_m": 12,
+    "fact:motorsailing": true,
+    "fact:time": "time:day"
+   },
+   "expect": [
+    "rule:23a_i",
+    "rule:23a_ii",
+    "rule:23a_iii_iv",
+    {
+     "entry": "rule:25e:less_than_12m",
+     "modality": "modality:shall"
+    }
    ]
   }
  ]

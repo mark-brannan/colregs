@@ -48,13 +48,13 @@
  "known_omissions": [
   {
    "cite": "24(g)",
-   "what": "The end lights of a partly submerged tow 25 metres or more in breadth: the lights 24(g)(ii)'s two breadth lights are 'additional' to.",
+   "what": "Under intl, the end lights of a partly submerged tow 25 metres or more in breadth: the lights 24(g)(ii)'s two breadth lights are 'additional' to.",
    "why": "24(g)(i)'s text is gated on less than 25 metres in breadth, so a wider tow is prescribed only the 24(g)(ii)-(iv) lights and shapes, rule:24g having exempted her from 24(e)."
   },
   {
-   "cite": "25(e)",
-   "what": "Under us/inland a vessel of less than 12 m proceeding under sail and power is not required to exhibit the 25(e) cone (33 CFR 83.25(e)).",
-   "why": "rule:25e is inherited from intl unchanged; the Inland relief is a us/inland entry not yet written, so under us/inland the cone is asserted for every length."
+   "cite": "24(f)",
+   "what": "Under us/inland, 'When vessels are towed alongside on both sides of the towing vessel, a sternlight shall be exhibited on the stern of the outboard vessel on each side of the towing vessel, and a single set of sidelights as far forward and as far outboard as is practicable, and a single special flashing light.' (33 CFR 83.24(f)(iii))",
+   "why": "No fact says vessels are towed alongside on both sides, so rule:24f_ii:special_flashing gives each side the one-sided display of 83.24(f)(ii)."
   },
   {
    "cite": "9(d)",
@@ -792,6 +792,40 @@
     "NRHB_25_dii.png"
    ],
    "notes": "No length gate at all: a vessel under oars of any length may show only the torch, where a sailing vessel of 10 m may not."
+  },
+  {
+   "id": "rule:25d_ii:all_round_white_light",
+   "jurisdiction": "us/inland",
+   "cite": "25(d)(ii)",
+   "when": {
+    "fact:propulsion": "propulsion:oars",
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ]
+   },
+   "lights": [
+    {
+     "light": "light:all_round",
+     "color": "white",
+     "count": 1
+    }
+   ],
+   "rel:in_lieu_of": [
+    "rule:25a",
+    "rule:25b",
+    "rule:25d_ii"
+   ],
+   "modality": "modality:may",
+   "note": "33 CFR 83.25(d)(ii): a vessel under oars that does not exhibit the sailing lights 'shall exhibit an all-round white light or have ready at hand' the torch, so this stands in lieu of rule:25d_ii's torch and of the sailing lights it offers."
   },
   {
    "id": "rule:26b_i",
@@ -3967,6 +4001,122 @@
    ],
    "modality": "modality:exempt",
    "notes": "Relieves the 24(e) and 24(g) displays and emits no set of its own: 'all possible measures shall be taken to light the vessel or object towed or at least to indicate the presence of such vessel or object', and what is possible is the vessel's judgement, as for rule:31."
+  },
+  {
+   "id": "rule:24g_ii:length_and_breadth",
+   "jurisdiction": "us/inland",
+   "cite": "24(g)",
+   "when": {
+    "fact:activity": "activity:being_towed",
+    "fact:partly_submerged": true,
+    "fact:beam_m": {
+     "gte": 25
+    }
+   },
+   "lights": [
+    {
+     "light": "light:all_round",
+     "color": "white",
+     "count": 4,
+     "position": "to mark its length and breadth"
+    }
+   ],
+   "modality": "modality:shall",
+   "note": "33 CFR 83.24(g)(ii): 25 meters or more in breadth, four all-round white lights in all, where the Convention's two are additional to the 24(g)(i) end lights; replaces rule:24g_ii (ADR 0018 point 3)."
+  },
+  {
+   "id": "rule:24h:length_and_breadth",
+   "jurisdiction": "us/inland",
+   "cite": "24(h)",
+   "when": {
+    "fact:activity": "activity:being_towed",
+    "fact:tow_display_impracticable": true
+   },
+   "lights": [],
+   "rel:exempts": [
+    "rule:24g_ii:length_and_breadth"
+   ],
+   "modality": "modality:exempt",
+   "note": "33 CFR 83.24(h) relieves every paragraph (g) display, and rule:24h, an intl entry, cannot name the Inland one (REQ-SCOPE-4)."
+  },
+  {
+   "id": "rule:25d_i:all_round_white_light",
+   "jurisdiction": "us/inland",
+   "cite": "25(d)(i)",
+   "when": {
+    "fact:propulsion": "propulsion:sail",
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ],
+    "fact:position": "position:underway",
+    "fact:length_m": {
+     "lt": 7
+    }
+   },
+   "lights": [
+    {
+     "light": "light:all_round",
+     "color": "white",
+     "count": 1
+    }
+   ],
+   "rel:in_lieu_of": [
+    "rule:25a",
+    "rule:25b"
+   ],
+   "modality": "modality:shall-if-practicable",
+   "note": "33 CFR 83.25(d)(i): a sailing vessel of less than 7 meters that does not exhibit the 25(a) or (b) lights 'shall exhibit an all-round white light or have ready at hand' the torch, so this is the alternative to the inherited rule:25d_i."
+  },
+  {
+   "id": "rule:25e:less_than_12m",
+   "jurisdiction": "us/inland",
+   "cite": "25(e)",
+   "when": {
+    "fact:propulsion": "propulsion:power",
+    "fact:position": "position:underway",
+    "fact:motorsailing": true,
+    "fact:time": "time:day"
+   },
+   "lights": [],
+   "shapes": [
+    {
+     "shape": "shape:cone_down",
+     "count": 1,
+     "position": "forward, where it can best be seen"
+    }
+   ],
+   "modality": "modality:conditional",
+   "modality_by": [
+    {
+     "when": {
+      "fact:length_m": {
+       "gte": 12
+      }
+     },
+     "modality": "modality:shall"
+    },
+    {
+     "when": {
+      "fact:length_m": {
+       "lt": 12
+      }
+     },
+     "modality": "modality:may"
+    }
+   ],
+   "images": [
+    "NRHB_25_e.png"
+   ],
+   "note": "33 CFR 83.25(e) adds 'A vessel of less than 12 meters in length is not required to exhibit this shape, but may do so'; replaces rule:25e (ADR 0018 point 3)."
   }
  ],
  "suppressions": [
@@ -3999,6 +4149,24 @@
    "suppresses": "rule:24c",
    "cite": "24(c)",
    "why": "33 CFR 83.24(c)(iii) replaces the international sternlight with two towing lights in a vertical line, so rule:24c does not hold as stated under us/inland; rule:24c:towing_lights is the replacement (Q-11, ADR 0018 point 3)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:24g_i:dracone",
+   "cite": "24(g)(i)",
+   "why": "33 CFR 83.24(g)(i) has no counterpart to 'dracones need not exhibit a light at or near the forward end', so a dracone shows both end lights under us/inland (ADR 0018)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:24g_ii",
+   "cite": "24(g)",
+   "why": "33 CFR 83.24(g)(ii) prescribes four all-round white lights where the Convention prescribes two additional ones; rule:24g_ii:length_and_breadth is the replacement (ADR 0018 point 3)."
+  },
+  {
+   "jurisdiction": "us/inland",
+   "suppresses": "rule:25e",
+   "cite": "25(e)",
+   "why": "33 CFR 83.25(e) does not require the cone of a vessel of less than 12 meters in length; rule:25e:less_than_12m is the replacement (ADR 0018 point 3)."
   }
  ],
  "modality_shifts": [
