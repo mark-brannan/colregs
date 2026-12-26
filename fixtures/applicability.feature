@@ -1212,8 +1212,9 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry       | modality |
-      | rule:25d_ii |          |
+      | entry                             | modality |
+      | rule:25d_ii                       |          |
+      | rule:25d_ii:all_round_white_light |          |
 
   Scenario: Rule 25: a vessel under oars towing astern, US Inland
     Given the circumstances under "us/inland":
@@ -1232,8 +1233,9 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry       | modality |
-      | rule:25d_ii |          |
+      | entry                             | modality |
+      | rule:25d_ii                       |          |
+      | rule:25d_ii:all_round_white_light |          |
 
   Scenario: pushing ahead, not a composite unit, at anchor (issue #44: Rule 23 running lights not imported)
     Given the circumstances under "intl":
@@ -4075,3 +4077,281 @@ Feature: evaluate
       | entry    | modality |
       | rule:24e |          |
       | rule:24h |          |
+
+  Scenario: Inland 24(g)(i): partly submerged object, 24.9 m breadth, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:activity": "activity:being_towed",
+            "fact:position": "position:underway",
+            "fact:partly_submerged": true,
+            "fact:length_m": 50,
+            "fact:beam_m": 24.9
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry      | modality |
+      | rule:24e   |          |
+      | rule:24g   |          |
+      | rule:24g_i |          |
+
+  Scenario: Inland 24(g)(i): dracone, 24.9 m breadth, shows both end lights, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:activity": "activity:being_towed",
+            "fact:position": "position:underway",
+            "fact:partly_submerged": true,
+            "fact:length_m": 50,
+            "fact:beam_m": 24.9,
+            "fact:dracone": true
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry      | modality |
+      | rule:24e   |          |
+      | rule:24g   |          |
+      | rule:24g_i |          |
+
+  Scenario: Inland 24(g)(ii): partly submerged object, 25.0 m breadth, shows four lights, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:activity": "activity:being_towed",
+            "fact:position": "position:underway",
+            "fact:partly_submerged": true,
+            "fact:length_m": 50,
+            "fact:beam_m": 25
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                          | modality |
+      | rule:24e                       |          |
+      | rule:24g                       |          |
+      | rule:24g_ii:length_and_breadth |          |
+
+  Scenario: 24(h): partly submerged object, 25.0 m breadth, for which the 24(g) display is impracticable
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:activity": "activity:being_towed",
+            "fact:position": "position:underway",
+            "fact:partly_submerged": true,
+            "fact:length_m": 50,
+            "fact:beam_m": 25,
+            "fact:tow_display_impracticable": true
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:24e    |          |
+      | rule:24g    |          |
+      | rule:24g_ii |          |
+      | rule:24h    |          |
+
+  Scenario: Inland 24(h): partly submerged object, 25.0 m breadth, for which the 24(g) display is impracticable, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:activity": "activity:being_towed",
+            "fact:position": "position:underway",
+            "fact:partly_submerged": true,
+            "fact:length_m": 50,
+            "fact:beam_m": 25,
+            "fact:tow_display_impracticable": true
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                          | modality |
+      | rule:24e                       |          |
+      | rule:24g                       |          |
+      | rule:24g_ii:length_and_breadth |          |
+      | rule:24h                       |          |
+      | rule:24h:length_and_breadth    |          |
+
+  Scenario: Inland 25(d)(i): 6.9 m sailing vessel may show an all-round white light in place of the torch, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:length_m": 6.9
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                            | modality |
+      | rule:25a                         |          |
+      | rule:25b                         |          |
+      | rule:25c                         |          |
+      | rule:25d_i                       |          |
+      | rule:25d_i:all_round_white_light |          |
+
+  Scenario: Inland 25(d)(i): 7.0 m sailing vessel, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:length_m": 7
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25b |          |
+      | rule:25c |          |
+
+  Scenario: Inland 25(d)(ii): 10 m vessel under oars may show an all-round white light in place of the torch, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:length_m": 10
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                             | modality |
+      | rule:25d_ii                       |          |
+      | rule:25d_ii:all_round_white_light |          |
+
+  Scenario: 25(e): motorsailing yacht 11.9 m by day, the cone is required
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:length_m": 11.9,
+            "fact:motorsailing": true,
+            "fact:time": "time:day"
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry           | modality       |
+      | rule:23a_i      |                |
+      | rule:23a_ii     |                |
+      | rule:23a_iii_iv |                |
+      | rule:23d_i      |                |
+      | rule:25e        | modality:shall |
+
+  Scenario: Inland 25(e): motorsailing yacht 11.9 m by day, the cone is optional, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:length_m": 11.9,
+            "fact:motorsailing": true,
+            "fact:time": "time:day"
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                  | modality     |
+      | rule:23a_i             |              |
+      | rule:23a_ii            |              |
+      | rule:23a_iii_iv        |              |
+      | rule:23d               |              |
+      | rule:25e:less_than_12m | modality:may |
+
+  Scenario: 25(e): motorsailing yacht 12.0 m by day, the cone is required
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:length_m": 12,
+            "fact:motorsailing": true,
+            "fact:time": "time:day"
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry           | modality       |
+      | rule:23a_i      |                |
+      | rule:23a_ii     |                |
+      | rule:23a_iii_iv |                |
+      | rule:25e        | modality:shall |
+
+  Scenario: Inland 25(e): motorsailing yacht 12.0 m by day, the cone is required, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:power",
+            "fact:activity": "activity:none",
+            "fact:position": "position:underway",
+            "fact:length_m": 12,
+            "fact:motorsailing": true,
+            "fact:time": "time:day"
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry                  | modality       |
+      | rule:23a_i             |                |
+      | rule:23a_ii            |                |
+      | rule:23a_iii_iv        |                |
+      | rule:25e:less_than_12m | modality:shall |

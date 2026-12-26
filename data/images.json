@@ -624,7 +624,8 @@
     "cone-down"
    ],
    "entries": [
-    "rule:25e"
+    "rule:25e",
+    "rule:25e:less_than_12m"
    ]
   },
   "NRHB_26_b.png": {
