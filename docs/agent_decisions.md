@@ -60,3 +60,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t181942z
 - rule:13a's gap no longer says doubt is not a fact; it says the question is open, as REQ-INV-5 asks Undo: restore the phrase in rule:13a's gap ([#280](https://github.com/mark-brannan/colregs/pull/280))
+
+### 20261226t181951z
+- 20(b)'s ban on other lights is recorded in rule:20b's note, not known_omissions, and the stale length exemption for 13(c), 14(c) is dropped Undo: restore the note and the exemption line ([#280](https://github.com/mark-brannan/colregs/pull/280))
