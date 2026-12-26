@@ -172,7 +172,7 @@
    "jurisdiction": "intl",
    "cite": "20(b)",
    "category": "category:scope",
-   "note": "No light entry reads time: a `time:night` gate would silence every record that omits it (Q-33) and 20(c) keeps the lights in force by day (ADR 0021). No entry states the paragraph's ban: 'no other lights shall be exhibited, except such lights which cannot be mistaken for the lights specified in these Rules or do not impair their visibility or distinctive character, or interfere with the keeping of a proper look-out'."
+   "note": "No light entry reads time: a `time:night` gate would silence every record that omits it (Q-33) and 20(c) keeps the lights in force by day (ADR 0021). No entry states the ban (REQ-CAT-3): 'no other lights shall be exhibited, except such lights which cannot be mistaken for the lights specified in these Rules or do not impair their visibility or distinctive character, or interfere with the keeping of a proper look-out'."
   },
   {
    "id": "rule:20c",
