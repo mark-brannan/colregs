@@ -794,40 +794,6 @@
    "notes": "No length gate at all: a vessel under oars of any length may show only the torch, where a sailing vessel of 10 m may not."
   },
   {
-   "id": "rule:25d_ii:all_round_white_light",
-   "jurisdiction": "us/inland",
-   "cite": "25(d)(ii)",
-   "when": {
-    "fact:propulsion": "propulsion:oars",
-    "any_of": [
-     {
-      "fact:activity": [
-       "activity:none",
-       "activity:towing"
-      ]
-     },
-     {
-      "fact:activity": "activity:pushing",
-      "fact:composite_unit": false
-     }
-    ]
-   },
-   "lights": [
-    {
-     "light": "light:all_round",
-     "color": "white",
-     "count": 1
-    }
-   ],
-   "rel:in_lieu_of": [
-    "rule:25a",
-    "rule:25b",
-    "rule:25d_ii"
-   ],
-   "modality": "modality:may",
-   "note": "33 CFR 83.25(d)(ii): a vessel under oars that does not exhibit the sailing lights 'shall exhibit an all-round white light or have ready at hand' the torch, so this stands in lieu of rule:25d_ii's torch and of the sailing lights it offers."
-  },
-  {
    "id": "rule:26b_i",
    "jurisdiction": "intl",
    "cite": "26(b)(i)",
@@ -4075,6 +4041,40 @@
    ],
    "modality": "modality:shall-if-practicable",
    "note": "33 CFR 83.25(d)(i): a sailing vessel of less than 7 meters that does not exhibit the 25(a) or (b) lights 'shall exhibit an all-round white light or have ready at hand' the torch, so this is the alternative to the inherited rule:25d_i."
+  },
+  {
+   "id": "rule:25d_ii:all_round_white_light",
+   "jurisdiction": "us/inland",
+   "cite": "25(d)(ii)",
+   "when": {
+    "fact:propulsion": "propulsion:oars",
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ]
+   },
+   "lights": [
+    {
+     "light": "light:all_round",
+     "color": "white",
+     "count": 1
+    }
+   ],
+   "rel:in_lieu_of": [
+    "rule:25a",
+    "rule:25b",
+    "rule:25d_ii"
+   ],
+   "modality": "modality:may",
+   "note": "33 CFR 83.25(d)(ii): a vessel under oars that does not exhibit the sailing lights 'shall exhibit an all-round white light or have ready at hand' the torch, so this stands in lieu of rule:25d_ii's torch and of the sailing lights it offers."
   },
   {
    "id": "rule:25e:less_than_12m",
