@@ -51,3 +51,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261224t024608z
 - Bow fixture titles use the degree sign (40° on the starboard bow), the first in this data Test comment calling 15 degrees 'fine on the starboard bow' in test/data.test.mjs left as it is Undo: revert (no PR, branch main)
+
+### 20261226t180432z
+- Rule 25 holds for a sail or oars pusher only with fact:composite_unit false, as rule:24d reads it, since 24(b) regards a composite unit as power-driven. Undo: add activity:pushing to the activity list and drop the second branch. ([#278](https://github.com/mark-brannan/colregs/pull/278))
