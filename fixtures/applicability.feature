@@ -666,7 +666,9 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry | modality |
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25c |          |
 
   Scenario: a vessel under oars pushing ahead: 24(c) opens on a power-driven vessel
     Given the circumstances under "intl":
@@ -685,7 +687,553 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry | modality |
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(a)-(d)(i): 6.9 m sailing vessel pushing ahead
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 6.9,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry      | modality |
+      | rule:25a   |          |
+      | rule:25b   |          |
+      | rule:25c   |          |
+      | rule:25d_i |          |
+
+  Scenario: 25(a)-(d)(i): 7.0 m sailing vessel pushing ahead
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 7,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25b |          |
+      | rule:25c |          |
+
+  Scenario: 25(a)-(d)(i): 19.9 m sailing vessel pushing ahead
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 19.9,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25b |          |
+      | rule:25c |          |
+
+  Scenario: 25(a)-(d)(i): 20.0 m sailing vessel pushing ahead
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 20,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25c |          |
+
+  Scenario: 25(a)-(d)(i): 6.9 m sailing vessel towing astern
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 6.9,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry      | modality |
+      | rule:25a   |          |
+      | rule:25b   |          |
+      | rule:25c   |          |
+      | rule:25d_i |          |
+
+  Scenario: 25(a)-(d)(i): 7.0 m sailing vessel towing astern
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 7,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25b |          |
+      | rule:25c |          |
+
+  Scenario: 25(a)-(d)(i): 19.9 m sailing vessel towing astern
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 19.9,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25b |          |
+      | rule:25c |          |
+
+  Scenario: 25(a)-(d)(i): 20.0 m sailing vessel towing astern
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 20,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25c |          |
+
+  Scenario: 25(d)(ii): 6.9 m vessel under oars pushing ahead, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 6.9,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(d)(ii): 7.0 m vessel under oars pushing ahead, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 7,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(d)(ii): 19.9 m vessel under oars pushing ahead, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 19.9,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(d)(ii): 20.0 m vessel under oars pushing ahead, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 20,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(d)(ii): 6.9 m vessel under oars towing astern, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 6.9,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(d)(ii): 7.0 m vessel under oars towing astern, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 7,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(d)(ii): 19.9 m vessel under oars towing astern, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 19.9,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(d)(ii): 20.0 m vessel under oars towing astern, no length gate
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 20,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 24(b): a sailing vessel pushing in a composite unit is regarded as power-driven, not Rule 25
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:composite_unit": true
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:24b |          |
+
+  Scenario: 24(b): a vessel under oars pushing in a composite unit is regarded as power-driven, not Rule 25
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:composite_unit": true
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:24b |          |
+
+  Scenario: 24(a)(v): a sailing vessel towing 200.1 m by day shows no diamond, 24(a) opens on a power-driven vessel
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:tow_length_m": 200.1,
+            "fact:time": "time:day"
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25c |          |
+
+  Scenario: 24(a)(v): a vessel under oars towing 200.1 m by day shows no diamond, 24(a) opens on a power-driven vessel
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:tow_length_m": 200.1,
+            "fact:time": "time:day"
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: 25(a): a sailing vessel pushing ahead, at anchor, shows Rule 30 alone
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:anchored",
+            "fact:length_m": 30,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:30a |          |
+      | rule:30b |          |
+      | rule:30c |          |
+
+  Scenario: 25(a): a sailing vessel towing astern, at anchor, shows Rule 30 alone
+    Given the circumstances under "intl":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:anchored",
+            "fact:length_m": 30,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:30a |          |
+      | rule:30b |          |
+      | rule:30c |          |
+
+  Scenario: Rule 25: a sailing vessel pushing ahead, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25c |          |
+
+  Scenario: Rule 25: a sailing vessel towing astern, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:sail",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry    | modality |
+      | rule:25a |          |
+      | rule:25c |          |
+
+  Scenario: Rule 25: a vessel under oars pushing ahead, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:pushing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:composite_unit": false
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
+
+  Scenario: Rule 25: a vessel under oars towing astern, US Inland
+    Given the circumstances under "us/inland":
+      """json
+      {
+        "self": {
+          "fact": {
+            "fact:propulsion": "propulsion:oars",
+            "fact:activity": "activity:towing",
+            "fact:position": "position:underway",
+            "fact:length_m": 30,
+            "fact:tow_length_m": 50
+          }
+        }
+      }
+      """
+    When the verb "evaluate" is evaluated
+    Then self's signals are exactly:
+      | entry       | modality |
+      | rule:25d_ii |          |
 
   Scenario: pushing ahead, not a composite unit, at anchor (issue #44: Rule 23 running lights not imported)
     Given the circumstances under "intl":

@@ -404,6 +404,7 @@
    "jurisdiction": "intl",
    "cite": "24(a)(i)",
    "when": {
+    "fact:propulsion": "propulsion:power",
     "fact:activity": "activity:towing",
     "fact:tow_length_m": {
      "lte": 200
@@ -429,6 +430,7 @@
    "jurisdiction": "intl",
    "cite": "24(a)(i)",
    "when": {
+    "fact:propulsion": "propulsion:power",
     "fact:activity": "activity:towing",
     "fact:tow_length_m": {
      "gt": 200
@@ -454,6 +456,7 @@
    "jurisdiction": "intl",
    "cite": "24(a)(ii)-(iv)",
    "when": {
+    "fact:propulsion": "propulsion:power",
     "fact:activity": "activity:towing"
    },
    "lights": [
@@ -564,7 +567,18 @@
    "cite": "25(a)",
    "when": {
     "fact:propulsion": "propulsion:sail",
-    "fact:activity": "activity:none",
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ],
     "fact:position": "position:underway"
    },
    "lights": [
@@ -586,7 +600,18 @@
    "cite": "25(b)",
    "when": {
     "fact:propulsion": "propulsion:sail",
-    "fact:activity": "activity:none",
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ],
     "fact:position": "position:underway",
     "fact:length_m": {
      "lt": 20
@@ -622,7 +647,18 @@
    "cite": "25(c)",
    "when": {
     "fact:propulsion": "propulsion:sail",
-    "fact:activity": "activity:none",
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ],
     "fact:position": "position:underway"
    },
    "lights": [
@@ -656,7 +692,18 @@
    "cite": "25(d)(i)",
    "when": {
     "fact:propulsion": "propulsion:sail",
-    "fact:activity": "activity:none",
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ],
     "fact:position": "position:underway",
     "fact:length_m": {
      "lt": 7
@@ -686,7 +733,18 @@
    "cite": "25(d)(ii)",
    "when": {
     "fact:propulsion": "propulsion:oars",
-    "fact:activity": "activity:none"
+    "any_of": [
+     {
+      "fact:activity": [
+       "activity:none",
+       "activity:towing"
+      ]
+     },
+     {
+      "fact:activity": "activity:pushing",
+      "fact:composite_unit": false
+     }
+    ]
    },
    "lights": [
     {
@@ -2332,6 +2390,7 @@
    "id": "rule:24a_v",
    "cite": "24(a)(v)",
    "when": {
+    "fact:propulsion": "propulsion:power",
     "fact:activity": "activity:towing",
     "fact:tow_length_m": {
      "gt": 200
