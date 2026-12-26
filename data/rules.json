@@ -1393,6 +1393,11 @@
      "rule": "28",
      "jurisdiction": "us/inland"
     },
+    "20(f)": {
+     "path": "20(f)",
+     "rule": "20",
+     "jurisdiction": "us/inland"
+    },
     "21(a)": {
      "path": "21(a)",
      "rule": "21",
