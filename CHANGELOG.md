@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.15](https://github.com/mark-brannan/colregs/compare/v0.3.14...v0.3.15) (2026-12-27)
+
+
+### Fixed
+
+* **data:** name the US inland cone entry for what it makes optional ([#283](https://github.com/mark-brannan/colregs/issues/283)) ([41fc16f](https://github.com/mark-brannan/colregs/commit/41fc16f739e650a11445d76c850cb94c4bac7ea2))
+* **data:** record the rule gaps the table does not code ([#280](https://github.com/mark-brannan/colregs/issues/280)) ([169adee](https://github.com/mark-brannan/colregs/commit/169adee2d1744ba6bcacd54d19c6f50141f71980))
+* **data:** Rule 25 lights a sailing or rowing vessel that pushes or tows ([#278](https://github.com/mark-brannan/colregs/issues/278)) ([671f6f1](https://github.com/mark-brannan/colregs/commit/671f6f1670136315b1af458a04e3d8eb81677171))
+* **data:** US inland Rules 24(g) and 25 give their own answers ([#282](https://github.com/mark-brannan/colregs/issues/282)) ([9e9df28](https://github.com/mark-brannan/colregs/commit/9e9df282671720915585c61f4d35ba9b46f37f03))
+
 ## [0.3.14](https://github.com/mark-brannan/colregs/compare/v0.3.13...v0.3.14) (2026-12-20)
 
 
