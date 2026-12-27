@@ -72,3 +72,6 @@ heading is the UTC stamp, so `agent_decisions.md#<stamp>` links one entry.
 
 ### 20261226t194423z
 - US inland 24(g)/25: ids end in the CFR paragraph's words; an inland 24(h) entry added so the four-light display can be relieved; torch stays inherited with the white light beside it; 25(e) is one entry at every length, optional under 12 m; oars entry listed last so docs/budgets.json stays untouched Undo: revert the PR ([#282](https://github.com/mark-brannan/colregs/pull/282))
+
+### 20261227t215344z
+- The subjects tag 'after wheelhouse' on two pictures becomes 'forward wheelhouse', matching the drawing Undo: revert the tag in data/images.json ([#286](https://github.com/mark-brannan/colregs/pull/286))
