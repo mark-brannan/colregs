@@ -3001,7 +3001,7 @@
     "rule:23a_iii_iv",
     "rule:23d",
     {
-     "entry": "rule:25e:less_than_12m",
+     "entry": "rule:25e:optional_under_12m",
      "modality": "modality:may"
     }
    ]
@@ -3042,7 +3042,7 @@
     "rule:23a_ii",
     "rule:23a_iii_iv",
     {
-     "entry": "rule:25e:less_than_12m",
+     "entry": "rule:25e:optional_under_12m",
      "modality": "modality:shall"
     }
    ]

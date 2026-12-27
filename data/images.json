@@ -625,7 +625,7 @@
    ],
    "entries": [
     "rule:25e",
-    "rule:25e:less_than_12m"
+    "rule:25e:optional_under_12m"
    ]
   },
   "NRHB_26_b.png": {
