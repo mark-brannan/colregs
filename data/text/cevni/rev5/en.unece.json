@@ -18,7 +18,7 @@
   "redistribution_basis": "none: no text is redistributed (ADR 0010)",
   "package_licence": "Apache-2.0"
  },
- "note": "Text withheld throughout (ADR 0010): each paragraph is its citation and, where the Convention states the same provision, `mirrors`, the intl path. Titles are this package's own labels, one per article, not CEVNI's headings.",
+ "note": "Text withheld throughout (ADR 0010): each paragraph is its citation and, where the Convention states the same provision, `mirrors`, the intl path.",
  "gaps": [
   {
    "path": "9.08",

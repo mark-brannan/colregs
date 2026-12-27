@@ -741,7 +741,8 @@ test('REQ-LANG-5: every corpus paragraph and gap resolves to a skeleton path, an
 // corpus and the withheld one, which has no words to be short of: the others
 // are partial by declaration and carry their own gaps.
 test('REQ-LANG-5: every intl and cevni skeleton path has a paragraph or a recorded gap in its corpus', () => {
-  for (const id of [EN_US, 'cevni@rev5.en.unece']) {
+  const withheldThroughout = (c) => Object.values(c.paragraphs).every((p) => p.text_status === 'withheld');
+  for (const id of Object.keys(corpora).filter((id) => id === EN_US || withheldThroughout(corpora[id]))) {
     const c = corpora[id];
     const accounted = new Set([...Object.keys(c.paragraphs), ...(c.gaps ?? []).map((g) => g.path)]);
     const silent = Object.keys(skeletonOf(jurisdictionOf(c.edition))).filter((path) => !accounted.has(path));

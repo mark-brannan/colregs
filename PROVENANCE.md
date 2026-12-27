@@ -86,10 +86,10 @@ publications. Nothing here is authoritative: consult the published rules.
   <https://www.un.org/en/about-us/terms-of-use>, allow personal, non-commercial
   use with no right to redistribute. No CEVNI text ships here.
 - **What each paragraph carries:** its citation, a label, and for 18 of them
-  `mirrors`, the International paragraph that states the same provision. A
-  reader may be shown that paragraph as the international equivalent, never as
-  CEVNI's text. Each pair was read side by side in both texts; the class rule
-  and the 48 near misses are in
+  `mirrors`, the `intl` paragraph that states the same provision. A reader may
+  be shown that paragraph as the international equivalent, never as CEVNI's
+  text. Each pair was read side by side in both texts; the class rule and the
+  48 same-subject rows are in
   `docs/verification/2026-12-12-cevni-withheld-paragraph.md`.
 - **The labels are this package's own,** one per article, checked against
   CEVNI's headings so that none repeats one.
