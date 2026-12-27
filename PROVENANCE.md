@@ -25,7 +25,7 @@ publications. Nothing here is authoritative: consult the published rules.
 - **Withheld text is not a gap.** A `gaps` entry is a paragraph we could not
   obtain. A paragraph with `text_status: withheld` is one we hold but may not
   publish, under a licence bar recorded in `withheld_reason` — see ADR 0010.
-  None exist yet; `intl` is entirely verbatim.
+  `intl` is entirely verbatim; `cevni` is entirely withheld, below.
 - **Known quirks kept verbatim:** the source's own text of Rule 1(c) repeats
   "special rules ... special rules made" and Rule 13(b) reads "coming up with
   a another vessel" (sic), and Rule 10(c) reads "A vessel, shall so far as
@@ -75,6 +75,25 @@ publications. Nothing here is authoritative: consult the published rules.
   kept. Verified 2026-09-05 against the raw source HTML, 33 CFR 83 (eCFR)
   and the 1972 treaty text (UNTS Vol. 1050) — see
   `docs/verification/2026-08-30-q6-q8.md`, Claim 1 correction.
+
+## Rule text, withheld — `data/text/cevni/rev5/en.unece.json`
+
+- **Source:** UNECE, _CEVNI, European Code for Inland Waterways_,
+  ECE/TRANS/SC.3/115/Rev.5, English edition, from the Internet Archive's copy of
+  <https://www.unece.org/fileadmin/DAM/trans/doc/finaldocs/sc3/ECE-TRANS-SC3-115-Rev.5e_WEB.pdf>
+- **Retrieved:** 2026-12-27
+- **Rights:** the United Nations' terms of use, read the same day at
+  <https://www.un.org/en/about-us/terms-of-use>, allow personal, non-commercial
+  use with no right to redistribute. No CEVNI text ships here.
+- **What each paragraph carries:** its citation, a label, and for 18 of them
+  `mirrors`, the International paragraph that states the same provision. A
+  reader may be shown that paragraph as the international equivalent, never as
+  CEVNI's text. Each pair was read side by side in both texts; the class rule
+  and the 48 near misses are in
+  `docs/verification/2026-12-12-cevni-withheld-paragraph.md`.
+- **The labels are this package's own,** one per article, checked against
+  CEVNI's headings so that none repeats one.
+- **Article 9.08 is a gap,** because Rev.5 leaves it void.
 
 ## Diagrams — `images/NRHB_*.png`
 

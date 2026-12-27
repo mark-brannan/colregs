@@ -655,10 +655,9 @@ test('i18n: every key in a display catalog resolves to its vocabulary', () => {
 });
 
 // --- docs/adr/0010-text-withheld-jurisdictions.md: a jurisdiction may ship without text --
-// Every corpus on file is verbatim, so the withheld branch of
-// corpus.schema.json is not exercised by the data at all. It is asserted
-// directly here: the whole ruling rests on a withheld paragraph being
-// expressible, and on a half-withheld one being rejected.
+// The cevni corpus is withheld throughout, so the data exercises only the
+// well-formed withheld paragraph. The rest is asserted directly here: the
+// whole ruling rests on a half-withheld paragraph being rejected.
 
 const corpusDoc = (paragraphs, over = {}) => ({
   id: 'cevni@rev6.fr.unece',
@@ -682,6 +681,9 @@ test('corpus schema: a withheld paragraph validates, and its malformed variants 
 
   assert.ok(validate(doc({ ...withheld, mirrors: '13(a)' })), 'a withheld paragraph with a mirror must validate');
   assert.ok(validate(doc(withheld)), 'a withheld paragraph without a mirror must validate');
+  assert.ok(validate(corpusDoc({ '6.03bis(1)': withheld })), 'an article path must be a corpus key');
+  assert.ok(!validate(corpusDoc({ 6.3: withheld })), 'a key in neither grammar must be rejected');
+  assert.ok(!validate(doc({ ...withheld, mirrors: '6.03bis(1)' })), 'a mirror is an intl path, never an article');
   assert.ok(!validate(doc({ ...withheld, text: 'verbatim words' })), 'withheld must not carry text');
   assert.ok(!validate(doc({ ...base, text_status: 'withheld' })), 'withheld must name its reason');
   assert.ok(!validate(doc(base)), 'a verbatim paragraph must carry text');
@@ -736,11 +738,23 @@ test('REQ-LANG-5: every corpus paragraph and gap resolves to a skeleton path, an
 });
 
 // Silence must not imply coverage (REQ-LANG-5). Scoped to the reference
-// corpus: the others are partial by declaration and carry their own gaps.
-test('REQ-LANG-5: every intl skeleton path has text or a recorded gap in the reference corpus', () => {
-  const accounted = new Set([...Object.keys(enUS.paragraphs), ...(enUS.gaps ?? []).map((g) => g.path)]);
-  const silent = Object.keys(skeletonOf('intl')).filter((path) => !accounted.has(path));
-  assert.deepEqual(silent, [], `${EN_US}: skeleton paths with neither a paragraph nor a gap`);
+// corpus and the withheld one, which has no words to be short of: the others
+// are partial by declaration and carry their own gaps.
+test('REQ-LANG-5: every intl and cevni skeleton path has a paragraph or a recorded gap in its corpus', () => {
+  for (const id of [EN_US, 'cevni@rev5.en.unece']) {
+    const c = corpora[id];
+    const accounted = new Set([...Object.keys(c.paragraphs), ...(c.gaps ?? []).map((g) => g.path)]);
+    const silent = Object.keys(skeletonOf(jurisdictionOf(c.edition))).filter((path) => !accounted.has(path));
+    assert.deepEqual(silent, [], `${id}: skeleton paths with neither a paragraph nor a gap`);
+  }
+});
+
+// A mirror stands in for words a reader cannot be shown, so it has to lead to
+// words: an intl path the reference corpus carries.
+test('ADR 0010: every mirror names an intl paragraph the reference corpus carries', () => {
+  for (const [id, c] of Object.entries(corpora))
+    for (const [path, p] of Object.entries(c.paragraphs))
+      if (p.mirrors) assert.ok(enUS.paragraphs[p.mirrors], `${id}: ${path} mirrors ${p.mirrors}, which has no text`);
 });
 
 test('ADR 0013: corpus id, file path and data/corpora.json agree with the metadata inside each corpus', () => {
