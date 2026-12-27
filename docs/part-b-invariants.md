@@ -377,11 +377,11 @@ appropriate action in compliance with these Rules.
 - **Undetermined terms — two.** "Appropriate action" is Rule 16 from the other
   side, inheriting `INV-16`'s three terms, with no elapsed time after which
   inaction is non-compliance. "Becomes apparent to her" is epistemic — the
-  record has no observation class — 13(c)/14(c)'s wall (`Q-41`) with polarity
-  reversed: there absence of knowledge fires a duty, here its arrival fires a
-  permission. Three honest options: perfect observation (overstates the
-  permission), a free input (understates the constraint), or an observation lag
-  parameter. P4.2 must choose and say which.
+  record has no observation class. 13(c)/14(c) (`Q-41`) are the mirror: there
+  doubt fires a duty, here the arrival of knowledge fires a permission. Three
+  honest options: perfect observation (overstates the permission), a free input
+  (understates the constraint), or an observation lag parameter. P4.2 must
+  choose and say which.
 
 ### INV-17a2-permission — phase 2 is a permission, and is unilateral
 
@@ -862,12 +862,12 @@ three `INV-PB-` ones cross-rule and against no single paragraph.
 
 ### Excluded paragraphs, with reasons
 
-- **13(c)** and **14(c)** — a duty firing on the *absence* of knowledge; it
-  needs a `doubt` boolean (a reported mental state) or reads an absent fact as
-  an assertion, reversing the predicate language's one firm commitment
-  (`Q-33`). In `known_omissions`; `Q-41`. These two make the Rules' errors
-  *conservative*, so excluding them makes any conclusion drawn here less
-  cautious than the Rules — the direction an exclusion must not be silent about.
+- **13(c)** and **14(c)** — a duty on a vessel in doubt. Doubt nobody reported
+  is an absent fact and satisfies nothing (`Q-33`); whether these paragraphs
+  read a reported one is open. In `known_omissions`; `Q-41`. These two make the
+  Rules' errors *conservative*, so excluding them makes any conclusion drawn
+  here less cautious than the Rules — the direction an exclusion must not be
+  silent about.
 - **18(d)(ii)** — "particular caution having full regard to her special
   condition": conduct, undefined standard, no counterparty; `known_omissions`.
 - **18(e)** — no seaplane fact: `fact:propulsion` has power, sail and oars, and
