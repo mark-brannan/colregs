@@ -973,7 +973,7 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   of the observer and no fact of the situation. *Reported:* a reported doubt is
   a fact these paragraphs read. Both are in `known_omissions`. Settled by
   deciding whether "in doubt" is a fact of the situation at all; if it is, it
-  is one fact and it closes three paragraphs.
+  is one fact and it closes both.
 - **Q-42** — **7(d)(ii) is recorded, not modelled.** "Very large vessel"
   and "close range" have no quantity a paragraph names, so both would be
   invented numbers; a tow is expressible, but "may sometimes exist" is
