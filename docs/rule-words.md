@@ -1,9 +1,8 @@
 # The Rules' words for the `kin:` and `geo:` keys
 
-The keys keep their spelling ([identifiers.md](identifiers.md)). This table says
-which word of the Rules each one answers to. Quotations are from the `intl`
-English text, `data/text/intl/2016/en-US.uscg.json`; the fact itself, its unit
-and its cite are declared in `data/facts.json` under `situation`.
+Each key's word in the Rules, quoted from
+`data/text/intl/2016/en-US.uscg.json`. Units and cites are in
+`data/facts.json` under `situation`.
 
 | key | the Rules' word | where the Rules use it |
 |---|---|---|
