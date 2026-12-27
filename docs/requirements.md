@@ -969,11 +969,10 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   assume that this is the case and act accordingly"; 14(c) says the same of a
   head-on situation. Doubt nobody reported is an absent fact and satisfies
   nothing (`Q-33`). A reported doubt is a present fact, as `act:doubt` is for
-  34(d) and `wind_side:unknown` is for 12(a)(iii). *Observer:* doubt is a state
-  of the observer and no fact of the situation. *Reported:* a reported doubt is
-  a fact these paragraphs read. Both are in `known_omissions`. Settled by
-  deciding whether "in doubt" is a fact of the situation at all; if it is, it
-  is one fact and it closes both.
+  34(d) and `wind_side:unknown` is for 12(a)(iii). *Observer:* doubt is her
+  state and no fact of the situation. *Reported:* it is a fact these paragraphs
+  read. Both are in `known_omissions`. Settled by deciding whether "in doubt"
+  is a fact of the situation at all; if it is, one fact closes both.
 - **Q-42** — **7(d)(ii) is recorded, not modelled.** "Very large vessel"
   and "close range" have no quantity a paragraph names, so both would be
   invented numbers; a tow is expressible, but "may sometimes exist" is
@@ -1051,7 +1050,7 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   vessel keeps her rank when not underway.
 - **Q-60** — **Does 13(a) reach an overtaken vessel not underway?** "any vessel
   overtaking any other shall keep out of the way of the vessel being
-  overtaken." *Any other:* that includes a vessel at anchor. *Underway only:*
+  overtaken." *Any other:* even a vessel at anchor. *Underway only:*
   13(b) tests for a position from which "she would be able to see only the
   sternlight of that vessel but neither of her sidelights", and a vessel at
   anchor exhibits neither (30(a)). `rule:13a` reads `position:underway` on the
