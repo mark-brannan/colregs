@@ -738,11 +738,11 @@ test('REQ-LANG-5: every corpus paragraph and gap resolves to a skeleton path, an
 });
 
 // Silence must not imply coverage (REQ-LANG-5). Scoped to the reference
-// corpus and the withheld one, which has no words to be short of: the others
-// are partial by declaration and carry their own gaps.
-test('REQ-LANG-5: every intl and cevni skeleton path has a paragraph or a recorded gap in its corpus', () => {
-  const withheldThroughout = (c) => Object.values(c.paragraphs).every((p) => p.text_status === 'withheld');
-  for (const id of Object.keys(corpora).filter((id) => id === EN_US || withheldThroughout(corpora[id]))) {
+// corpus and any that withholds, which has no words to be short of: the
+// others, empty stubs included, are partial by declaration.
+test('REQ-LANG-5: the reference corpus and every withheld one account for each skeleton path', () => {
+  const withholds = (c) => Object.values(c.paragraphs).some((p) => p.text_status === 'withheld');
+  for (const id of Object.keys(corpora).filter((id) => id === EN_US || withholds(corpora[id]))) {
     const c = corpora[id];
     const accounted = new Set([...Object.keys(c.paragraphs), ...(c.gaps ?? []).map((g) => g.path)]);
     const silent = Object.keys(skeletonOf(jurisdictionOf(c.edition))).filter((path) => !accounted.has(path));
