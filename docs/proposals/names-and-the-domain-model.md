@@ -20,7 +20,7 @@ A cite is a date, or a stamp such as `20261013t014728z`. It names one entry in
 the maintainer's decision ledger, which is private. A line with no entry there is
 `?`, even where the code already does it or an earlier ADR inked it.
 
-Counts are of whole words in the 243 paragraphs of
+Counts are of whole words, ignoring case and not counting inflected forms, in the 243 paragraphs of
 `data/text/intl/2016/en-US.uscg.json`, titles apart.
 
 ## Context
@@ -30,10 +30,10 @@ model was being learned. Few of them are the Rules' words:
 
 | in the API, October 2026 | in the Rules | the Rules' own word |
 |---|--:|---|
-| subject | 0 | vessel, 307 |
-| encounter | 0 | situation, 9; circumstances, 17 |
+| subject | 0 | vessel, 268 |
+| encounter | 0 | situation, 13; circumstances, 16 |
 | scene, trace, role | 0 each | none; for a role, "keep out of the way", obligation, duty |
-| display | 1, as a verb | signal, 49; exhibit, 55, always a verb |
+| display | 1, as a verb | signal, 24; exhibit, 46, always a verb |
 
 Two were worse: a Rules' word with another meaning. *Conduct* heads the steering
 rules, which say what a vessel must do now; `evaluateConduct` judged what she had
@@ -137,7 +137,7 @@ appraisal.others[0].candidates   // power-driven: crossing, Rule 15, self stands
 |---|---|---|
 | The top-level verb is `evaluate`, the usual word in a rules engine. | `✎` | `20261013t014728z` |
 | Fewer operations than six, and perhaps fewer than four. | ink | `20261013t014728z` |
-| One primitive, `evaluate(circumstances)`. The appraisal, the signals, what is indicated and the compliance are readings of its one result. | `✎`, nearly ink | `20261017t093351z`, `20261017t194429z` |
+| One primitive, `evaluate(circumstances)`. The appraisal, the signals, what is indicated and the compliance are readings of its one result. | `✎` | `20261017t093351z`, `20261017t194429z` |
 | Readings are getters, taken by destructuring, not methods. | `✎` | `20261017t194429z` |
 | What another vessel's signals tell self is one of those readings, not an operation of its own. | `✎` | `20261017t093351z` |
 | Observing runs before the appraisal, because the appraisal reads the facts that observing supplies. Each fact so supplied is tagged with its means. | `✎` | `20261030t040154z` |
@@ -204,7 +204,7 @@ are the maintainer's to choose.
 | CEVNI's label is `cevni`, bare. A label is bare for an instrument that is no state's national law, and `<ISO 3166 code>/<waters>` otherwise. | ink | `20261105t044312z` |
 | The Rhine and Danube instruments will be bare too. National versions keep `<country>/<waters>` and declare what they derive from. | ink | `20261105t044312z` |
 | CEVNI is a second root with its own article numbers, not a delta over `intl`. | `✎` | `20261117t095709z` |
-| A CEVNI provision is cited by its article, `3.08(1)(a)`, with the edition beside it. An agent's pencil: put to the maintainer, not answered. | `✎` | `20261105t043705z` |
+| A CEVNI provision is cited by its article, `3.08(1)(a)`, with the edition beside it. An agent's pencil: put to the maintainer, not answered. | `?` | `20261105t043705z` |
 
 ## 9. Not decided here
 
