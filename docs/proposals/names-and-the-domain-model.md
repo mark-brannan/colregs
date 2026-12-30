@@ -266,11 +266,13 @@ proposal, `?` on every row; nothing is marked superseded until this is an ADR.
 | [how other vessels enter](0025-how-other-vessels-enter-the-model.md) (0025) | sections 2 and 4; open 13 | superseded |
 | [0026](../adr/0026-the-thing-is-signals.md) the thing is signals | sections 3 and 7; open 8 | superseded |
 
-ADRs plainly accepted are not folded, and stand. One of them is written in names
-this draft moves:
-[0016](../adr/0016-encounter-roles-are-pooled-across-frames.md), on reading each
-encounter from both vessels' seats. Its rule stays; its `roles` and `encounter`
-would be read as `responsibilities` and `situation`, once those names are ink.
+ADRs plainly accepted are not folded, and stand. Some are written in names this
+draft moves, among them
+[0015](../adr/0015-rule-ids-are-paragraph-keys.md),
+[0016](../adr/0016-encounter-roles-are-pooled-across-frames.md) and
+[0017](../adr/0017-closed-vocabularies-are-prefixed-identifiers.md). Their rules
+stay; their `roles` and `encounter` would be read as `responsibilities` and
+`situation`, once those names are ink.
 
 ## Consequences
 
