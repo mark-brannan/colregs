@@ -75,6 +75,13 @@ jobs:
       pull-requests: read
     uses: mark-brannan/.github/.github/workflows/pr-title.yml@main
 
+  # The release notes are read by whoever takes the package, so a feat, fix or
+  # perf says in its description what changes for them, or `none`.
+  changelog-line:
+    permissions:
+      pull-requests: read
+    uses: mark-brannan/.github/.github/workflows/changelog-line.yml@main
+
   # The single required status check, shared across repositories: the
   # `gate` job of mark-brannan/.github's reusable ci-gate workflow, which fails
   # unless every result in `needs` is green. The reported context is
@@ -84,7 +91,7 @@ jobs:
   # evaluate when a dependency failed or was skipped, so it reports an explicit
   # pass or fail of its own rather than inheriting the skip.
   ci-gate:
-    needs: [test, format, python, prose-budget, nonempty, pr-title]
+    needs: [test, format, python, prose-budget, nonempty, pr-title, changelog-line]
     if: always()
     # It reads nothing and writes nothing; the results go in as an input.
     permissions: {}
