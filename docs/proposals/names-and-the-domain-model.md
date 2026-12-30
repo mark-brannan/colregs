@@ -253,7 +253,6 @@ proposal, `?` on every row; nothing is marked superseded until this is an ADR.
 | [0011](../adr/0011-api-shape.md) one verb per input | section 5 | superseded when the two forms become one |
 | [0012](../adr/0012-trace-and-rule2-departure-api.md) trace and departure | sections 5 and 6 | the same |
 | [0014](../adr/0014-engine-interface-owned-by-colregs.md) operations manifest | not touched; its names follow section 5 | stands |
-| [0016](../adr/0016-encounter-roles-are-pooled-across-frames.md) roles pooled across frames | sections 3 and 6; open 13 | superseded, or stands with `roles` renamed |
 | [0018](../adr/0018-jurisdiction-delta-is-a-merge-patch.md), [0020](../adr/0020-skeleton-is-a-delta.md) jurisdiction deltas | not touched | stand |
 | [0019](../adr/0019-relation-reach-and-import-reads.md) what a relation reaches | not touched | stands |
 | [0021](../adr/0021-rule-20c-is-a-modality-shift.md) Rule 20(c) | agrees: visibility is a fact of each vessel | stands |
@@ -262,6 +261,12 @@ proposal, `?` on every row; nothing is marked superseded until this is an ADR.
 | [the conduct input](0024-the-conduct-input-is-vessels-a-plot-and-conditions.md) (0024) | sections 4 and 6; open 1, 2 and 3 | superseded |
 | [how other vessels enter](0025-how-other-vessels-enter-the-model.md) (0025) | sections 2 and 4; open 13 | superseded |
 | [0026](../adr/0026-the-thing-is-signals.md) the thing is signals | sections 3 and 7; open 8 | superseded |
+
+ADRs already accepted are not folded, and stand. One of them is written in names
+this draft moves:
+[0016](../adr/0016-encounter-roles-are-pooled-across-frames.md), on reading each
+encounter from both vessels' seats. Its rule stays; its `roles` and `encounter`
+would be read as `responsibilities` and `situation`, once those names are ink.
 
 ## Consequences
 
