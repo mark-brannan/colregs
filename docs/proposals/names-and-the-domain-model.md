@@ -3,7 +3,7 @@
 Date: 2026-12-30
 Status: proposal, drafted by an AI agent from the maintainer's own record.
 Merging it publishes the draft and settles nothing. It is meant as the one ADR
-for this ground: it draws together nine ADRs and five write-ups that each took a
+for this ground: it draws together ten ADRs and five write-ups that each took a
 slice of it (listed at the end). No name, schema or data file changes with it.
 
 ## How to read a line
