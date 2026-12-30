@@ -36,7 +36,8 @@
     "docs/proposals/README.md": 60,
     "docs/engine-notes.md": 110,
     "docs/formal-methods-glossary.md": 210,
-    "docs/formal-methods-reading-list.md": 70
+    "docs/formal-methods-reading-list.md": 70,
+    "docs/rule-words.md": 40
   },
   "delta": {
     "targets": [

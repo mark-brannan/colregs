@@ -174,7 +174,7 @@ and a record that omits the kinematics is unchecked rather than wrong.
 `kin:heading_deg`, `kin:sog_kn`, `kin:rot_deg_min`, `kin:dynamics`. It takes
 `self`/`other` only; there is no kinematic state of a pair. `kin:dynamics`
 is an enumerated fact, so its values follow the bare-fact-name rule above:
-`dynamics:tanker`, not `kin:dynamics:tanker`.
+`dynamics:tanker`, not `kin:dynamics:tanker`. Rules' words: [rule-words.md](rule-words.md).
 
 ### History
 
