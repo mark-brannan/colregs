@@ -4301,12 +4301,12 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry                  | modality     |
-      | rule:23a_i             |              |
-      | rule:23a_ii            |              |
-      | rule:23a_iii_iv        |              |
-      | rule:23d               |              |
-      | rule:25e:less_than_12m | modality:may |
+      | entry                       | modality     |
+      | rule:23a_i                  |              |
+      | rule:23a_ii                 |              |
+      | rule:23a_iii_iv             |              |
+      | rule:23d                    |              |
+      | rule:25e:optional_under_12m | modality:may |
 
   Scenario: 25(e): motorsailing yacht 12.0 m by day, the cone is required
     Given the circumstances under "intl":
@@ -4350,8 +4350,8 @@ Feature: evaluate
       """
     When the verb "evaluate" is evaluated
     Then self's signals are exactly:
-      | entry                  | modality       |
-      | rule:23a_i             |                |
-      | rule:23a_ii            |                |
-      | rule:23a_iii_iv        |                |
-      | rule:25e:less_than_12m | modality:shall |
+      | entry                       | modality       |
+      | rule:23a_i                  |                |
+      | rule:23a_ii                 |                |
+      | rule:23a_iii_iv             |                |
+      | rule:25e:optional_under_12m | modality:shall |

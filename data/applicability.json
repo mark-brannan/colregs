@@ -139,17 +139,17 @@
   {
    "cite": "18(a), 18(b), 18(c), 18(d)(i), 18(f)(i)",
    "what": "The other vessel when she is not underway. 18(a): 'A power-driven vessel underway shall keep out of the way of'. 18(b): 'A sailing vessel underway shall keep out of the way of'. 18(c): 'A vessel engaged in fishing when underway shall, so far as possible, keep out of the way of'. 18(d)(i): 'avoid impeding the safe passage of a vessel constrained by her draft'. 18(f)(i): 'keep well clear of all other vessels'.",
-   "why": "Every one of these entries reads `position:underway` on the other vessel, which none of the paragraphs says, so none assigns a role toward a vessel anchored, moored or aground. Two readings: the other vessel may be in any position, as 26(a)'s vessel 'engaged in fishing, whether underway or at anchor' can be; or Rule 18 ranks vessels that are both underway."
+   "why": "Every one of these entries reads `position:underway` on the other vessel, which none of the paragraphs says, so none assigns a role toward a vessel anchored, moored or aground. Q-59."
   },
   {
    "cite": "13(a)",
    "what": "'any vessel overtaking any other shall keep out of the way of the vessel being overtaken', where the other is not underway.",
-   "why": "rule:13a reads `position:underway` on the other vessel, which the paragraph does not say. Two readings: 'any other' includes a vessel at anchor; or only a vessel underway is overtaken, since 13(b) tests for a position from which 'she would be able to see only the sternlight of that vessel but neither of her sidelights', and a vessel at anchor exhibits no such lights."
+   "why": "rule:13a reads `position:underway` on the other vessel, which the paragraph does not say. Q-60."
   },
   {
    "cite": "13(a), 9(b), 9(c), 10(i), 10(j)",
    "what": "Whether 13(a)'s 'Notwithstanding anything contained in the Rules 4-18' displaces 'shall not impede the passage' in 9(b), 9(c) and 10(i) and 'shall not impede the safe passage' in 10(j).",
-   "why": "rule:13a overrides none of the four, so an overtaking vessel can hold `role:give-way` and `role:shall-not-impede` at once, and a vessel being overtaken keeps `role:shall-not-impede`. Two readings: Rules 9 and 10 are among Rules 4-18, so 13(a) displaces their duties; or both duties stand, as 8(f)(ii) keeps the duty not to impede alive when risk of collision arises. Q-36 is the same shape."
+   "why": "rule:13a overrides none of the four, so an overtaking vessel can hold `role:give-way` and `role:shall-not-impede` at once, and a vessel being overtaken keeps `role:shall-not-impede`; Q-36 is the same shape. Q-61."
   },
   {
    "cite": "34(a), 34(b)",
@@ -4147,7 +4147,7 @@
    "note": "33 CFR 83.25(d)(ii): a vessel under oars that does not exhibit the sailing lights 'shall exhibit an all-round white light or have ready at hand' the torch, so this stands in lieu of rule:25d_ii's torch and of the sailing lights it offers."
   },
   {
-   "id": "rule:25e:less_than_12m",
+   "id": "rule:25e:optional_under_12m",
    "jurisdiction": "us/inland",
    "cite": "25(e)",
    "when": {
@@ -4296,7 +4296,7 @@
    "jurisdiction": "us/inland",
    "suppresses": "rule:25e",
    "cite": "25(e)",
-   "why": "33 CFR 83.25(e) does not require the cone of a vessel of less than 12 meters in length; rule:25e:less_than_12m is the replacement (ADR 0018 point 3)."
+   "why": "33 CFR 83.25(e) does not require the cone of a vessel of less than 12 meters in length; rule:25e:optional_under_12m is the replacement (ADR 0018 point 3)."
   }
  ],
  "modality_shifts": [
