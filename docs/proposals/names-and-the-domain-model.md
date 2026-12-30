@@ -225,17 +225,17 @@ Each answer is an agent's, on offer.
 |--:|---|---|
 | 1 | Does a change in conditions, such as fog coming down, end the record that compliance reads? | No. One record runs on, and the answer says when each duty began and ended. |
 | 2 | Is the record over time the whole circumstances, or positions only? | The whole circumstances. Positions are never carried forward. |
-| 3 | Is it called a track or a plot? | None. |
+| 3 | Is it called a track or a plot? | No answer on offer. |
 | 4 | Is a Rule 2(b) departure a finding inside another answer, with no operation of its own? | Yes. 2(b) speaks of "construing and complying with these Rules", so it qualifies the other answers. |
 | 5 | Does `FactRecord` stay, as the facts a `Vessel` carries? ADR 0011 inked the name; the ledger reopened it (`20261013t014728z`). | Yes. |
 | 6 | Is it `responsibilities`, and inside it `duty` or `obligation`? | `responsibilities`, after Rule 18's title, and `duty`. The text favours obligation: 4 uses, against 1 of duty in this sense. |
 | 7 | Is observing exported as a verb? | No. It stays a stage inside `evaluate`. |
-| 8 | Is Rule 34 answered with the signals or with the appraisal, and does the caller state the manoeuvre or does the engine offer each one with its signal? | None. Today the caller states it and the appraisal answers. |
-| 9 | Is there an `Action`, for what Rules 8, 16 and 17 ask of a vessel? | None. |
+| 8 | Is Rule 34 answered with the signals or with the appraisal, and does the caller state the manoeuvre or does the engine offer each one with its signal? | No answer on offer. Today the caller states it and the appraisal answers. |
+| 9 | Is there an `Action`, for what Rules 8, 16 and 17 ask of a vessel? | No answer on offer. |
 | 10 | Does the appraisal rest on what is indicated when no fact is asserted? | Yes, as built. |
 | 11 | Is daylight a fact of each vessel, beside visibility? | Yes, as built. |
 | 12 | Is glare restricted visibility? | No. Rule 3(l) lists weather. Glare is a vessel not seen. |
-| 13 | Do `Encounter` and `pair` keep any place in the model? Predicates still read `pair:` facts. | None. |
+| 13 | Do `Encounter` and `pair` keep any place in the model? Predicates still read `pair:` facts. | No answer on offer. |
 
 Gaps to name, not fill (`?`): close-quarters situation (Rules 8 and 19), safe
 speed (Rule 6), look-out (Rule 5), and Rule 19(d) and (e), which turn on whether a
@@ -262,7 +262,7 @@ proposal, `?` on every row; nothing is marked superseded until this is an ADR.
 | [how other vessels enter](0025-how-other-vessels-enter-the-model.md) (0025) | sections 2 and 4; open 13 | superseded |
 | [0026](../adr/0026-the-thing-is-signals.md) the thing is signals | sections 3 and 7; open 8 | superseded |
 
-ADRs already accepted are not folded, and stand. One of them is written in names
+ADRs plainly accepted are not folded, and stand. One of them is written in names
 this draft moves:
 [0016](../adr/0016-encounter-roles-are-pooled-across-frames.md), on reading each
 encounter from both vessels' seats. Its rule stays; its `roles` and `encounter`
