@@ -20,8 +20,9 @@ A cite is a date, or a stamp such as `20261013t014728z`. It names one entry in
 the maintainer's decision ledger, which is private. A line with no entry there is
 `?`, even where the code already does it or an earlier ADR inked it.
 
-Counts are of whole words, ignoring case and not counting inflected forms, in the 243 paragraphs of
-`data/text/intl/2016/en-US.uscg.json`, titles apart.
+Counts take a noun with its plural and a verb in all its forms, ignoring case, in
+the `text` of the 243 paragraphs of `data/text/intl/2016/en-US.uscg.json`. Rule
+titles (`rule_title`) are left out.
 
 ## Context
 
@@ -30,10 +31,10 @@ model was being learned. Few of them are the Rules' words:
 
 | in the API, October 2026 | in the Rules | the Rules' own word |
 |---|--:|---|
-| subject | 0 | vessel, 268 |
-| encounter | 0 | situation, 13; circumstances, 16 |
+| subject | 0 | vessel, 307 |
+| encounter | 0 | situation, 9; circumstances, 17 |
 | scene, trace, role | 0 each | none; for a role, "keep out of the way", obligation, duty |
-| display | 1, as a verb | signal, 24; exhibit, 46, always a verb |
+| display | 1, as a verb | signal, 49; exhibit, 55, always a verb |
 
 Two were worse: a Rules' word with another meaning. *Conduct* heads the steering
 rules, which say what a vessel must do now; `evaluateConduct` judged what she had
@@ -80,7 +81,7 @@ not reused for the meaning it should have had.
 | the vessel asked about | `self` | `✎` | 2026-09-17 |
 | working out one thing from others | `derive`, for `reduce` | `✎` | 2026-09-17 |
 | the record over time | `track` or `plot`; either will do | `✎` | `20261017t094119z` |
-| being weighed for the settled table | `track`, `appraisal`, `aspect`, `action` | `✎` | `20261017t095353z` |
+| being weighed for the settled table | `track`, `appraisal`, `aspect`, `action` (open 3 and 9) | `✎` | `20261017t095353z` |
 
 ## 4. The input
 
@@ -204,7 +205,7 @@ are the maintainer's to choose.
 | CEVNI's label is `cevni`, bare. A label is bare for an instrument that is no state's national law, and `<ISO 3166 code>/<waters>` otherwise. | ink | `20261105t044312z` |
 | The Rhine and Danube instruments will be bare too. National versions keep `<country>/<waters>` and declare what they derive from. | ink | `20261105t044312z` |
 | CEVNI is a second root with its own article numbers, not a delta over `intl`. | `✎` | `20261117t095709z` |
-| A CEVNI provision is cited by its article, `3.08(1)(a)`, with the edition beside it. An agent's pencil: put to the maintainer, not answered. | `?` | `20261105t043705z` |
+| A CEVNI provision is cited by its article, `3.08(1)(a)`, with the edition beside it. An agent's answer, put to the maintainer and not yet answered. | `?` | open in the ledger, `20261105t043705z` |
 
 ## 9. Not decided here
 
