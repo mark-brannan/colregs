@@ -101,7 +101,7 @@ const circumstances = {
                  lights: ['light:sidelight_starboard'], bearing_rel_deg: 330 }],
   },
   others: [{ id: 'A', hist: { 'hist:was_overtaking': false },
-             geo: { 'geo:rel_bearing_deg': 60, 'geo:risk_of_collision': true } }],
+             geo: { 'geo:rel_bearing_deg': 330, 'geo:risk_of_collision': true } }],
   conditions: { 'env:narrow_channel': false },
 };
 ```
