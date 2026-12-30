@@ -192,5 +192,6 @@
       "file": "docs/requirements.md",
       "pattern": "\\*\\*(Q-\\d+|REQ-[A-Z]+-\\d+)\\*\\*"
     }
-  ]
+  ],
+  "decision_verbs": {}
 }
