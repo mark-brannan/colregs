@@ -22,7 +22,11 @@ the maintainer's decision ledger, which is private. A line with no entry there i
 
 Counts take a noun with its plural and a verb in all its forms, ignoring case, in
 the `text` of the 243 paragraphs of `data/text/intl/2016/en-US.uscg.json`. Rule
-titles (`rule_title`) are left out.
+titles are left out: the file repeats each on every paragraph. For 307 vessels:
+
+```bash
+jq -r '.paragraphs[].text' data/text/intl/2016/en-US.uscg.json | grep -oiwE 'vessels?' | wc -l
+```
 
 ## Context
 
@@ -276,6 +280,7 @@ colregs-engine `0acb018`. Neither side is changed here.
 | the draft | the code |
 |---|---|
 | `Circumstances` replaces `Situation` | `evaluateCircumstances` still takes a `Situation` |
+| `situation` means only overtaking, head-on or crossing | `data/facts.json` still calls the two-vessel record `situation` too |
 | `Signals`, for `Display` | `evaluateSignals` returns a `DisplayEvaluation` of `Display`s |
 | `responsibilities` | the answer's key is `roles` |
 | no `trace` | `evaluateCompliance` takes a `Trace` |
