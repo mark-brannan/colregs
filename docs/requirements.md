@@ -734,8 +734,8 @@ Tracked here until resolved; each becomes an ADR.
   modality per entry, which the fixture format could not state.
   **Decided in pencil 2026-09-04** (PR #22): an element of `expect` is a
   bare entry id or `{entry, modality}` (REQ-CAT-7), so
-  `applicability-fixtures.json` needs no migration. What is left is the
-  work: the three fixtures; settled for good when they land. **The form
+  `applicability-fixtures.json` needs no migration. Settled for good
+  when the three fixtures land. **The form
   reached the applicability fixtures 2026-09-16 (ADR 0021)**, with a
   resolver in the suite that reads `modality_by` and `modality_shifts`;
   the three boundary fixtures are still to write.
@@ -749,24 +749,17 @@ Tracked here until resolved; each becomes an ADR.
   are answerable **per language**: clearing one source unblocks that corpus
   alone. **BOE (`es`) and Finlex (`fi`) verified clean, 2026-09-09 and
   2026-09-12** (ADR 0001 amendments). The UNTS deposit (`en`/`fr`) is
-  confirmed **blocked**: the reachable terms are the same
-  personal/non-commercial, no-derivative-works terms that block CEVNI, so
-  `en`/`fr` need written UN permission or a national republication.
+  confirmed **blocked** by the terms that block CEVNI, so `en`/`fr` need
+  written UN permission or a national republication.
 - **Q-8** — Does the paragraph path survive the first national
   amalgamation? The threat is the second jurisdiction, not a future
-  amendment: while `intl` is the only populated one the question cannot
-  fail. **Verified 2026-08-30** against primary sources
-  ([verification](verification/2026-08-30-q6-q8.md)): of 90 Part C paths in
-  33 CFR 83, 15 are same-spelling-different-text, one is a structural
-  mismatch (`23(d)(i)`), Rule 28 is "[Reserved]", two are clean absences;
-  and amendments have renumbered Part C twice (A.910(22), A.464(XII)).
-  Both findings feed GATE-1's re-take, not decided here.
-- **Q-12** — REQ-MODEL-10's **baseline off-by-one**: as first written it
-  bound every identifier in `colregs@0.1.1`, including the ones the audit
-  had cleared for renaming. **Resolved 2026-08-30**: REQ-MODEL-10 names the
-  baseline, stated exactly once and immovable, and `test/data.test.mjs`
-  pins it; the audit is REQ-MODEL-10's recorded review, and the changed
-  identifiers are in `docs/identifiers.md`.
+  amendment. **Verified 2026-08-30** against primary sources: 33 CFR 83 gives
+  some Part C paths different text, and amendments have renumbered Part C
+  twice ([verification](verification/2026-08-30-q6-q8.md)). Both findings feed
+  GATE-1's re-take, not decided here.
+- **Q-12** — REQ-MODEL-10's **baseline off-by-one**. **Resolved
+  2026-08-30**: REQ-MODEL-10 names the baseline and `test/data.test.mjs`
+  pins it; the changed identifiers are in `docs/identifiers.md`.
 - **Q-10** — Split `rel:conditional_includes`, or add a discriminant?
   REQ-MODEL-12 records the overload. A split lets a schema validate the
   shape at the cost of two more relation verbs; a discriminant key is
@@ -776,13 +769,10 @@ Tracked here until resolved; each becomes an ADR.
   compilation, or should the data carry CC0 / CC BY 4.0 separately
   (REQ-PROV-4)? ADR 0004 settles the code licence and leaves this open.
   GATE-6's trigger; the CLA/DCO half is answered by REQ-PROV-7.
-- **Q-11** — What is the delta suppression mechanism? Inheritance by
-  absence is verified unsafe: 33 CFR 83 leaves Rule 28 "[Reserved]" and has
-  no `23(d)(ii)`/`(iii)`, so a silent `us/inland` delta would assert
-  international obligations on inland waters. **Resolved 2026-09-16, ADR
-  0018**: tombstones in `suppressions[]`, the delta an RFC 7396 merge patch
-  proven by test (REQ-SCOPE-3). The hold on non-`intl` jurisdictions is
-  lifted; GATE-1, Q-10 and Q-8 stay open on their triggers.
+- **Q-11** — What is the delta suppression mechanism? **Resolved
+  2026-09-16, ADR 0018**: tombstones in `suppressions[]`, the delta an RFC
+  7396 merge patch proven by test (REQ-SCOPE-3). GATE-1, Q-10 and Q-8 stay
+  open on their triggers.
 
 ### From ADR 0005 (pencilled items)
 
@@ -861,9 +851,7 @@ listed here, one line each, because the ADR is what makes them live. Most are
   `data/applicability.json` — `id`, `jurisdiction`, `cite`, `category` and
   a one-sentence `note`; no `when`, no `lights`. `✎` file name and schema
   stay open to a better idea. **Widened 2026-09-16 (ADR 0021)** to
-  `category:scope`, for `20(b)` and `20(c)`: what a record states is that
-  the paragraph is in the model and is no entry, as true of a scope
-  paragraph as of a care or meta one.
+  `category:scope`, for `20(b)` and `20(c)`.
 
 ### From the first two-subject data (PR #24)
 
@@ -976,18 +964,15 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   both leave: on a pair Rule 18 does not order, Rule 12 or 15 lays a helm
   duty on a vessel that may be unable to discharge it — Rule 2's region
   (ADR 0005 §5), recorded, not gated.
-- **Q-41** — **13(c) and 14(c) invert the absent-fact rule.** "When a vessel is
-  in any doubt as to whether she is overtaking, she shall assume that this is
-  the case" is a duty that fires on the *absence* of knowledge, and the
-  predicate language's one firm commitment is that an absent fact satisfies
-  nothing (`Q-33`). Modelling either paragraph means a `doubt` boolean, which
-  asks a consumer to report a mental state, or reading absence as assertion,
-  which reverses the rule the language is built on. Both are in
-  `known_omissions`. 12(a)(iii) is the same shape and *is* modelled, only
-  because 12(b) makes the uncertainty a declared value of a fact that is
-  present — `wind_side:unknown`. Settled by deciding whether "in doubt" is a
-  fact of the situation at all; if it is, it is one fact and it closes three
-  paragraphs.
+- **Q-41** — **13(c) and 14(c) lay a duty on a vessel in doubt.** "When a
+  vessel is in any doubt as to whether she is overtaking another, she shall
+  assume that this is the case and act accordingly"; 14(c) says the same of a
+  head-on situation. Doubt nobody reported is an absent fact and satisfies
+  nothing (`Q-33`). A reported doubt is a present fact, as `act:doubt` is for
+  34(d) and `wind_side:unknown` is for 12(a)(iii). *Observer:* doubt is her
+  state and no fact of the situation. *Reported:* it is a fact these paragraphs
+  read. Both are in `known_omissions`. Settled by deciding whether "in doubt"
+  is a fact of the situation at all; if it is, one fact closes both.
 - **Q-42** — **7(d)(ii) is recorded, not modelled.** "Very large vessel"
   and "close range" have no quantity a paragraph names, so both would be
   invented numbers; a tow is expressible, but "may sometimes exist" is
@@ -1050,7 +1035,35 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   - Default: narrow (nothing changes).
   - Recommendation: narrow — the test named below shows the fact resolves out of sight
     (`Q-49: hist:was_overtaking resolves out of sight; rule:13d does not fire`, `test/data.test.mjs`).
-- **Q-58** — **Do the Rule 18/12 role entries need `other:hist:was_overtaking: false`, like `rule:13a` and `rule:15a:keep_out_of_the_way` (Q-47)?** The nine `18a*`/`18b*`/`18c*` and three `12a*` entries carry no such gate, and `rule:13a` overrides them only when *self* holds the history; when the *other* holds it, self is named give-way under Rule 18 or 12 while 13(a) puts the duty on the other alone. Default **ungated** (nothing changes), recorded as a `gap` on the twelve. Recommend **gated**, in Q-47's shape: 13(a)'s 'notwithstanding' and Rule 18's own exception for Rule 13 both displace these entries, and Q-47 already ruled the history decides who holds the role. colregs-engine#75 (closed) read the table as self-centric and recommended a consumer swap subjects for the other's duty; that answers the other's role, not self's wrong one. `colregs#117`. **Ruled 2026-09-16:** gated — the twelve entries now also read `other:hist:was_overtaking: false`, their `gap` fields replaced by a note pointing here, and `fixtures/situation-fixtures.json` gains the reproduction case with the history on the other side.
+- **Q-58** — **Do the Rule 18/12 role entries need `other:hist:was_overtaking: false`, like `rule:13a` and `rule:15a:keep_out_of_the_way` (Q-47)?**
+  **Ruled 2026-09-16:** gated — the nine `18a*`/`18b*`/`18c*` and three `12a*`
+  entries read it. Ungated, they named self give-way when the *other* held the
+  history, though 13(a)'s 'notwithstanding' and Rule 18's own exception for
+  Rule 13 displace them (`colregs#117`).
+- **Q-59** — **Does Rule 18 order a role toward a vessel not underway?** 18(a):
+  "A power-driven vessel underway shall keep out of the way of"; 18(b) and
+  18(c) also say "underway" of the vessel that keeps clear only, 18(d)(i) and
+  18(f)(i) of neither. *Any position:* the other may be anchored, moored or
+  aground, as 26(a) has a vessel "engaged in fishing, whether underway or at
+  anchor". *Both underway:* Rule 18 ranks two vessels underway. Its role
+  entries read `position:underway` on the other. Settled by deciding whether a
+  vessel keeps her rank when not underway.
+- **Q-60** — **Does 13(a) reach an overtaken vessel not underway?** "any vessel
+  overtaking any other shall keep out of the way of the vessel being
+  overtaken." *Any other:* even a vessel at anchor. *Underway only:*
+  13(b) tests for a position from which "she would be able to see only the
+  sternlight of that vessel but neither of her sidelights", and a vessel at
+  anchor exhibits neither (30(a)). `rule:13a` reads `position:underway` on the
+  other. Settled by deciding whether 13(b)'s lights limit who can be overtaken
+  or only describe the sector.
+- **Q-61** — **Does 13(a) displace the duties not to impede?** 13(a):
+  "Notwithstanding anything contained in the Rules 4-18". 9(b), 9(c) and 10(i):
+  "shall not impede the passage"; 10(j): "shall not impede the safe passage".
+  *Displaced:* Rules 9 and 10 are among Rules 4-18. *Both stand:* by 8(f)(ii) a
+  vessel required not to impede "is not relieved of this obligation if
+  approaching the other vessel so as to involve risk of collision". `rule:13a`
+  overrides none of the four; `Q-36` is the same shape. Settled by deciding
+  whether 13(a)'s "notwithstanding" reaches a duty not to impede.
 
 ### From the Part B invariants (P4.1)
 
