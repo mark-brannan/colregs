@@ -98,10 +98,12 @@ const circumstances = {
     kin:  { 'kin:heading_deg': 90 },
     hist: { 'hist:was_overtaking': false },
     observed: [{ means: 'visual', of: 'A',
-                 lights: ['light:sidelight_starboard'], bearing_rel_deg: 330 }],
+                 lights: ['light:sidelight_starboard'],
+                 bearing_rel_deg: 330 }],                    // A, from self's heading: port bow
   },
   others: [{ id: 'A', hist: { 'hist:was_overtaking': false },
-             geo: { 'geo:rel_bearing_deg': 330, 'geo:risk_of_collision': true } }],
+             geo: { 'geo:rel_bearing_deg': 60,               // self, from A's heading: her
+                    'geo:risk_of_collision': true } }],      // starboard side, so green shows
   conditions: { 'env:narrow_channel': false },
 };
 ```
