@@ -84,7 +84,8 @@ arc, which 13(b)'s second limb states in light terms.
 - **Undetermined term.** "Coming up with" is a speed comparison the model cannot
   express (`Q-46`); `rule:13b` substitutes `pair:geo:tcpa_s > 0`, which
   admits a pair closing because the vessel ahead stopped. This states the rule.
-- **Not stated by 13(b).** Risk of collision: `Q-50`.
+- **Not stated by 13(b).** Risk of collision: `Q-50`. That the overtaken vessel
+  is underway: `Q-60`.
 - Entries: `rule:13b`;
   `situation.constants.overtaking_sector_from_deg`/`_to_deg` (ink). Settled by
   T2's Alloy sector model: a partition, or a bearing that falls in both.
@@ -100,9 +101,8 @@ overtaking vessel bears forward of her beam.
 
 - **Why separate.** A formalisation carrying encounter type per vessel
   classifies the overtaken side as a crossing, two types on one pair.
-- **2026-09-16.** The two-entry form this section recorded is reversed by
-  ADR 0015 as rewritten: 13(b) is one symmetric entry, the same sector object
-  read on either subject under `any_of`. The invariant is unchanged.
+- **2026-09-16.** ADR 0015 makes 13(b) one symmetric entry, the same sector
+  object read on either subject under `any_of`.
 - Entries: `rule:13b`. Settled by P4.2 carrying the type on the pair and TLC
   finding no state where the subjects disagree.
 
@@ -118,6 +118,8 @@ roles displace any role Rules 4–18 would otherwise assign to either vessel.
 well as Rules 14 and 15.
 
 - **Not stated by 13(a).** Risk of collision: `Q-50`.
+- **Reading in doubt.** Whether "notwithstanding" reaches a duty not to impede
+  under Rules 9 and 10: `Q-61`.
 - Entries: `rule:13a`, overriding all eleven Rule 18 and all three Rule 12 entries.
   Settled by P4.2's role assignment: the override is or is not needed to keep
   "never both give-way" true.
@@ -377,11 +379,10 @@ appropriate action in compliance with these Rules.
 - **Undetermined terms — two.** "Appropriate action" is Rule 16 from the other
   side, inheriting `INV-16`'s three terms, with no elapsed time after which
   inaction is non-compliance. "Becomes apparent to her" is epistemic — the
-  record has no observation class — 13(c)/14(c)'s wall (`Q-41`) with polarity
-  reversed: there absence of knowledge fires a duty, here its arrival fires a
-  permission. Three honest options: perfect observation (overstates the
-  permission), a free input (understates the constraint), or an observation lag
-  parameter. P4.2 must choose and say which.
+  record has no observation class. 13(c)/14(c) (`Q-41`) mirror it: doubt there
+  fires a duty, knowledge here a permission. Three honest options: perfect
+  observation (overstates the permission), a free input (understates the
+  constraint), or an observation lag parameter. P4.2 must choose and say which.
 
 ### INV-17a2-permission — phase 2 is a permission, and is unilateral
 
@@ -515,7 +516,8 @@ The subject holds `give-way`; the object `stand-on`.
 - **The classes.** 3(b), 3(c) and the rest of Rule 3; `fact:rule18_class`
   (`Q-32`) is the model's decode onto these ranks. A vessel constrained by her
   draught is a power-driven vessel for 18(a) and is ranked by it.
-- **Not stated by Rule 18.** Risk of collision and encounter type: `Q-50`.
+- **Not stated by Rule 18.** Risk of collision and encounter type: `Q-50`. That
+  the object is underway: `Q-59`.
 - Entries: the four 18(a) entries, the three 18(b) entries, the two 18(c) entries.
 
 ### INV-18-partial — the order is partial, and the gaps are the Rules'
@@ -570,6 +572,7 @@ is not relieved (8(f)(ii)).
   and why `none` is explicit.
 - **Undetermined term.** "Exhibiting the signals in Rule 28" is a
   display-compliance fact `rule:18d_i` does not read; the entry is wider (`Q-34`).
+- **Not stated by 18(d)(i).** "Underway with": `Q-59`.
 - Entries: `rule:18d_i`, `rule:8f_iii`.
 
 ### INV-18f1 — the WIG craft keeps well clear
@@ -581,6 +584,7 @@ in flight near the surface, she holds `keep-clear` with respect to every other
 vessel — keeps well clear and avoids impeding their navigation — and the other
 holds `none`. `keep-clear` is outside the give-way/stand-on pairing and Rule 16.
 
+- **Reading in doubt.** Another vessel not underway: `Q-59`.
 - Entries: `rule:18f_i`.
 
 ---
@@ -862,12 +866,11 @@ three `INV-PB-` ones cross-rule and against no single paragraph.
 
 ### Excluded paragraphs, with reasons
 
-- **13(c)** and **14(c)** — a duty firing on the *absence* of knowledge; it
-  needs a `doubt` boolean (a reported mental state) or reads an absent fact as
-  an assertion, reversing the predicate language's one firm commitment
-  (`Q-33`). In `known_omissions`; `Q-41`. These two make the Rules' errors
-  *conservative*, so excluding them makes any conclusion drawn here less
-  cautious than the Rules — the direction an exclusion must not be silent about.
+- **13(c)** and **14(c)** — a duty on a vessel in doubt. Doubt nobody reported
+  is an absent fact and satisfies nothing (`Q-33`); a reported one is `Q-41`.
+  In `known_omissions`. These two make the Rules' errors *conservative*, so
+  excluding them makes any conclusion drawn here less cautious than the Rules —
+  the direction an exclusion must not be silent about.
 - **18(d)(ii)** — "particular caution having full regard to her special
   condition": conduct, undefined standard, no counterparty; `known_omissions`.
 - **18(e)** — no seaplane fact: `fact:propulsion` has power, sail and oars, and
@@ -926,6 +929,5 @@ that region above are recorded, never gated.
 
 ## Open questions raised by this file
 
-`Q-50`–`Q-57` in `docs/requirements.md` §11, "From the Part B invariants
-(P4.1)": each a place where the text admits two readings and this file declines
-to choose.
+`Q-50`–`Q-57` and `Q-59`–`Q-61` in `docs/requirements.md` §11: each a place
+where the text admits two readings and this file declines to choose.
