@@ -253,6 +253,7 @@ proposal, `?` on every row; nothing is marked superseded until this is an ADR.
 | [0011](../adr/0011-api-shape.md) one verb per input | section 5 | superseded when the two forms become one |
 | [0012](../adr/0012-trace-and-rule2-departure-api.md) trace and departure | sections 5 and 6 | the same |
 | [0014](../adr/0014-engine-interface-owned-by-colregs.md) operations manifest | not touched; its names follow section 5 | stands |
+| [0016](../adr/0016-encounter-roles-are-pooled-across-frames.md) roles pooled across frames | sections 3 and 6; open 13 | superseded, or stands with `roles` renamed |
 | [0018](../adr/0018-jurisdiction-delta-is-a-merge-patch.md), [0020](../adr/0020-skeleton-is-a-delta.md) jurisdiction deltas | not touched | stand |
 | [0019](../adr/0019-relation-reach-and-import-reads.md) what a relation reaches | not touched | stands |
 | [0021](../adr/0021-rule-20c-is-a-modality-shift.md) Rule 20(c) | agrees: visibility is a fact of each vessel | stands |
