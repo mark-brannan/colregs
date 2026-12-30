@@ -731,7 +731,7 @@ Tracked here until resolved; each becomes an ADR.
   this package: a making-way indicator, and `design.maxSpeed`.
 - **Q-5** — REQ-VERIFY-5's boundary fixtures for the three `modality_by`
   thresholds (`rule:23a_ii`, `rule:26b_ii`, `rule:30c`) need an expected
-  modality per entry, which the fixture format could not state.
+  modality per entry.
   **Decided in pencil 2026-09-04** (PR #22): an element of `expect` is a
   bare entry id or `{entry, modality}` (REQ-CAT-7). **The form
   reached the applicability fixtures 2026-09-16 (ADR 0021)**. Settled for
@@ -773,15 +773,15 @@ Tracked here until resolved; each becomes an ADR.
 - **Q-62** — **What does 27(g) leave a vessel not under command or restricted in
   her ability to manoeuvre?** Under 12 m she "shall not be required to exhibit
   the lights and shapes prescribed in this Rule." *Her ordinary lights:* Rule 27
-  falls away whole and Rule 23 or 25 applies of its own force, so she shows full
-  running lights even when stopped. *Nothing:* 27(a)(iii) and 27(b)(iii)
-  prescribe her running lights in this Rule, so those go too and she may be dark
-  while making way. *Running lights only:* 27(g) lifts the signals that mark her
-  condition; what (a)(iii) and (b)(iii) add when making way stays, and stopped
-  she may be dark. Default **nothing**: `rule:27g` exempts every 27(a) and 27(b)
-  entry. At anchor Rule 30 still lights her. Settled by deciding whether Rule 27
-  displaces Rules 23 and 25 for a vessel 27(g) excuses, and whether the running
-  lights it names are "prescribed in this Rule".
+  falls away whole and Rule 23 or 25 applies, so she shows full running lights
+  even when stopped. *Nothing:* 27(a)(iii) and 27(b)(iii) prescribe her running
+  lights in this Rule, so those go too and she may be dark while making way.
+  *Running lights only:* 27(g) lifts the signals that mark her condition; what
+  (a)(iii) and (b)(iii) add when making way stays, and stopped she may be dark.
+  Default **nothing**: `rule:27g` exempts every 27(a) and 27(b) entry. At anchor
+  Rule 30 still lights her. Settled by deciding whether Rule 27 displaces Rules
+  23 and 25 for her, and whether her running lights are "prescribed in this
+  Rule".
 
 ### From ADR 0005 (pencilled items)
 
@@ -1024,13 +1024,10 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   declared in data and enforced in the suite.** `data/facts.json` declares
   the equations under `situation.geometry.consistency` with tolerances, and
   `REQ-VERIFY-8` requires the suite to apply them; a sparse record is "not
-  inconsistent", not "possible". The "never both give-way" property is
-  asserted over a steady-bearing sweep, where it is a theorem
-  (`u·sin(self bearing) = −v·sin(aspect)`), and the both-starboard case is
-  pinned as a record the check rejects. Pinned too, not settled: at
-  7(d)(i)'s pencilled 1°/min a slow starboard-to-starboard passing has both
-  vessels give-way — 14(c)'s doubt case, with `Q-41`. Relative quantities
-  as derived facts stays open in the block's `settled_by`.
+  inconsistent", not "possible". Pinned, not settled: at 7(d)(i)'s
+  pencilled 1°/min a slow starboard-to-starboard passing has both vessels
+  give-way — 14(c)'s doubt case, with `Q-41`. Relative quantities as derived
+  facts stays open in the block's `settled_by`.
 
 - **Q-49** — **Must `rule:13d`'s effect cross the Section II/III boundary for Rule 19(d)(i) to be expressible?**
   - *broad* — drop `rule:13d`'s `pair:geo:in_sight` gate so `situation: overtaking` is visible in Section III; breaks the scope invariant.
