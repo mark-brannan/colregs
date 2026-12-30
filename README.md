@@ -70,7 +70,7 @@ and leaves them required in restricted
 ([ADR 0021](docs/adr/0021-rule-20c-is-a-modality-shift.md)).
 When every light in a display is `modality:may`, one lawful option shows
 none, and it comes back with empty `entries`: by day in good visibility Rule
-20(c) requires no light (23(d)(i), 25(b), 24(a)(i)).
+20(c) requires no light (23(d)(i), 25(b), 24(a)(i), 24(c)).
 [`docs/requirements.md`](docs/requirements.md) is the numbered contract for
 all of it. One case the Convention cannot state, a vessel made fast to a
 mooring buoy, lives only under `us/inland`
