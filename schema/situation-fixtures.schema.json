@@ -3,6 +3,7 @@
   "$id": "https://github.com/mark-brannan/colregs/schema/situation-fixtures.schema.json",
   "title": "fixtures/situation-fixtures.json",
   "description": "Two-subject situation fixtures (ADR 0005, REQ-CAT-5). Structure only -- see docs/adr/0006-json-schema-and-identifier-diff.md. A case's situation is schema/situation.schema.json; namespace resolution (every kin:/geo:/hist: key declared in facts.json) stays in the tests.",
+  "$comment": "The top-level `jurisdiction` is the file's default; a case may name its own, and is then evaluated against `intl` plus that jurisdiction's deltas (REQ-SCOPE-3).",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema", "jurisdiction", "case_status", "cases"],
@@ -134,6 +135,10 @@
           "name": {
             "type": "string",
             "minLength": 1
+          },
+          "jurisdiction": {
+            "type": "string",
+            "pattern": "^[a-z]+(/[a-z]+)*$"
           },
           "status": {
             "type": "string",

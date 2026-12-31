@@ -5161,6 +5161,888 @@
      }
     ]
    }
+  },
+  {
+   "name": "18(d): self power-driven, other constrained by her draught, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "33 CFR 83.18(d) is [Reserved], so self owes the other vessel no duty not to impede her.",
+   "expect": [
+    "rule:11",
+    "rule:4"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 40
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:cbd",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 220
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:in_sight": true
+     }
+    }
+   }
+  },
+  {
+   "name": "34(a) and (b): the give-way vessel alters to starboard, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "One short blast under 33 CFR 83.34(a) means 'I intend to leave you on my port side', which her helm does not say, so neither the whistle nor the light speaks for the turn.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:15a:crossing",
+    "rule:15a:keep_out_of_the_way"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 15
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50,
+       "longitude": -1.4
+      },
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 12,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:yacht"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 40
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:alter_course": "alter_course:starboard"
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 40
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50.0383,
+       "longitude": -1.35
+      },
+      "kin:heading_deg": 300,
+      "kin:sog_kn": 7.83,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 280
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 5556,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 1,
+      "geo:tcpa_s": 1023,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     }
+    }
+   },
+   "roles": {
+    "self": [
+     {
+      "role": "role:give-way",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ],
+    "other": [
+     {
+      "role": "role:stand-on",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ]
+   }
+  },
+  {
+   "name": "34(a) and (b): the give-way vessel alters to port, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "The same crossing with the helm the other way: two short blasts mean 'I intend to leave you on my starboard side' under 33 CFR 83.34(a), not a turn to port.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:15a:crossing",
+    "rule:15a:keep_out_of_the_way"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 15
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50,
+       "longitude": -1.4
+      },
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 12,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:yacht"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 40
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:alter_course": "alter_course:port"
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 40
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50.0383,
+       "longitude": -1.35
+      },
+      "kin:heading_deg": 300,
+      "kin:sog_kn": 7.83,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 280
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 5556,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 1,
+      "geo:tcpa_s": 1023,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     }
+    }
+   },
+   "roles": {
+    "self": [
+     {
+      "role": "role:give-way",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ],
+    "other": [
+     {
+      "role": "role:stand-on",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ]
+   }
+  },
+  {
+   "name": "34(a) and (b): astern propulsion three miles off, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "33 CFR 83.34(a) reaches power-driven vessels 'meeting or crossing at a distance within half a mile of each other', and these two are three miles apart.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:15a:crossing",
+    "rule:15a:keep_out_of_the_way"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 15
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50,
+       "longitude": -1.4
+      },
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 12,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:yacht"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 40
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:astern_propulsion": true
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 40
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50.0383,
+       "longitude": -1.35
+      },
+      "kin:heading_deg": 300,
+      "kin:sog_kn": 7.83,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 280
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 5556,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 1,
+      "geo:tcpa_s": 1023,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     }
+    }
+   },
+   "roles": {
+    "self": [
+     {
+      "role": "role:give-way",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ],
+    "other": [
+     {
+      "role": "role:stand-on",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ]
+   }
+  },
+  {
+   "name": "34(d): self is in doubt, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "33 CFR 83.34(d) prescribes the same five short and rapid blasts, so the international entries are inherited.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:15a:crossing",
+    "rule:15a:keep_out_of_the_way",
+    "rule:34d",
+    "rule:34d:flashes"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 15
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50,
+       "longitude": -1.4
+      },
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 12,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:yacht"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 40
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:doubt": true
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 40
+     },
+     "kin": {
+      "kin:position": {
+       "latitude": 50.0383,
+       "longitude": -1.35
+      },
+      "kin:heading_deg": 300,
+      "kin:sog_kn": 7.83,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 280
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 5556,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 1,
+      "geo:tcpa_s": 1023,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     }
+    }
+   },
+   "roles": {
+    "self": [
+     {
+      "role": "role:give-way",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ],
+    "other": [
+     {
+      "role": "role:stand-on",
+      "by": "rule:15a:keep_out_of_the_way"
+     }
+    ]
+   }
+  },
+  {
+   "name": "34(c)(i): one short blast to overtake on the starboard side in a narrow channel, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "Self comes up from dead astern in a narrow channel, where the international signal would be two prolonged blasts and one short; 33 CFR 83.34(c)(i)(1) prescribes one short blast.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:13a",
+    "rule:13b",
+    "rule:34c_i:power_driven_starboard"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 30
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 6,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 0
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:overtake_intent": "overtake_intent:starboard"
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 24
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 3,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 180
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 500,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 0,
+      "geo:tcpa_s": 324,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     },
+     "env": {
+      "env:narrow_channel": true,
+      "env:traffic_lane": false
+     }
+    }
+   }
+  },
+  {
+   "name": "34(c)(i): two short blasts to overtake on the port side in a narrow channel, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "The same channel, the other side: 33 CFR 83.34(c)(i)(2).",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:13a",
+    "rule:13b",
+    "rule:34c_i:power_driven_port"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 30
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 6,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 0
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:overtake_intent": "overtake_intent:port"
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 24
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 3,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 180
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 500,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 0,
+      "geo:tcpa_s": 324,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     },
+     "env": {
+      "env:narrow_channel": true,
+      "env:traffic_lane": false
+     }
+    }
+   }
+  },
+  {
+   "name": "34(c)(i): one short blast to overtake in open water, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "33 CFR 83.34(c) opens 'When in sight of one another' and names no narrow channel, so the signal is due in open water too, where the international Rules prescribe none.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:13a",
+    "rule:13b",
+    "rule:34c_i:power_driven_starboard"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 30
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 6,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 0
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:overtake_intent": "overtake_intent:starboard"
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 24
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 3,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 180
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 500,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 0,
+      "geo:tcpa_s": 324,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     },
+     "env": {
+      "env:narrow_channel": false,
+      "env:traffic_lane": false
+     }
+    }
+   }
+  },
+  {
+   "name": "34(c)(i): a sailing vessel overtaking sounds nothing, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "33 CFR 83.34(c)(i) is addressed to 'A power-driven vessel intending to overtake another power-driven vessel', and self is under sail.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:13a",
+    "rule:13b"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:sail",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 30
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 6,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:yacht"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 0
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:overtake_intent": "overtake_intent:starboard"
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 24
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 3,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 180
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 500,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 0,
+      "geo:tcpa_s": 324,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     },
+     "env": {
+      "env:narrow_channel": true,
+      "env:traffic_lane": false
+     }
+    }
+   }
+  },
+  {
+   "name": "34(c)(i): a sailing vessel being overtaken is sounded nothing, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "The other gate of the same sentence: self is power-driven and the vessel ahead is under sail.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:13a",
+    "rule:13b",
+    "rule:18a_iv"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 30
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 6,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 0
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:overtake_intent": "overtake_intent:port"
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:sail",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 24
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 3,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:yacht"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 180
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 500,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 0,
+      "geo:tcpa_s": 324,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     },
+     "env": {
+      "env:narrow_channel": true,
+      "env:traffic_lane": false
+     }
+    }
+   }
+  },
+  {
+   "name": "34(c)(ii): the vessel about to be overtaken agrees, US Inland",
+   "jurisdiction": "us/inland",
+   "status": "binding",
+   "narrative": "Self is the vessel ahead and agrees; 33 CFR 83.34(c)(ii) has her sound 'a similar sound signal' to the one heard, never prolonged, short, prolonged, short.",
+   "expect": [
+    "rule:4",
+    "rule:11",
+    "rule:7d_i",
+    "rule:8f_iii",
+    "rule:13b"
+   ],
+   "situation": {
+    "self": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 24
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 3,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 180
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     },
+     "act": {
+      "act:overtaking_agreement": true
+     }
+    },
+    "other": {
+     "fact": {
+      "fact:propulsion": "propulsion:power",
+      "fact:activity": "activity:none",
+      "fact:position": "position:underway",
+      "fact:making_way": true,
+      "fact:length_m": 30
+     },
+     "kin": {
+      "kin:heading_deg": 0,
+      "kin:sog_kn": 6,
+      "kin:rot_deg_min": 0,
+      "kin:dynamics": "dynamics:cargo"
+     },
+     "geo": {
+      "geo:rel_bearing_deg": 0
+     },
+     "hist": {
+      "hist:was_overtaking": false,
+      "hist:latched_at_s": null
+     }
+    },
+    "pair": {
+     "geo": {
+      "geo:range_m": 500,
+      "geo:bearing_change_deg_min": 0,
+      "geo:cpa_m": 0,
+      "geo:tcpa_s": 324,
+      "geo:in_sight": true,
+      "geo:risk_of_collision": true
+     },
+     "env": {
+      "env:narrow_channel": true,
+      "env:traffic_lane": false
+     }
+    }
+   }
   }
  ],
  "override_note": "`expect` names every entry whose predicate the situation satisfies, including entries that a rel:overrides then displaces. Applicability and resolution are two steps: 18(a)(iv) really does apply to a WIG craft near the surface -- she is a power-driven vessel underway -- and 18(f)(i) overriding it is what the engine does next. A fixture that hid the overridden entry would make the override unobservable and the relation untestable.",

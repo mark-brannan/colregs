@@ -74,18 +74,20 @@ none, and it comes back with empty `entries`: by day in good visibility Rule
 [`docs/requirements.md`](docs/requirements.md) is the numbered contract for
 all of it. One case the Convention cannot state, a vessel made fast to a
 mooring buoy, lives only under `us/inland`
-([ADR 0008](docs/adr/0008-mooring-buoy-modifier.md)); three the Inland Rules
-deliberately lack, Rule 28, 23(d)(ii) and 24(g)(i)'s dracone exception, are
-tombstoned there
+([ADR 0008](docs/adr/0008-mooring-buoy-modifier.md)); four the Inland Rules
+deliberately lack, Rule 28, 18(d)(i), 23(d)(ii) and 24(g)(i)'s dracone
+exception, are tombstoned there
 ([ADR 0018](docs/adr/0018-jurisdiction-delta-is-a-merge-patch.md)); one it
 spells differently, 23(d), replaces the international entry, and three it
 states differently, the towing lights that replace 24(c)'s sternlight,
 24(g)(ii)'s four lights and 25(e)'s cone, are tombstoned and replaced under
-their own ids. Its Part C skeleton is a delta of
-the same kind: the paths whose text differs, the paths only it has, the
-three it lacks
+their own ids. Rule 34's manoeuvring signals say
+other things there: 34(a) to (c)'s international entries are tombstoned,
+34(c)(i)'s are replaced, and `known_omissions` names the rest. Its skeleton
+is a delta of the same kind: the paths whose text differs, the paths only it
+has, the five it lacks
 ([ADR 0020](docs/adr/0020-skeleton-is-a-delta.md)). That is the whole of
-`us/inland` today: twelve records and a skeleton, not yet a model of the
+`us/inland` today: fourteen records and a skeleton, not yet a model of the
 Inland Rules; its text and the entries for its own paths are the next work.
 
 ## The layers
