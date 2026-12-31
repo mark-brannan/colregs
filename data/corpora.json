@@ -36,6 +36,15 @@
    "source_id": "ecfr",
    "tier": "national",
    "paragraphs": 0
+  },
+  "cevni@rev5.en.unece": {
+   "file": "text/cevni/rev5/en.unece.json",
+   "edition": "cevni@rev5",
+   "edition_status": "verified",
+   "language": "en",
+   "source_id": "unece",
+   "tier": "official",
+   "paragraphs": 468
   }
  }
 }

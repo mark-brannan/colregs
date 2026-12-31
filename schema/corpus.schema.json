@@ -59,8 +59,14 @@
   ],
   "$defs": {
     "path": {
+      "$comment": "The convention grammar, which every intl path parses under.",
       "type": "string",
       "pattern": "^[0-9]+(\\([a-z]\\))?(\\([ivx]+\\))?$"
+    },
+    "anyPath": {
+      "$comment": "A path in either root's grammar, convention or article (schema/rules.schema.json); the tests check it against the corpus's own skeleton.",
+      "type": "string",
+      "pattern": "^([0-9]+(\\([a-z]\\))?(\\([ivx]+\\))?|[0-9]{1,2}\\.[0-9]{2}(bis|ter|quater)?((\\([0-9]+\\))?(\\([a-z]\\))?|\\([IVX]+\\)(\\([0-9]+(bis)?\\))?))$"
     },
     "date": {
       "type": "string",
@@ -196,7 +202,7 @@
         "required": ["path", "reason"],
         "properties": {
           "path": {
-            "$ref": "#/$defs/path"
+            "$ref": "#/$defs/anyPath"
           },
           "reason": {
             "type": "string",
@@ -209,7 +215,7 @@
       "type": "object",
       "additionalProperties": false,
       "patternProperties": {
-        "^[0-9]+(\\([a-z]\\))?(\\([ivx]+\\))?$": {
+        "^([0-9]+(\\([a-z]\\))?(\\([ivx]+\\))?|[0-9]{1,2}\\.[0-9]{2}(bis|ter|quater)?((\\([0-9]+\\))?(\\([a-z]\\))?|\\([IVX]+\\)(\\([0-9]+(bis)?\\))?))$": {
           "type": "object",
           "additionalProperties": false,
           "required": ["rule_title"],

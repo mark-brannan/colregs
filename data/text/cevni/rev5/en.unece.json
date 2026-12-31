@@ -1,0 +1,2388 @@
+{
+ "id": "cevni@rev5.en.unece",
+ "edition": "cevni@rev5",
+ "edition_status": "verified",
+ "language": "en",
+ "source_id": "unece",
+ "tier": "official",
+ "normalization": "NFC",
+ "source": {
+  "publisher": "United Nations Economic Commission for Europe",
+  "title": "CEVNI, European Code for Inland Waterways",
+  "edition": "ECE/TRANS/SC.3/115/Rev.5",
+  "url": "https://web.archive.org/web/2022id_/https://www.unece.org/fileadmin/DAM/trans/doc/finaldocs/sc3/ECE-TRANS-SC3-115-Rev.5e_WEB.pdf",
+  "retrieved": "2026-12-27"
+ },
+ "rights": {
+  "source_text": "United Nations, all rights reserved; terms of use allow personal, non-commercial use only, with no right to redistribute or to create derivative works",
+  "redistribution_basis": "none: no text is redistributed (ADR 0010)",
+  "package_licence": "Apache-2.0"
+ },
+ "note": "Text withheld throughout (ADR 0010): each paragraph is its citation and, where the Convention states the same provision, `mirrors`, the intl path.",
+ "gaps": [
+  {
+   "path": "9.08",
+   "reason": "Rev.5 leaves this article void, so there is no text to withhold"
+  }
+ ],
+ "paragraphs": {
+  "1.01(I)": {
+   "rule_title": "Terms used in the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.01(II)": {
+   "rule_title": "Terms used in the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.01(III)": {
+   "rule_title": "Terms used in the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.01(IV)": {
+   "rule_title": "Terms used in the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.02(1)": {
+   "rule_title": "Who commands a vessel or convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.02(2)": {
+   "rule_title": "Who commands a vessel or convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.02(3)": {
+   "rule_title": "Who commands a vessel or convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.02(4)": {
+   "rule_title": "Who commands a vessel or convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.02(5)": {
+   "rule_title": "Who commands a vessel or convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.02(6)": {
+   "rule_title": "Who commands a vessel or convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.02(7)": {
+   "rule_title": "Who commands a vessel or convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.03(1)": {
+   "rule_title": "What crew and passengers must do",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.03(2)": {
+   "rule_title": "What crew and passengers must do",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.03(3)": {
+   "rule_title": "What crew and passengers must do",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.03(4)": {
+   "rule_title": "What crew and passengers must do",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.04(1)": {
+   "rule_title": "Safe speed and constant care",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "6"
+  },
+  "1.04(2)": {
+   "rule_title": "Safe speed and constant care",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.04(3)": {
+   "rule_title": "Safe speed and constant care",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.05": {
+   "rule_title": "Departing from the code to avoid danger",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "2(b)"
+  },
+  "1.06": {
+   "rule_title": "Vessel dimensions suited to the waterway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.07(1)": {
+   "rule_title": "Loading, stability, sight line and passenger numbers",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.07(2)": {
+   "rule_title": "Loading, stability, sight line and passenger numbers",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.07(3)": {
+   "rule_title": "Loading, stability, sight line and passenger numbers",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.07(4)": {
+   "rule_title": "Loading, stability, sight line and passenger numbers",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.07(5)": {
+   "rule_title": "Loading, stability, sight line and passenger numbers",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.08(1)": {
+   "rule_title": "Fitness of hull, gear and crew",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.08(2)": {
+   "rule_title": "Fitness of hull, gear and crew",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.08(3)": {
+   "rule_title": "Fitness of hull, gear and crew",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.08(4)": {
+   "rule_title": "Fitness of hull, gear and crew",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.09(1)": {
+   "rule_title": "At the helm",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.09(2)": {
+   "rule_title": "At the helm",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.09(3)": {
+   "rule_title": "At the helm",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.09(4)": {
+   "rule_title": "At the helm",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.09(5)": {
+   "rule_title": "At the helm",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.10(1)": {
+   "rule_title": "Certificates and logs carried aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.10(2)": {
+   "rule_title": "Certificates and logs carried aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.10(3)": {
+   "rule_title": "Certificates and logs carried aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.10(4)": {
+   "rule_title": "Certificates and logs carried aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.10(5)": {
+   "rule_title": "Certificates and logs carried aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.11(1)": {
+   "rule_title": "Copy of the rules carried aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.11(2)": {
+   "rule_title": "Copy of the rules carried aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.12(1)": {
+   "rule_title": "Overhanging gear, lost items and unknown hazards",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.12(2)": {
+   "rule_title": "Overhanging gear, lost items and unknown hazards",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.12(3)": {
+   "rule_title": "Overhanging gear, lost items and unknown hazards",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.12(4)": {
+   "rule_title": "Overhanging gear, lost items and unknown hazards",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.13(1)": {
+   "rule_title": "Care of signs, buoys and beacons",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.13(2)": {
+   "rule_title": "Care of signs, buoys and beacons",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.13(3)": {
+   "rule_title": "Care of signs, buoys and beacons",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.14": {
+   "rule_title": "Reporting harm to locks and bridges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.15(1)": {
+   "rule_title": "Substances kept out of the water",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.15(2)": {
+   "rule_title": "Substances kept out of the water",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.16(1)": {
+   "rule_title": "Helping after an accident",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.16(2)": {
+   "rule_title": "Helping after an accident",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.17(1)": {
+   "rule_title": "Stranded and sunk craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.17(2)": {
+   "rule_title": "Stranded and sunk craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.17(3)": {
+   "rule_title": "Stranded and sunk craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.18(1)": {
+   "rule_title": "Removing an obstruction",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.18(2)": {
+   "rule_title": "Removing an obstruction",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.19": {
+   "rule_title": "Orders from officials",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.20(1)": {
+   "rule_title": "Boarding by officials and bans on sailing",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.20(2)": {
+   "rule_title": "Boarding by officials and bans on sailing",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.21(1)": {
+   "rule_title": "Permits for unusual movements",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.21(2)": {
+   "rule_title": "Permits for unusual movements",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.21(3)": {
+   "rule_title": "Permits for unusual movements",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.21(4)": {
+   "rule_title": "Permits for unusual movements",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.22(1)": {
+   "rule_title": "Short-term orders",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.22(2)": {
+   "rule_title": "Short-term orders",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.23": {
+   "rule_title": "Permits for regattas and other gatherings",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "1.24": {
+   "rule_title": "Reach of the code into harbour waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.01(1)": {
+   "rule_title": "Name, port and number on larger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.01(2)": {
+   "rule_title": "Name, port and number on larger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.01(3)": {
+   "rule_title": "Name, port and number on larger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.01(4)": {
+   "rule_title": "Name, port and number on larger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.01(5)": {
+   "rule_title": "Name, port and number on larger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.02(1)": {
+   "rule_title": "Name and number on small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.02(2)": {
+   "rule_title": "Name and number on small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.02(3)": {
+   "rule_title": "Name and number on small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.02(4)": {
+   "rule_title": "Name and number on small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.03": {
+   "rule_title": "Measuring cargo capacity",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.04(1)": {
+   "rule_title": "Load lines and depth gauges on the hull",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.04(2)": {
+   "rule_title": "Load lines and depth gauges on the hull",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.05(1)": {
+   "rule_title": "Marks on anchors",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "2.05(2)": {
+   "rule_title": "Marks on anchors",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.01(1)": {
+   "rule_title": "When signals are shown, and the light arcs",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "20(c)"
+  },
+  "3.01(2)": {
+   "rule_title": "When signals are shown, and the light arcs",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.01(3)": {
+   "rule_title": "When signals are shown, and the light arcs",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.01(4)": {
+   "rule_title": "When signals are shown, and the light arcs",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.02": {
+   "rule_title": "Quality of a light",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.03(1)": {
+   "rule_title": "Size and condition of boards and flags",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.03(2)": {
+   "rule_title": "Size and condition of boards and flags",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.03(3)": {
+   "rule_title": "Size and condition of boards and flags",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.04(1)": {
+   "rule_title": "Dimensions of day shapes",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.04(2)": {
+   "rule_title": "Dimensions of day shapes",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.04(3)": {
+   "rule_title": "Dimensions of day shapes",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.04(4)": {
+   "rule_title": "Dimensions of day shapes",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.05(1)": {
+   "rule_title": "Lights and signals outside the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.05(2)": {
+   "rule_title": "Lights and signals outside the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.06": {
+   "rule_title": "Substitutes for a failed light",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.07(1)": {
+   "rule_title": "Confusing or dazzling lamps and boards",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.07(2)": {
+   "rule_title": "Confusing or dazzling lamps and boards",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.08(1)": {
+   "rule_title": "Single power-driven vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.08(2)": {
+   "rule_title": "Single power-driven vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.08(3)": {
+   "rule_title": "Single power-driven vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.08(4)": {
+   "rule_title": "Single power-driven vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.08(5)": {
+   "rule_title": "Single power-driven vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.09(1)": {
+   "rule_title": "Towing vessel and tow",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.09(2)": {
+   "rule_title": "Towing vessel and tow",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.09(3)": {
+   "rule_title": "Towing vessel and tow",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.09(4)": {
+   "rule_title": "Towing vessel and tow",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.09(5)": {
+   "rule_title": "Towing vessel and tow",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.09(6)": {
+   "rule_title": "Towing vessel and tow",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.10(1)": {
+   "rule_title": "Pushing vessel and barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.10(2)": {
+   "rule_title": "Pushing vessel and barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.10(3)": {
+   "rule_title": "Pushing vessel and barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.10(4)": {
+   "rule_title": "Pushing vessel and barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.10(5)": {
+   "rule_title": "Pushing vessel and barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.11(1)": {
+   "rule_title": "Vessels coupled alongside",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.11(2)": {
+   "rule_title": "Vessels coupled alongside",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.11(3)": {
+   "rule_title": "Vessels coupled alongside",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.12(1)": {
+   "rule_title": "Sailing vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "25(a)"
+  },
+  "3.12(2)": {
+   "rule_title": "Sailing vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "25(c)"
+  },
+  "3.12(3)": {
+   "rule_title": "Sailing vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.12(4)": {
+   "rule_title": "Sailing vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.13(1)": {
+   "rule_title": "Small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.13(2)": {
+   "rule_title": "Small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.13(3)": {
+   "rule_title": "Small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.13(4)": {
+   "rule_title": "Small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.13(5)": {
+   "rule_title": "Small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.13(6)": {
+   "rule_title": "Small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.13(7)": {
+   "rule_title": "Small craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "25(e)"
+  },
+  "3.14(1)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.14(2)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.14(3)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.14(4)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.14(5)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.14(6)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.14(7)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.14(8)": {
+   "rule_title": "Dangerous cargo, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.15": {
+   "rule_title": "Small passenger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.16(1)": {
+   "rule_title": "Ferries, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.16(2)": {
+   "rule_title": "Ferries, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.16(3)": {
+   "rule_title": "Ferries, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.17": {
+   "rule_title": "Vessel given priority",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.18(1)": {
+   "rule_title": "Vessel out of control",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.18(2)": {
+   "rule_title": "Vessel out of control",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.19": {
+   "rule_title": "Rafts and floating plant, under way",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.20(1)": {
+   "rule_title": "Vessel at anchor or moored",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.20(2)": {
+   "rule_title": "Vessel at anchor or moored",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.20(3)": {
+   "rule_title": "Vessel at anchor or moored",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.20(4)": {
+   "rule_title": "Vessel at anchor or moored",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.21": {
+   "rule_title": "Dangerous cargo, stationary",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.22(1)": {
+   "rule_title": "Ferries, moored",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.22(2)": {
+   "rule_title": "Ferries, moored",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.23": {
+   "rule_title": "Rafts and floating plant, stationary",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.24": {
+   "rule_title": "Projecting nets and poles",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.25(1)": {
+   "rule_title": "Working plant and wrecks",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.25(2)": {
+   "rule_title": "Working plant and wrecks",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.25(3)": {
+   "rule_title": "Working plant and wrecks",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.25(4)": {
+   "rule_title": "Working plant and wrecks",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.25(5)": {
+   "rule_title": "Working plant and wrecks",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.26(1)": {
+   "rule_title": "Hazardous anchors",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.26(2)": {
+   "rule_title": "Hazardous anchors",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.26(3)": {
+   "rule_title": "Hazardous anchors",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.27": {
+   "rule_title": "Police, fire and rescue craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.28": {
+   "rule_title": "Moving work and survey vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.29(1)": {
+   "rule_title": "Asking others to reduce wash",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.29(2)": {
+   "rule_title": "Asking others to reduce wash",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.30(1)": {
+   "rule_title": "Signalling distress by sight",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.30(2)": {
+   "rule_title": "Signalling distress by sight",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.31(1)": {
+   "rule_title": "Keep-off-board sign",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.31(2)": {
+   "rule_title": "Keep-off-board sign",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.32(1)": {
+   "rule_title": "No-smoking sign",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.32(2)": {
+   "rule_title": "No-smoking sign",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.33(1)": {
+   "rule_title": "Keep-clear-alongside sign",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.33(2)": {
+   "rule_title": "Keep-clear-alongside sign",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.33(3)": {
+   "rule_title": "Keep-clear-alongside sign",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.34(1)": {
+   "rule_title": "Vessel restricted by her work",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "27(b)"
+  },
+  "3.34(2)": {
+   "rule_title": "Vessel restricted by her work",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "27(d)"
+  },
+  "3.34(3)": {
+   "rule_title": "Vessel restricted by her work",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.35(1)": {
+   "rule_title": "Fishing vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "26(b)"
+  },
+  "3.35(2)": {
+   "rule_title": "Fishing vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "26(c)"
+  },
+  "3.36(1)": {
+   "rule_title": "Diving vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "27(e)(ii)"
+  },
+  "3.36(2)": {
+   "rule_title": "Diving vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "3.37": {
+   "rule_title": "Mine clearance vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "27(f)"
+  },
+  "3.38": {
+   "rule_title": "Pilot vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "29(a)"
+  },
+  "4.01(1)": {
+   "rule_title": "Sound appliances and the light paired with them",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.01(2)": {
+   "rule_title": "Sound appliances and the light paired with them",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.01(3)": {
+   "rule_title": "Sound appliances and the light paired with them",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.01(4)": {
+   "rule_title": "Sound appliances and the light paired with them",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.02(1)": {
+   "rule_title": "Which sound signals to give",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.02(2)": {
+   "rule_title": "Which sound signals to give",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.03(1)": {
+   "rule_title": "Sound signals outside the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.03(2)": {
+   "rule_title": "Sound signals outside the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.04(1)": {
+   "rule_title": "Signalling distress by sound",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.04(2)": {
+   "rule_title": "Signalling distress by sound",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.05(1)": {
+   "rule_title": "Radio carriage and watch",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.05(2)": {
+   "rule_title": "Radio carriage and watch",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.05(3)": {
+   "rule_title": "Radio carriage and watch",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.05(4)": {
+   "rule_title": "Radio carriage and watch",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.05(5)": {
+   "rule_title": "Radio carriage and watch",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.06(1)": {
+   "rule_title": "Radar equipment and qualification",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.06(2)": {
+   "rule_title": "Radar equipment and qualification",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.06(3)": {
+   "rule_title": "Radar equipment and qualification",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(1)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(2)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(3)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(4)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(5)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(6)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(7)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(8)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "4.07(9)": {
+   "rule_title": "Position-reporting equipment",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "5.01(1)": {
+   "rule_title": "Obeying signs on the waterway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "5.01(2)": {
+   "rule_title": "Obeying signs on the waterway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "5.02": {
+   "rule_title": "Buoys and beacons",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.01(1)": {
+   "rule_title": "Encounter terms and where the chapter applies",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.01(2)": {
+   "rule_title": "Encounter terms and where the chapter applies",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.01bis": {
+   "rule_title": "Fast craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.02(1)": {
+   "rule_title": "Small craft and larger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.02(2)": {
+   "rule_title": "Small craft and larger vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.03(1)": {
+   "rule_title": "Room to pass",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.03(2)": {
+   "rule_title": "Room to pass",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.03(3)": {
+   "rule_title": "Room to pass",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.03(4)": {
+   "rule_title": "Room to pass",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.03bis(1)": {
+   "rule_title": "Vessels on crossing courses",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "15(a)"
+  },
+  "6.03bis(2)": {
+   "rule_title": "Vessels on crossing courses",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.03bis(3)": {
+   "rule_title": "Vessels on crossing courses",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.03bis(4)": {
+   "rule_title": "Vessels on crossing courses",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "12(a)"
+  },
+  "6.03bis(5)": {
+   "rule_title": "Vessels on crossing courses",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.04(1)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "14(a)"
+  },
+  "6.04(2)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.04(3)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.04(4)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.04(5)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.04(6)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.04(7)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.04(8)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "14(a)"
+  },
+  "6.04(9)": {
+   "rule_title": "Head-on encounters: the usual side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.05(1)": {
+   "rule_title": "Head-on encounters: asking for the other side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.05(2)": {
+   "rule_title": "Head-on encounters: asking for the other side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.05(3)": {
+   "rule_title": "Head-on encounters: asking for the other side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.05(4)": {
+   "rule_title": "Head-on encounters: asking for the other side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.05(5)": {
+   "rule_title": "Head-on encounters: asking for the other side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.05(6)": {
+   "rule_title": "Head-on encounters: asking for the other side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.05(7)": {
+   "rule_title": "Head-on encounters: asking for the other side",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.06": {
+   "rule_title": "Head-on encounters: fast craft",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.07(1)": {
+   "rule_title": "Head-on encounters: narrow stretches",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.07(2)": {
+   "rule_title": "Head-on encounters: narrow stretches",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.08(1)": {
+   "rule_title": "Head-on encounters: where signs forbid them",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.08(2)": {
+   "rule_title": "Head-on encounters: where signs forbid them",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.09(1)": {
+   "rule_title": "Conditions for overtaking",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.09(2)": {
+   "rule_title": "Conditions for overtaking",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.10(1)": {
+   "rule_title": "How to overtake, and its signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.10(2)": {
+   "rule_title": "How to overtake, and its signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.10(3)": {
+   "rule_title": "How to overtake, and its signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.10(4)": {
+   "rule_title": "How to overtake, and its signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.10(5)": {
+   "rule_title": "How to overtake, and its signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.10(6)": {
+   "rule_title": "How to overtake, and its signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.10(7)": {
+   "rule_title": "How to overtake, and its signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.11(a)": {
+   "rule_title": "Where signs forbid overtaking",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.11(b)": {
+   "rule_title": "Where signs forbid overtaking",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.12(1)": {
+   "rule_title": "Stretches with a set track",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.12(2)": {
+   "rule_title": "Stretches with a set track",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.13(1)": {
+   "rule_title": "Coming about in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.13(2)": {
+   "rule_title": "Coming about in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.13(3)": {
+   "rule_title": "Coming about in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.13(4)": {
+   "rule_title": "Coming about in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.13(5)": {
+   "rule_title": "Coming about in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.14(a)": {
+   "rule_title": "Getting under way from a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.14(b)": {
+   "rule_title": "Getting under way from a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.15": {
+   "rule_title": "Gaps in a tow",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.16(1)": {
+   "rule_title": "Entering and leaving side waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.16(2)": {
+   "rule_title": "Entering and leaving side waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.16(3)": {
+   "rule_title": "Entering and leaving side waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.16(4)": {
+   "rule_title": "Entering and leaving side waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.16(5)": {
+   "rule_title": "Entering and leaving side waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.16(6)": {
+   "rule_title": "Entering and leaving side waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.16(7)": {
+   "rule_title": "Entering and leaving side waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.17(1)": {
+   "rule_title": "Keeping station near another vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.17(2)": {
+   "rule_title": "Keeping station near another vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.17(3)": {
+   "rule_title": "Keeping station near another vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.17(4)": {
+   "rule_title": "Keeping station near another vessel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.18(1)": {
+   "rule_title": "Ground tackle on the bottom",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.18(2)": {
+   "rule_title": "Ground tackle on the bottom",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.18(3)": {
+   "rule_title": "Ground tackle on the bottom",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.19(1)": {
+   "rule_title": "Moving without power",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.19(2)": {
+   "rule_title": "Moving without power",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.19(3)": {
+   "rule_title": "Moving without power",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.20(1)": {
+   "rule_title": "Speed and wake",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.20(2)": {
+   "rule_title": "Speed and wake",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.20(3)": {
+   "rule_title": "Speed and wake",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21(1)": {
+   "rule_title": "Make-up and power of a convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21(2)": {
+   "rule_title": "Make-up and power of a convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21(3)": {
+   "rule_title": "Make-up and power of a convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21(4)": {
+   "rule_title": "Make-up and power of a convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21(5)": {
+   "rule_title": "Make-up and power of a convoy",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21bis(a)": {
+   "rule_title": "Shifting loose barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21bis(b)": {
+   "rule_title": "Shifting loose barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21bis(c)": {
+   "rule_title": "Shifting loose barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.21bis(d)": {
+   "rule_title": "Shifting loose barges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.22(1)": {
+   "rule_title": "Closed waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.22(2)": {
+   "rule_title": "Closed waters",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.22bis": {
+   "rule_title": "Passing working plant and wrecks",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.23(1)": {
+   "rule_title": "Ferries crossing the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.23(2)": {
+   "rule_title": "Ferries crossing the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.24(1)": {
+   "rule_title": "Bridge and weir openings: common rules",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.24(2)": {
+   "rule_title": "Bridge and weir openings: common rules",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.25(1)": {
+   "rule_title": "Fixed bridge openings",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.25(2)": {
+   "rule_title": "Fixed bridge openings",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.25(3)": {
+   "rule_title": "Fixed bridge openings",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.26(1)": {
+   "rule_title": "Opening bridges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.26(2)": {
+   "rule_title": "Opening bridges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.26(3)": {
+   "rule_title": "Opening bridges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.26(4)": {
+   "rule_title": "Opening bridges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.26(5)": {
+   "rule_title": "Opening bridges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.26(6)": {
+   "rule_title": "Opening bridges",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.27(1)": {
+   "rule_title": "Weir openings",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.27(2)": {
+   "rule_title": "Weir openings",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.27(3)": {
+   "rule_title": "Weir openings",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(1)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(2)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(3)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(4)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(5)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(6)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(7)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(8)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(9)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(10)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(11)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(12)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28(13)": {
+   "rule_title": "Conduct at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28bis(1)": {
+   "rule_title": "Lock light signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28bis(2)": {
+   "rule_title": "Lock light signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28bis(3)": {
+   "rule_title": "Lock light signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28bis(4)": {
+   "rule_title": "Lock light signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.28bis(5)": {
+   "rule_title": "Lock light signals",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.29(1)": {
+   "rule_title": "Turn at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.29(2)": {
+   "rule_title": "Turn at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.29(3)": {
+   "rule_title": "Turn at a lock",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.30(1)": {
+   "rule_title": "Poor visibility: conduct",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.30(2)": {
+   "rule_title": "Poor visibility: conduct",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.30(3)": {
+   "rule_title": "Poor visibility: conduct",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.30(4)": {
+   "rule_title": "Poor visibility: conduct",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.30(5)": {
+   "rule_title": "Poor visibility: conduct",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.31(1)": {
+   "rule_title": "Poor visibility: stationary vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.31(2)": {
+   "rule_title": "Poor visibility: stationary vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.31(3)": {
+   "rule_title": "Poor visibility: stationary vessels",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.32(1)": {
+   "rule_title": "Poor visibility: under radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.32(2)": {
+   "rule_title": "Poor visibility: under radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.32(3)": {
+   "rule_title": "Poor visibility: under radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.32(4)": {
+   "rule_title": "Poor visibility: under radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.32(5)": {
+   "rule_title": "Poor visibility: under radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.32(6)": {
+   "rule_title": "Poor visibility: under radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.33(1)": {
+   "rule_title": "Poor visibility: without radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.33(2)": {
+   "rule_title": "Poor visibility: without radar",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.34(1)": {
+   "rule_title": "Order of precedence between vessel types",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.34(2)": {
+   "rule_title": "Order of precedence between vessel types",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute",
+   "mirrors": "18(c)(ii)"
+  },
+  "6.34(3)": {
+   "rule_title": "Order of precedence between vessel types",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.35(1)": {
+   "rule_title": "Towed water sports",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.35(2)": {
+   "rule_title": "Towed water sports",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.35(3)": {
+   "rule_title": "Towed water sports",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.35(4)": {
+   "rule_title": "Towed water sports",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.36(1)": {
+   "rule_title": "Fishing in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.36(2)": {
+   "rule_title": "Fishing in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.36(3)": {
+   "rule_title": "Fishing in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.37(1)": {
+   "rule_title": "Diving in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "6.37(2)": {
+   "rule_title": "Diving in the fairway",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.01(1)": {
+   "rule_title": "Choosing a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.01(2)": {
+   "rule_title": "Choosing a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.01(3)": {
+   "rule_title": "Choosing a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.02(1)": {
+   "rule_title": "Where berthing is barred",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.02(2)": {
+   "rule_title": "Where berthing is barred",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.03(1)": {
+   "rule_title": "Holding the bottom: anchors and spuds",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.03(2)": {
+   "rule_title": "Holding the bottom: anchors and spuds",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.03(3)": {
+   "rule_title": "Holding the bottom: anchors and spuds",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.03(4)": {
+   "rule_title": "Holding the bottom: anchors and spuds",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.04(1)": {
+   "rule_title": "Mooring lines and the bank",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.04(2)": {
+   "rule_title": "Mooring lines and the bank",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.04(3)": {
+   "rule_title": "Mooring lines and the bank",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.05(1)": {
+   "rule_title": "Signed berths",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.05(2)": {
+   "rule_title": "Signed berths",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.05(3)": {
+   "rule_title": "Signed berths",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.05(4)": {
+   "rule_title": "Signed berths",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.05(5)": {
+   "rule_title": "Signed berths",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.06": {
+   "rule_title": "Berths kept for a vessel type",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.07(1)": {
+   "rule_title": "Berths and dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.07(2)": {
+   "rule_title": "Berths and dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.07(3)": {
+   "rule_title": "Berths and dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.08(1)": {
+   "rule_title": "Keeping watch at a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.08(2)": {
+   "rule_title": "Keeping watch at a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.08(3)": {
+   "rule_title": "Keeping watch at a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.08(4)": {
+   "rule_title": "Keeping watch at a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "7.08(5)": {
+   "rule_title": "Keeping watch at a berth",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(1)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(2)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(3)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(4)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(5)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(6)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(7)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.01(8)": {
+   "rule_title": "Alarm for escaping dangerous cargo",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.02(1)": {
+   "rule_title": "Reporting to traffic authorities",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.02(2)": {
+   "rule_title": "Reporting to traffic authorities",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.02(3)": {
+   "rule_title": "Reporting to traffic authorities",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.02(4)": {
+   "rule_title": "Reporting to traffic authorities",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.02(5)": {
+   "rule_title": "Reporting to traffic authorities",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "8.02(6)": {
+   "rule_title": "Reporting to traffic authorities",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.01(1)": {
+   "rule_title": "Local variation of the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.01(2)": {
+   "rule_title": "Local variation of the code",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.02(1)": {
+   "rule_title": "Local options on chapter 1",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.02(2)": {
+   "rule_title": "Local options on chapter 1",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.02(3)": {
+   "rule_title": "Local options on chapter 1",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.02(4)": {
+   "rule_title": "Local options on chapter 1",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.02(5)": {
+   "rule_title": "Local options on chapter 1",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.02(6)": {
+   "rule_title": "Local options on chapter 1",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.03": {
+   "rule_title": "Local options on chapter 2",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(1)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(2)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(3)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(4)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(5)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(6)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(7)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(8)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.04(9)": {
+   "rule_title": "Local options on chapter 3",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.05(1)": {
+   "rule_title": "Local options on chapter 4",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.05(2)": {
+   "rule_title": "Local options on chapter 4",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.05(3)": {
+   "rule_title": "Local options on chapter 4",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.05(4)": {
+   "rule_title": "Local options on chapter 4",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.06": {
+   "rule_title": "Local options on chapter 5",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(1)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(2)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(3)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(4)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(5)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(6)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(7)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(8)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(9)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(10)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(11)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(12)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(13)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.07(14)": {
+   "rule_title": "Local options on chapter 6",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "9.09": {
+   "rule_title": "Local options on chapter 8",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.01(1)": {
+   "rule_title": "Waste terms",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.01(2)": {
+   "rule_title": "Waste terms",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.02": {
+   "rule_title": "Local water-protection rules",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.03": {
+   "rule_title": "Duty of care against pollution",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.04(1)": {
+   "rule_title": "Waste kept out of the water",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.04(2)": {
+   "rule_title": "Waste kept out of the water",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.04(3)": {
+   "rule_title": "Waste kept out of the water",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.05(1)": {
+   "rule_title": "Storing waste aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.05(2)": {
+   "rule_title": "Storing waste aboard",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.06(1)": {
+   "rule_title": "Oil records and delivery ashore",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.06(2)": {
+   "rule_title": "Oil records and delivery ashore",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.06(3)": {
+   "rule_title": "Oil records and delivery ashore",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.06(4)": {
+   "rule_title": "Oil records and delivery ashore",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.07(1)": {
+   "rule_title": "Taking on fuel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.07(2)": {
+   "rule_title": "Taking on fuel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.07(3)": {
+   "rule_title": "Taking on fuel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.07(4)": {
+   "rule_title": "Taking on fuel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.07(5)": {
+   "rule_title": "Taking on fuel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.07(6)": {
+   "rule_title": "Taking on fuel",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.08": {
+   "rule_title": "Cargo residues",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.09(1)": {
+   "rule_title": "Hull coatings and washing",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  },
+  "10.09(2)": {
+   "rule_title": "Hull coatings and washing",
+   "text_status": "withheld",
+   "withheld_reason": "the United Nations' terms allow personal, non-commercial use only, with no right to redistribute"
+  }
+ }
+}
