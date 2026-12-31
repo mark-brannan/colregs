@@ -2,7 +2,7 @@
 Feature: evaluate
   Situations and the applicability entry ids that apply to each, under the International rules. The two-subject sibling of applicability-fixtures.json, which is untouched and stays the one-subject contract (REQ-VERIFY-1, REQ-CAT-5). A situation addresses each vessel's facts through the subject namespace of docs/identifiers.md: <subject>:<class>:<key>, subject in {self, other, pair}.
 
-  Scenario: crossing: self power-driven, other fine on the starboard bow
+  Scenario: crossing: self power-driven, other 40° on the starboard bow
     Two power-driven vessels in sight of one another, other bearing 040 relative at 3 nm on a steady bearing and crossing right to left ahead. Self has the other on her own starboard side, so self is the give-way vessel under Rule 15 and Rule 16 governs the action; the other is stand-on under Rule 17. Rule 15 is not transcribed yet, so this asserts nothing. Binding since Rules 7(d), 13, 14 and 15 landed: rule:15a:crossing is the encounter, rule:15a:keep_out_of_the_way is the role, rule:7d_i is the steady bearing, and rule:8f_iii is Rule 8(f)(iii) denying the stand-on vessel any privilege from a shall-not-impede duty she is not owed. Rules 16 and 17 are `category:conduct` and are still not modelled.
 
     Given the circumstances under "intl":
@@ -4097,7 +4097,7 @@ Feature: evaluate
       | rule:13b    |          |
       | rule:13d    |          |
 
-  Scenario: crossing: self power-driven, other fine on the port bow -- self is the stand-on vessel (ADR 0016)
+  Scenario: crossing: self power-driven, other 40° on the port bow -- self is the stand-on vessel (ADR 0016)
     The mirror of the crossing above: the same two vessels, the other now bearing 320 relative at 3 nm on a steady bearing. The other has self on her starboard side, so self stands on under Rule 17 and the other gives way. No entry names self stand-on from her own seat; the role is rule:15a:keep_out_of_the_way read in the swapped frame, which is why this case states `roles` (ADR 0016, #141).
 
     Given the circumstances under "intl":
