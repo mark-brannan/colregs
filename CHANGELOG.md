@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.16](https://github.com/mark-brannan/colregs/compare/v0.3.15...v0.3.16) (2026-12-31)
+
+
+### Fixed
+
+* **data:** picture descriptions name the right end and side ([#286](https://github.com/mark-brannan/colregs/issues/286)) ([0efa240](https://github.com/mark-brannan/colregs/commit/0efa240d471f210e9f5416c6e40a18eb777a12c5))
+
 ## [0.3.15](https://github.com/mark-brannan/colregs/compare/v0.3.14...v0.3.15) (2026-12-27)
 
 
