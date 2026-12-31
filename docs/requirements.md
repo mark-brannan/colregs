@@ -731,14 +731,11 @@ Tracked here until resolved; each becomes an ADR.
   this package: a making-way indicator, and `design.maxSpeed`.
 - **Q-5** — REQ-VERIFY-5's boundary fixtures for the three `modality_by`
   thresholds (`rule:23a_ii`, `rule:26b_ii`, `rule:30c`) need an expected
-  modality per entry, which the fixture format could not state.
+  modality per entry.
   **Decided in pencil 2026-09-04** (PR #22): an element of `expect` is a
-  bare entry id or `{entry, modality}` (REQ-CAT-7), so
-  `applicability-fixtures.json` needs no migration. Settled for good
-  when the three fixtures land. **The form
-  reached the applicability fixtures 2026-09-16 (ADR 0021)**, with a
-  resolver in the suite that reads `modality_by` and `modality_shifts`;
-  the three boundary fixtures are still to write.
+  bare entry id or `{entry, modality}` (REQ-CAT-7). **The form
+  reached the applicability fixtures 2026-09-16 (ADR 0021)**. Settled for
+  good when the three boundary fixtures land.
 - **Q-6** — The treaty-language facts behind §5. **Verified 2026-08-30**
   against the UNTS deposit (Vol. 1050, I-15824, Article IX): en/fr
   authentic and es/ru deposited translations confirmed; ar/zh confirmed as a
@@ -773,6 +770,18 @@ Tracked here until resolved; each becomes an ADR.
   2026-09-16, ADR 0018**: tombstones in `suppressions[]`, the delta an RFC
   7396 merge patch proven by test (REQ-SCOPE-3). GATE-1, Q-10 and Q-8 stay
   open on their triggers.
+- **Q-62** — **What does 27(g) leave a vessel not under command or restricted in
+  her ability to manoeuvre?** Under 12 m she "shall not be required to exhibit
+  the lights and shapes prescribed in this Rule." *Her ordinary lights:* Rule 27
+  falls away whole and Rule 23 or 25 applies, so she shows full running lights
+  even when stopped. *Nothing:* 27(a)(iii) and 27(b)(iii) prescribe her running
+  lights in this Rule, so those go too and she may be dark while making way.
+  *Running lights only:* 27(g) lifts the signals that mark her condition; what
+  (a)(iii) and (b)(iii) add when making way stays, and stopped she may be dark.
+  Default **nothing**: `rule:27g` exempts every 27(a) and 27(b) entry. At anchor
+  Rule 30 still lights her. Settled by deciding whether Rule 27 displaces Rules
+  23 and 25 for her, and whether her running lights are "prescribed in this
+  Rule".
 
 ### From ADR 0005 (pencilled items)
 
@@ -914,8 +923,7 @@ traffic separation scheme is a property of the water.
   first-cut table, but it is the one paragraph of Rule 13 that assigns a role
   and a `category:classification` entry has nowhere to put one. Entry `rule:13a` is
   `category:precedence` here, with 13(b)'s sector test left for the `category:classification`
-  entry that would set the `hist:was_overtaking` overtaking-history fact. Settled with the rest
-  of `Q-14`, paragraph by paragraph.
+  entry that would set the `hist:was_overtaking` overtaking-history fact.
   **Closed in pencil 2026-09-04 (PR #26).** 13(a) stays
   `category:precedence`, reading the 13(b) sector and the 13(d) history as
   an `any_of`; 13(b) and 13(d) are `category:classification` entries, which
@@ -927,10 +935,7 @@ traffic separation scheme is a property of the water.
   axis, 18(e) needs a fact for being a seaplane, and 1(a)–(e) are addressed to
   an authority rather than to a vessel. Settled one at a time as the facts they
   need land; none blocks the rest of Part B. **20(b)–(c) landed 2026-09-16
-  (ADR 0021)** and are `represented_paragraphs` records: 20(b) is the night
-  default the table already was, 20(c) a `modality_shifts` record that makes a
-  light `modality:may` by day in good visibility. `fact:visibility` is the fact
-  that had to exist; `fact:time` already did.
+  (ADR 0021)** and are `represented_paragraphs` records.
 - **Q-39** — Rule 4's `category:scope` entry has an empty `when`, because "any condition
   of visibility" is the absence of a condition. That makes it unfalsifiable —
   `REQ-VERIFY-3`'s "excluded by at least one fixture" half cannot be satisfied
@@ -958,12 +963,10 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   **Decided in pencil 2026-09-05 (PR #46): Rule 15 reads 3(b), and Rule 18
   overrides it too.** `rule:15a:keep_out_of_the_way` no longer negates the
   Rule 18 ranks in its own predicate — that gate gave *no* role on pairs
-  Rule 18 does not order, which two fixtures now pin. A derived check
-  asserts every Rule 18 entry that assigns a helm role carries the
-  override, and the steady-bearing sweep fails when any is removed. What
-  both leave: on a pair Rule 18 does not order, Rule 12 or 15 lays a helm
-  duty on a vessel that may be unable to discharge it — Rule 2's region
-  (ADR 0005 §5), recorded, not gated.
+  Rule 18 does not order, which two fixtures now pin. What both leave: on a
+  pair Rule 18 does not order, Rule 12 or 15 lays a helm duty on a vessel
+  that may be unable to discharge it — Rule 2's region (ADR 0005 §5),
+  recorded, not gated.
 - **Q-41** — **13(c) and 14(c) lay a duty on a vessel in doubt.** "When a
   vessel is in any doubt as to whether she is overtaking another, she shall
   assume that this is the case and act accordingly"; 14(c) says the same of a
@@ -1021,13 +1024,10 @@ written up in `docs/identifiers.md` §"Effects"; what it could not is here.
   declared in data and enforced in the suite.** `data/facts.json` declares
   the equations under `situation.geometry.consistency` with tolerances, and
   `REQ-VERIFY-8` requires the suite to apply them; a sparse record is "not
-  inconsistent", not "possible". The "never both give-way" property is
-  asserted over a steady-bearing sweep, where it is a theorem
-  (`u·sin(self bearing) = −v·sin(aspect)`), and the both-starboard case is
-  pinned as a record the check rejects. Pinned too, not settled: at
-  7(d)(i)'s pencilled 1°/min a slow starboard-to-starboard passing has both
-  vessels give-way — 14(c)'s doubt case, with `Q-41`. Relative quantities
-  as derived facts stays open in the block's `settled_by`.
+  inconsistent", not "possible". Pinned, not settled: at 7(d)(i)'s
+  pencilled 1°/min a slow starboard-to-starboard passing has both vessels
+  give-way — 14(c)'s doubt case, with `Q-41`. Relative quantities as derived
+  facts stays open in the block's `settled_by`.
 
 - **Q-49** — **Must `rule:13d`'s effect cross the Section II/III boundary for Rule 19(d)(i) to be expressible?**
   - *broad* — drop `rule:13d`'s `pair:geo:in_sight` gate so `situation: overtaking` is visible in Section III; breaks the scope invariant.
